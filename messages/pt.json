@@ -1,0 +1,74 @@
+{
+  "Brand": {
+    "name": "Timor Plaza",
+    "tagline": "Dili Central",
+    "logoAlt": "Timor Plaza — Dili Central"
+  },
+  "Nav": {
+    "home": "Início",
+    "about": "Sobre",
+    "promosEvents": "Promoções e Eventos",
+    "storesDining": "Lojas e Restauração",
+    "corporateLeasing": "Corporativo e Arrendamento",
+    "careers": "Carreiras",
+    "contact": "Contacto"
+  },
+  "Language": {
+    "label": "Idioma",
+    "switchTo": "Mudar de idioma"
+  },
+  "Common": {
+    "skipToContent": "Saltar para o conteúdo",
+    "openNow": "Aberto agora",
+    "closed": "Fechado",
+    "hoursNotListed": "Horário não indicado",
+    "search": "Pesquisar",
+    "searchPlaceholder": "Pesquisar lojas, restauração, escritórios, eventos e vagas…",
+    "getDirections": "Como chegar",
+    "learnMore": "Saber mais",
+    "viewAll": "Ver tudo"
+  },
+  "Home": {
+    "heroEyebrow": "O centro urbano de lifestyle e negócios de Dili",
+    "heroTitle": "Mercado Noturno de Sábado — Onde Dili se Encontra",
+    "heroSubtitle": "Delícias Culinárias · Entretenimento ao Vivo · Ligação à Comunidade · Bons Momentos",
+    "pillars": {
+      "food": {
+        "kicker": "Encontre comida",
+        "title": "Encontre onde comer",
+        "body": "Restaurantes, cafés, a Praça de Alimentação e muito mais."
+      },
+      "fun": {
+        "kicker": "Divirta-se",
+        "title": "Descubra o que está a acontecer",
+        "body": "Sessões de cinema, espetáculos ao vivo, o Mercado Noturno de Sábado, o Livestream do Mall e eventos no Centre Court."
+      },
+      "business": {
+        "kicker": "Faça negócios",
+        "title": "Encontre empresas e arrende um espaço",
+        "body": "Escritórios corporativos, embaixadas, o polo bancário e arrendamento de escritórios, lojas e átrios."
+      }
+    }
+  },
+  "QuickLinks": {
+    "specialOffers": "Ofertas Especiais",
+    "storeDirectory": "Diretório de Lojas",
+    "openingTimes": "Horário de Funcionamento",
+    "plazaNews": "Notícias da Plaza",
+    "eatingOut": "Comer Fora",
+    "findContact": "Encontrar um Contacto"
+  },
+  "News": {
+    "title": "Notícias e Avisos da Plaza"
+  },
+  "Contact": {
+    "fasterResponse": "Para uma resposta mais rápida, contacte-nos diretamente:",
+    "whatsappConcierge": "Concierge WhatsApp",
+    "phone": "Telefone",
+    "address": "Morada"
+  },
+  "Footer": {
+    "operatedBy": "Operado pela {operator}, parte do {group}.",
+    "rights": "Todos os direitos reservados."
+  }
+}

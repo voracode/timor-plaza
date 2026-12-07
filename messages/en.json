@@ -1,0 +1,74 @@
+{
+  "Brand": {
+    "name": "Timor Plaza",
+    "tagline": "Dili Central",
+    "logoAlt": "Timor Plaza — Dili Central"
+  },
+  "Nav": {
+    "home": "Home",
+    "about": "About",
+    "promosEvents": "Promos & Events",
+    "storesDining": "Stores & Dining",
+    "corporateLeasing": "Corporate & Leasing",
+    "careers": "Careers",
+    "contact": "Contact"
+  },
+  "Language": {
+    "label": "Language",
+    "switchTo": "Switch language"
+  },
+  "Common": {
+    "skipToContent": "Skip to content",
+    "openNow": "Open now",
+    "closed": "Closed",
+    "hoursNotListed": "Hours not listed",
+    "search": "Search",
+    "searchPlaceholder": "Search stores, dining, offices, events and jobs…",
+    "getDirections": "Get directions",
+    "learnMore": "Learn more",
+    "viewAll": "View all"
+  },
+  "Home": {
+    "heroEyebrow": "Dili's urban lifestyle & business hub",
+    "heroTitle": "Saturday Night Market — Where Dili Comes Together",
+    "heroSubtitle": "Culinary Delights · Live Entertainment · Community Connection · Good Times",
+    "pillars": {
+      "food": {
+        "kicker": "Find food",
+        "title": "Find places to eat",
+        "body": "Eateries, diners, cafes, the Food Court and restaurants."
+      },
+      "fun": {
+        "kicker": "Make fun",
+        "title": "Find out what's happening",
+        "body": "Cinema showtimes, live shows, the Saturday Night Market, the Mall Livestream and Centre Court events."
+      },
+      "business": {
+        "kicker": "Do business",
+        "title": "Find businesses & lease a space",
+        "body": "Corporate offices, embassies, the banking hub, and office, retail and atrium leasing."
+      }
+    }
+  },
+  "QuickLinks": {
+    "specialOffers": "Special Offers",
+    "storeDirectory": "Store Directory",
+    "openingTimes": "Opening Times",
+    "plazaNews": "Plaza News",
+    "eatingOut": "Eating Out",
+    "findContact": "Find a Contact"
+  },
+  "News": {
+    "title": "Plaza News & Announcements"
+  },
+  "Contact": {
+    "fasterResponse": "For a faster response, connect with us directly:",
+    "whatsappConcierge": "WhatsApp Concierge",
+    "phone": "Phone",
+    "address": "Address"
+  },
+  "Footer": {
+    "operatedBy": "Operated by {operator}, part of {group}.",
+    "rights": "All rights reserved."
+  }
+}

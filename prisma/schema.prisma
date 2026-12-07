@@ -1,0 +1,639 @@
+// Timor Plaza — Dili Central
+//
+// Conventions
+//  - All DateTime columns hold UTC instants; display/calculation in Asia/Dili
+//    (UTC+09:00, no DST) happens in src/lib/format.ts.
+//  - All money is USD, stored as Decimal (never floats).
+//  - Content that visitors read exists in 4 languages: En (default), Tet, Pt, Id.
+//    Only En is required; other languages fall back to En in the UI.
+
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+// ═════════════════════════════════════════════════════════════════════════════
+// Enums
+// ═════════════════════════════════════════════════════════════════════════════
+
+enum Role {
+  SUPER_ADMIN
+  MARKETING_MANAGER
+  DIRECTORY_LEASING_OFFICER
+  HR_RECRUITER
+  CONCIERGE_SUPPORT
+  VIEWER_AUDITOR
+}
+
+enum BuildingCode {
+  TIMOR_PLAZA_MALL
+  TIMOR_PLAZA_HOTEL
+  CBD_1
+  CBD_2
+  CBD_3
+  CBD_4
+  CBD_10
+  HERA_PROJECT
+}
+
+enum CategoryKind {
+  RETAIL
+  DINING
+  CORPORATE
+  EVENT
+  JOB_DEPARTMENT
+}
+
+enum TenantType {
+  RETAIL
+  DINING
+  CORPORATE
+  EMBASSY
+  BANK_ATM
+  HOTEL_VENUE
+}
+
+enum EventPromoType {
+  EVENT
+  PROMO
+  NEWS
+}
+
+enum PublishStatus {
+  DRAFT
+  PUBLISHED
+  ARCHIVED
+}
+
+enum MovieStatus {
+  NOW_SHOWING
+  COMING_SOON
+}
+
+enum SpaceType {
+  RETAIL
+  OFFICE
+  ATRIUM_BOOTH
+  WAREHOUSE
+}
+
+enum SpaceStatus {
+  AVAILABLE
+  RESERVED
+  LEASED
+}
+
+enum InquiryType {
+  CONTACT
+  LEASING
+  EVENT_BOOKING
+  HOTEL_GROUP
+}
+
+enum InquiryDepartment {
+  GENERAL
+  LEASING
+  MARKETING_EVENTS
+  HOTEL
+  CENTRE_MANAGEMENT
+  HR
+}
+
+enum InquiryStatus {
+  NEW
+  IN_PROGRESS
+  RESOLVED
+  SPAM
+}
+
+/// Leasing CRM pipeline (Kanban columns). Only used for LEASING inquiries.
+enum LeadStage {
+  NEW
+  CONTACTED
+  SITE_VISIT
+  NEGOTIATION
+  CLOSED_WON
+  CLOSED_LOST
+}
+
+enum JobLocation {
+  DILI
+  HERA
+}
+
+enum EmploymentType {
+  FULL_TIME
+  PART_TIME
+  CONTRACT
+}
+
+enum VacancyStatus {
+  DRAFT
+  OPEN
+  CLOSED
+}
+
+enum ApplicationStatus {
+  NEW
+  SCREENING
+  INTERVIEW
+  OFFERED
+  HIRED
+  REJECTED
+}
+
+enum AuditAction {
+  CREATE
+  UPDATE
+  DELETE
+  LOGIN
+  LOGIN_FAILED
+  LOGOUT
+  EXPORT
+  DOWNLOAD
+  STATUS_CHANGE
+}
+
+// ═════════════════════════════════════════════════════════════════════════════
+// Auth  (shape follows Better Auth's core schema + our RBAC fields)
+// ═════════════════════════════════════════════════════════════════════════════
+
+model User {
+  id               String    @id
+  name             String
+  email            String    @unique
+  emailVerified    Boolean   @default(false)
+  image            String?
+  role             Role      @default(VIEWER_AUDITOR)
+  isActive         Boolean   @default(true)
+  twoFactorEnabled Boolean   @default(false)
+  lastLoginAt      DateTime?
+  createdAt        DateTime  @default(now())
+  updatedAt        DateTime  @updatedAt
+
+  sessions            Session[]
+  accounts            Account[]
+  twoFactors          TwoFactor[]
+  auditLogs           AuditLog[]
+  assignedInquiries   Inquiry[]        @relation("InquiryAssignee")
+  reviewedApplication JobApplication[] @relation("ApplicationReviewer")
+  updatedSettings     SiteSetting[]
+
+  @@index([role, isActive])
+}
+
+model Session {
+  id        String   @id
+  expiresAt DateTime
+  token     String   @unique
+  ipAddress String?
+  userAgent String?
+  userId    String
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+}
+
+model Account {
+  id                    String    @id
+  accountId             String
+  providerId            String
+  userId                String
+  accessToken           String?
+  refreshToken          String?
+  idToken               String?
+  accessTokenExpiresAt  DateTime?
+  refreshTokenExpiresAt DateTime?
+  scope                 String?
+  password              String?
+  createdAt             DateTime  @default(now())
+  updatedAt             DateTime  @updatedAt
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+}
+
+model Verification {
+  id         String   @id
+  identifier String
+  value      String
+  expiresAt  DateTime
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+
+  @@index([identifier])
+}
+
+model TwoFactor {
+  id          String @id
+  secret      String
+  backupCodes String
+  userId      String
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+}
+
+// ═════════════════════════════════════════════════════════════════════════════
+// Precinct structure
+// ═════════════════════════════════════════════════════════════════════════════
+
+model Building {
+  id            String       @id @default(cuid())
+  code          BuildingCode @unique
+  slug          String       @unique
+  name          String
+  /// Short tag shown on tenant cards, e.g. "Mall", "CBD 10".
+  shortName     String
+  descriptionEn String?
+  descriptionTet String?
+  descriptionPt String?
+  descriptionId String?
+  /// id of the matching <g>/<path> in the interactive precinct SVG map.
+  mapRegionId   String?
+  sortOrder     Int          @default(0)
+  isActive      Boolean      @default(true)
+  createdAt     DateTime     @default(now())
+  updatedAt     DateTime     @updatedAt
+
+  floors        Floor[]
+  tenants       Tenant[]
+  leasingSpaces LeasingSpace[]
+}
+
+model Floor {
+  id         String   @id @default(cuid())
+  buildingId String
+  /// GF, L1, L2 …
+  code       String
+  name       String
+  sortOrder  Int      @default(0)
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+
+  building      Building       @relation(fields: [buildingId], references: [id], onDelete: Cascade)
+  tenants       Tenant[]
+  leasingSpaces LeasingSpace[]
+
+  @@unique([buildingId, code])
+}
+
+model Category {
+  id        String       @id @default(cuid())
+  kind      CategoryKind
+  slug      String
+  parentId  String?
+  nameEn    String
+  nameTet   String?
+  namePt    String?
+  nameId    String?
+  /// A lucide-react icon name, e.g. "Utensils".
+  iconKey   String?
+  sortOrder Int          @default(0)
+  isActive  Boolean      @default(true)
+  createdAt DateTime     @default(now())
+  updatedAt DateTime     @updatedAt
+
+  parent       Category?      @relation("CategoryTree", fields: [parentId], references: [id], onDelete: SetNull)
+  children     Category[]     @relation("CategoryTree")
+  tenants      Tenant[]
+  events       EventPromo[]
+  vacancies    JobVacancy[]   @relation("VacancyDepartment")
+  interestedIn JobApplication[] @relation("ApplicationDepartmentInterest")
+
+  @@unique([kind, slug])
+  @@index([kind, sortOrder])
+}
+
+// ═════════════════════════════════════════════════════════════════════════════
+// Directory (stores, dining, corporate, embassies, venues)
+// ═════════════════════════════════════════════════════════════════════════════
+
+model Tenant {
+  id             String     @id @default(cuid())
+  slug           String     @unique
+  name           String
+  legalName      String?
+  tenantType     TenantType
+  categoryId     String?
+  buildingId     String?
+  floorId        String?
+  unitNumber     String?
+  logoUrl        String?
+  coverImageUrl  String?
+  galleryUrls    String[]   @default([])
+  descriptionEn  String?
+  descriptionTet String?
+  descriptionPt  String?
+  descriptionId  String?
+  /// { mon: [{open:"09:00", close:"21:00"}], tue: [...], ... } in Asia/Dili.
+  /// null = hours unknown → UI shows no Open/Closed badge.
+  openingHoursJson Json?
+  phone          String?
+  whatsapp       String?
+  email          String?
+  website        String?
+  instagram      String?
+  facebook       String?
+  isFeatured     Boolean    @default(false)
+  isActive       Boolean    @default(true)
+  sortOrder      Int        @default(0)
+  createdAt      DateTime   @default(now())
+  updatedAt      DateTime   @updatedAt
+
+  category Category? @relation(fields: [categoryId], references: [id], onDelete: SetNull)
+  building Building? @relation(fields: [buildingId], references: [id], onDelete: SetNull)
+  floor    Floor?    @relation(fields: [floorId], references: [id], onDelete: SetNull)
+  events   EventPromo[]
+
+  @@index([tenantType, isActive, sortOrder])
+  @@index([categoryId])
+  @@index([buildingId, floorId])
+  @@index([isFeatured])
+  // Fuzzy search for /api/search (pg_trgm, enabled in migration).
+  @@index([name(ops: raw("gin_trgm_ops"))], type: Gin, map: "Tenant_name_trgm_idx")
+}
+
+// ═════════════════════════════════════════════════════════════════════════════
+// Events, promos, news
+// ═════════════════════════════════════════════════════════════════════════════
+
+model EventPromo {
+  id         String         @id @default(cuid())
+  slug       String         @unique
+  type       EventPromoType
+  categoryId String?
+  tenantId   String?
+
+  titleEn    String
+  titleTet   String?
+  titlePt    String?
+  titleId    String?
+  summaryEn  String?
+  summaryTet String?
+  summaryPt  String?
+  summaryId  String?
+  contentEn  String?
+  contentTet String?
+  contentPt  String?
+  contentId  String?
+
+  posterUrl    String?
+  bannerUrl    String?
+  locationText String?
+  /// Spend-and-redeem campaigns: minimum spend in USD.
+  minSpendUsd  Decimal?       @db.Decimal(12, 2)
+
+  isRecurring    Boolean @default(false)
+  /// Human readable, e.g. "Every Saturday 17:00-22:00".
+  recurrenceRule String?
+  /// Machine readable, evaluated in Asia/Dili:
+  /// { "days": [6], "start": "17:00", "end": "22:00" }  (0 = Sunday)
+  recurrenceJson Json?
+
+  /// One-off events/promos: UTC instants. Recurring events may leave these null.
+  startsAt  DateTime?
+  /// After this instant the item is auto-archived and hidden from the public site.
+  expiresAt DateTime?
+
+  isFeatured  Boolean       @default(false)
+  status      PublishStatus @default(DRAFT)
+  publishedAt DateTime?
+  createdAt   DateTime      @default(now())
+  updatedAt   DateTime      @updatedAt
+
+  category Category? @relation(fields: [categoryId], references: [id], onDelete: SetNull)
+  tenant   Tenant?   @relation(fields: [tenantId], references: [id], onDelete: SetNull)
+
+  @@index([status, expiresAt])
+  @@index([type, status])
+  @@index([isFeatured])
+  @@index([titleEn(ops: raw("gin_trgm_ops"))], type: Gin, map: "EventPromo_titleEn_trgm_idx")
+}
+
+// ═════════════════════════════════════════════════════════════════════════════
+// Cinema
+// ═════════════════════════════════════════════════════════════════════════════
+
+model Movie {
+  id          String      @id @default(cuid())
+  slug        String      @unique
+  title       String
+  synopsis    String?
+  posterUrl   String?
+  trailerUrl  String?
+  genre       String?
+  durationMin Int?
+  /// e.g. "PG-13"
+  rating      String?
+  status      MovieStatus @default(COMING_SOON)
+  releaseDate DateTime?
+  createdAt   DateTime    @default(now())
+  updatedAt   DateTime    @updatedAt
+
+  showtimes Showtime[]
+
+  @@index([status])
+}
+
+model Showtime {
+  id             String   @id @default(cuid())
+  movieId        String
+  /// UTC instant; displayed in Asia/Dili.
+  startsAt       DateTime
+  hallName       String
+  ticketPriceUsd Decimal  @db.Decimal(10, 2)
+  isActive       Boolean  @default(true)
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+
+  movie Movie @relation(fields: [movieId], references: [id], onDelete: Cascade)
+
+  @@index([movieId, startsAt])
+  @@index([startsAt])
+}
+
+// ═════════════════════════════════════════════════════════════════════════════
+// Commercial leasing
+// ═════════════════════════════════════════════════════════════════════════════
+
+model LeasingSpace {
+  id             String      @id @default(cuid())
+  code           String      @unique
+  buildingId     String
+  floorId        String?
+  spaceType      SpaceType
+  areaSqm        Decimal     @db.Decimal(10, 2)
+  /// USD per month for the whole unit.
+  monthlyRateUsd Decimal     @db.Decimal(12, 2)
+  status         SpaceStatus @default(AVAILABLE)
+  floorplanPdfUrl String?
+  amenities      String[]    @default([])
+  descriptionEn  String?
+  descriptionTet String?
+  descriptionPt  String?
+  descriptionId  String?
+  isFeatured     Boolean     @default(false)
+  createdAt      DateTime    @default(now())
+  updatedAt      DateTime    @updatedAt
+
+  building  Building  @relation(fields: [buildingId], references: [id], onDelete: Restrict)
+  floor     Floor?    @relation(fields: [floorId], references: [id], onDelete: SetNull)
+  inquiries Inquiry[]
+
+  @@index([status, spaceType])
+  @@index([buildingId, floorId])
+}
+
+// ═════════════════════════════════════════════════════════════════════════════
+// Inquiries (contact, leasing, bookings, hotel groups)
+// ═════════════════════════════════════════════════════════════════════════════
+
+model Inquiry {
+  id             String            @id @default(cuid())
+  type           InquiryType
+  department     InquiryDepartment @default(GENERAL)
+  fullName       String
+  companyName    String?
+  email          String
+  phone          String?
+  leasingSpaceId String?
+  budgetUsd      Decimal?          @db.Decimal(12, 2)
+  message        String
+  locale         String            @default("en")
+  status         InquiryStatus     @default(NEW)
+  /// Leasing CRM column; null for non-leasing inquiries.
+  leadStage      LeadStage?
+  isUrgent       Boolean           @default(false)
+  assignedToId   String?
+  internalNotes  String?
+  ipAddress      String?
+  createdAt      DateTime          @default(now())
+  updatedAt      DateTime          @updatedAt
+
+  leasingSpace LeasingSpace? @relation(fields: [leasingSpaceId], references: [id], onDelete: SetNull)
+  assignedTo   User?         @relation("InquiryAssignee", fields: [assignedToId], references: [id], onDelete: SetNull)
+
+  @@index([status, createdAt])
+  @@index([type, department])
+  @@index([leadStage])
+  @@index([assignedToId])
+}
+
+// ═════════════════════════════════════════════════════════════════════════════
+// Careers
+// ═════════════════════════════════════════════════════════════════════════════
+
+model JobVacancy {
+  id             String         @id @default(cuid())
+  slug           String         @unique
+  title          String
+  departmentId   String
+  location       JobLocation    @default(DILI)
+  employmentType EmploymentType @default(FULL_TIME)
+  salaryMinUsd   Decimal?       @db.Decimal(10, 2)
+  salaryMaxUsd   Decimal?       @db.Decimal(10, 2)
+  mandarinRequired Boolean      @default(false)
+  descriptionEn  String?
+  descriptionTet String?
+  requirementsEn String?
+  requirementsTet String?
+  deadlineAt     DateTime?
+  status         VacancyStatus  @default(DRAFT)
+  sortOrder      Int            @default(0)
+  postedAt       DateTime?
+  createdAt      DateTime       @default(now())
+  updatedAt      DateTime       @updatedAt
+
+  department   Category         @relation("VacancyDepartment", fields: [departmentId], references: [id], onDelete: Restrict)
+  applications JobApplication[]
+
+  @@index([status, departmentId])
+  @@index([deadlineAt])
+  @@index([title(ops: raw("gin_trgm_ops"))], type: Gin, map: "JobVacancy_title_trgm_idx")
+}
+
+model JobApplication {
+  id                 String            @id @default(cuid())
+  /// null = general Talent Pool submission
+  vacancyId          String?
+  departmentInterestId String?
+  fullName           String
+  email              String
+  phone              String?
+  coverLetter        String?
+  /// Key inside the PRIVATE storage bucket. Never exposed publicly.
+  resumeStorageKey   String
+  resumeOriginalName String
+  resumeMimeType     String
+  resumeSizeBytes    Int
+  status             ApplicationStatus @default(NEW)
+  hrNotes            String?
+  reviewedById       String?
+  consentGivenAt     DateTime
+  ipAddress          String?
+  createdAt          DateTime          @default(now())
+  updatedAt          DateTime          @updatedAt
+
+  vacancy            JobVacancy? @relation(fields: [vacancyId], references: [id], onDelete: SetNull)
+  departmentInterest Category?   @relation("ApplicationDepartmentInterest", fields: [departmentInterestId], references: [id], onDelete: SetNull)
+  reviewedBy         User?       @relation("ApplicationReviewer", fields: [reviewedById], references: [id], onDelete: SetNull)
+
+  @@index([vacancyId, status])
+  @@index([status, createdAt])
+  @@index([email])
+}
+
+// ═════════════════════════════════════════════════════════════════════════════
+// Marketing, settings, audit
+// ═════════════════════════════════════════════════════════════════════════════
+
+model NewsletterSubscriber {
+  id           String   @id @default(cuid())
+  email        String   @unique
+  locale       String   @default("en")
+  isActive     Boolean  @default(true)
+  subscribedAt DateTime @default(now())
+  unsubscribedAt DateTime?
+}
+
+model SiteSetting {
+  id          String   @id @default(cuid())
+  key         String   @unique
+  valueJson   Json
+  updatedById String?
+  updatedAt   DateTime @updatedAt
+  createdAt   DateTime @default(now())
+
+  updatedBy User? @relation(fields: [updatedById], references: [id], onDelete: SetNull)
+}
+
+/// Append-only. Database triggers (see the `audit_log_immutable` migration)
+/// reject UPDATE, DELETE and TRUNCATE, so entries cannot be altered once written.
+model AuditLog {
+  id         String      @id @default(cuid())
+  actorId    String?
+  action     AuditAction
+  entityType String
+  entityId   String?
+  beforeJson Json?
+  afterJson  Json?
+  ipAddress  String?
+  userAgent  String?
+  createdAt  DateTime    @default(now())
+
+  actor User? @relation(fields: [actorId], references: [id], onDelete: Restrict)
+
+  @@index([createdAt])
+  @@index([entityType, entityId])
+  @@index([actorId, createdAt])
+}

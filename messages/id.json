@@ -1,0 +1,74 @@
+{
+  "Brand": {
+    "name": "Timor Plaza",
+    "tagline": "Dili Central",
+    "logoAlt": "Timor Plaza — Dili Central"
+  },
+  "Nav": {
+    "home": "Beranda",
+    "about": "Tentang",
+    "promosEvents": "Promo & Acara",
+    "storesDining": "Toko & Kuliner",
+    "corporateLeasing": "Korporat & Sewa",
+    "careers": "Karier",
+    "contact": "Kontak"
+  },
+  "Language": {
+    "label": "Bahasa",
+    "switchTo": "Ganti bahasa"
+  },
+  "Common": {
+    "skipToContent": "Lewati ke konten",
+    "openNow": "Buka sekarang",
+    "closed": "Tutup",
+    "hoursNotListed": "Jam buka belum tersedia",
+    "search": "Cari",
+    "searchPlaceholder": "Cari toko, kuliner, kantor, acara, dan lowongan…",
+    "getDirections": "Petunjuk arah",
+    "learnMore": "Selengkapnya",
+    "viewAll": "Lihat semua"
+  },
+  "Home": {
+    "heroEyebrow": "Pusat gaya hidup dan bisnis urban di Dili",
+    "heroTitle": "Pasar Malam Sabtu — Tempat Dili Berkumpul",
+    "heroSubtitle": "Kelezatan Kuliner · Hiburan Langsung · Kebersamaan Komunitas · Waktu Menyenangkan",
+    "pillars": {
+      "food": {
+        "kicker": "Cari makanan",
+        "title": "Temukan tempat makan",
+        "body": "Restoran, kafe, Food Court, dan tempat makan lainnya."
+      },
+      "fun": {
+        "kicker": "Bersenang-senang",
+        "title": "Lihat apa yang sedang terjadi",
+        "body": "Jadwal bioskop, pertunjukan langsung, Pasar Malam Sabtu, Livestream Mall, dan acara di Centre Court."
+      },
+      "business": {
+        "kicker": "Berbisnis",
+        "title": "Temukan bisnis & sewa ruang",
+        "body": "Kantor korporat, kedutaan, pusat perbankan, serta penyewaan kantor, toko, dan atrium."
+      }
+    }
+  },
+  "QuickLinks": {
+    "specialOffers": "Penawaran Spesial",
+    "storeDirectory": "Direktori Toko",
+    "openingTimes": "Jam Operasional",
+    "plazaNews": "Berita Plaza",
+    "eatingOut": "Makan di Luar",
+    "findContact": "Cari Kontak"
+  },
+  "News": {
+    "title": "Berita & Pengumuman Plaza"
+  },
+  "Contact": {
+    "fasterResponse": "Untuk respons lebih cepat, hubungi kami langsung:",
+    "whatsappConcierge": "Concierge WhatsApp",
+    "phone": "Telepon",
+    "address": "Alamat"
+  },
+  "Footer": {
+    "operatedBy": "Dioperasikan oleh {operator}, bagian dari {group}.",
+    "rights": "Semua hak dilindungi."
+  }
+}

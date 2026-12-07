@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+/*
+ * Timor Plaza design tokens (Tailwind v4 is CSS-first, so this file replaces
+ * tailwind.config.ts).
+ *
+ * Neutrals carry the layout; the logo colours are accents only — pills,
+ * borders, active states, small fills. Amber/teal/emerald on white do NOT reach
+ * WCAG AA as body text: use `*-ink` variants for text and the base colours for
+ * fills and borders.
+ */
+@theme {
+  /* Neutrals */
+  --color-alabaster: #fafafa;
+  --color-paper: #ffffff;
+  --color-slate-deep: #0f172a;
+  --color-charcoal: #475569;
+
+  /* Logo accents (fills, borders, pills) */
+  --color-crimson: #e11d48;
+  --color-amber: #f59e0b;
+  --color-teal: #0d9488;
+  --color-ocean: #0284c7;
+  --color-emerald: #16a34a;
+
+  /* AA-safe text variants on white / alabaster (>= 4.5:1) */
+  --color-crimson-ink: #be123c;
+  --color-amber-ink: #92400e;
+  --color-teal-ink: #0f766e;
+  --color-ocean-ink: #0369a1;
+  --color-emerald-ink: #15803d;
+
+  /* Semantic surface tokens (swapped for dark mode below) */
+  --color-background: var(--tp-background);
+  --color-surface: var(--tp-surface);
+  --color-foreground: var(--tp-foreground);
+  --color-muted: var(--tp-muted);
+  --color-line: var(--tp-line);
+
+  --font-sans:
+    ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue",
+    Arial, "Noto Sans", sans-serif;
+  --radius-card: 1rem;
+}
+
+:root {
+  --tp-background: #fafafa;
+  --tp-surface: #ffffff;
+  --tp-foreground: #0f172a;
+  --tp-muted: #475569;
+  --tp-line: #e2e8f0;
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --tp-background: #0b1220;
+    --tp-surface: #111a2e;
+    --tp-foreground: #f1f5f9;
+    --tp-muted: #94a3b8;
+    --tp-line: #1e293b;
+    color-scheme: dark;
+  }
+}
+
+:root[data-theme="dark"] {
+  --tp-background: #0b1220;
+  --tp-surface: #111a2e;
+  --tp-foreground: #f1f5f9;
+  --tp-muted: #94a3b8;
+  --tp-line: #1e293b;
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-ocean);
+  outline-offset: 2px;
+}

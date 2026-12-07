@@ -6,6 +6,12 @@ node_modules/
 out/
 next-env.d.ts
 
+# generated Prisma client (rebuilt by `npm install` / `npm run db:generate`)
+src/generated/
+
+# local file uploads (storage driver "local")
+uploads/
+
 # build output
 dist/
 *.tsbuildinfo
