@@ -21,7 +21,7 @@
     "db:seed:demo": "tsx prisma/seed-demo.ts",
     "db:reset": "prisma migrate reset",
     "db:studio": "prisma studio",
-    "db:up": "docker compose up -d db",
+    "db:up": "docker compose -f docker-compose.dev.yml up -d db",
     "admin:create": "tsx scripts/create-admin.ts",
     "test:e2e": "tsx scripts/e2e-phase2.ts",
     "test:e2e:web": "tsx scripts/e2e-phase3.ts",

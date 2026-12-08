@@ -1,0 +1,31 @@
+# Keep the build context small and free of secrets / machine-specific output.
+.git
+.gitignore
+.github
+.claude
+.vscode
+.idea
+
+node_modules
+.next
+out
+dist
+*.tsbuildinfo
+next-env.d.ts
+
+# generated inside the image by `prisma generate` (never copy the host's)
+src/generated
+
+# secrets and local state
+.env
+.env.*
+!.env.example
+!.env.production.example
+uploads
+
+# docs / editor noise that the image does not need
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+deploy/backups

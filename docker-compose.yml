@@ -1,10 +1,30 @@
-# Local development database. Phase 5 extends this file with the Next.js
-# standalone service and an Nginx reverse proxy for the VPS deployment.
+# Timor Plaza — Dili Central: PRODUCTION stack (single Ubuntu VPS).
+#
+#   db       PostgreSQL 16 (never published to the network; data in a named volume)
+#   migrate  one-shot: applies Prisma migrations, then the idempotent seed
+#   app      the Next.js standalone server, bound to 127.0.0.1 only (Nginx fronts it)
+#   cron     calls /api/cron/archive-expired every 15 minutes (expires promos, closes vacancies)
+#
+# Configuration comes from `.env` next to this file (copy .env.production.example).
+#
+#   docker compose build
+#   docker compose up -d
+#   docker compose run --rm migrate npx tsx scripts/create-admin.ts --email you@company.com --name "You"
+#
+# Local development uses docker-compose.dev.yml (database only) instead.
 
-# An explicit project name is essential: without it Compose uses the folder
-# name ("WebApps"), which other local projects share, and `up` would then
-# recreate THEIR containers that happen to have the same service name.
+# An explicit project name stops Compose from adopting the folder name, which other projects on a
+# shared machine may also use (their containers would otherwise be recreated by `up`).
 name: timor-plaza
+
+x-logging: &logging
+  driver: json-file
+  options:
+    max-size: "10m"
+    max-file: "5"
+
+x-database-url: &database-url
+  DATABASE_URL: postgresql://${POSTGRES_USER:-timorplaza}:${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}@db:5432/${POSTGRES_DB:-timorplaza}?schema=public
 
 services:
   db:
@@ -13,19 +33,107 @@ services:
     restart: unless-stopped
     environment:
       POSTGRES_USER: ${POSTGRES_USER:-timorplaza}
-      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-timorplaza_dev}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
       POSTGRES_DB: ${POSTGRES_DB:-timorplaza}
       TZ: UTC
-    ports:
-      # Host port 5439 (not 5432) so it never clashes with other local Postgres containers.
-      - "127.0.0.1:${DB_PORT:-5439}:5432"
     volumes:
-      - timor-plaza-pgdata:/var/lib/postgresql/data
+      - pgdata:/var/lib/postgresql/data
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
       interval: 5s
       timeout: 5s
-      retries: 10
+      retries: 20
+    logging: *logging
+
+  migrate:
+    build:
+      context: .
+      target: migrator
+      args:
+        NEXT_PUBLIC_SITE_URL: ${NEXT_PUBLIC_SITE_URL:?Set NEXT_PUBLIC_SITE_URL in .env}
+    image: timor-plaza-migrator:latest
+    container_name: timor-plaza-migrate
+    restart: "no"
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      <<: *database-url
+      NODE_ENV: production
+      SEED_ON_DEPLOY: ${SEED_ON_DEPLOY:-1}
+    # Migrations are forward-only and safe to repeat. The seed is idempotent: it fills what is
+    # missing and never overwrites edits made in the admin (unless SEED_FORCE=1 is set by hand).
+    command: ["sh", "-c", "npx prisma migrate deploy && if [ \"$$SEED_ON_DEPLOY\" = \"1\" ]; then npx prisma db seed; fi"]
+    logging: *logging
+
+  app:
+    build:
+      context: .
+      target: runner
+      args:
+        # Inlined at build time (canonical URLs, sitemap, hreflang): rebuild after changing the domain.
+        NEXT_PUBLIC_SITE_URL: ${NEXT_PUBLIC_SITE_URL:?Set NEXT_PUBLIC_SITE_URL in .env}
+    image: timor-plaza-app:latest
+    container_name: timor-plaza-app
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+      migrate:
+        condition: service_completed_successfully
+    env_file:
+      - .env
+    environment:
+      <<: *database-url
+      NODE_ENV: production
+      STORAGE_LOCAL_DIR: /data/uploads
+    ports:
+      # Loopback only: Nginx on the host is the public entry point.
+      - "127.0.0.1:${APP_PORT:-3000}:3000"
+    volumes:
+      - uploads:/data/uploads
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3000/api/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 15s
+      timeout: 5s
+      start_period: 40s
+      retries: 5
+    # Hardening: nothing in the image needs to be writable except the temp dirs below and the upload volume.
+    read_only: true
+    tmpfs:
+      - /tmp
+      # Next's image-optimisation cache; owned by the unprivileged `node` user (uid 1000).
+      - /app/.next/cache:uid=1000,gid=1000,mode=0755
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    logging: *logging
+
+  cron:
+    image: curlimages/curl:8.10.1
+    container_name: timor-plaza-cron
+    restart: unless-stopped
+    depends_on:
+      app:
+        condition: service_healthy
+    environment:
+      CRON_SECRET: ${CRON_SECRET:?Set CRON_SECRET in .env}
+    entrypoint: ["sh", "-c"]
+    command:
+      - |
+        echo "cron: archive-expired every 15 minutes"
+        while true; do
+          sleep 900
+          curl -fsS -m 60 -X POST -H "Authorization: Bearer $$CRON_SECRET" http://app:3000/api/cron/archive-expired \
+            && echo " ok $$(date -u +%FT%TZ)" || echo " FAILED $$(date -u +%FT%TZ)"
+        done
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    logging: *logging
 
 volumes:
-  timor-plaza-pgdata:
+  pgdata:
+  uploads:
