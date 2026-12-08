@@ -17,7 +17,7 @@ const nextConfig: NextConfig = {
     ],
   },
   // The generated Prisma client is only ever imported on the server.
-  serverExternalPackages: ["pg"],
+  serverExternalPackages: ["pg", "@node-rs/argon2"],
   // Pin the workspace root so a lockfile in a parent folder is never picked up.
   turbopack: { root: process.cwd() },
 };

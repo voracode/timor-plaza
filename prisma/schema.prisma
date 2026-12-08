@@ -237,6 +237,11 @@ model TwoFactor {
   secret      String
   backupCodes String
   userId      String
+  /// false until the user confirms their first TOTP code.
+  verified    Boolean @default(true)
+  /// Brute-force protection for TOTP / backup-code entry (Better Auth 1.7+).
+  failedVerificationCount Int       @default(0)
+  lockedUntil             DateTime?
 
   user User @relation(fields: [userId], references: [id], onDelete: Cascade)
 
@@ -571,6 +576,8 @@ model JobApplication {
   email              String
   phone              String?
   coverLetter        String?
+  /// Applicant's site language; used for confirmation / status e-mails.
+  locale             String            @default("en")
   /// Key inside the PRIVATE storage bucket. Never exposed publicly.
   resumeStorageKey   String
   resumeOriginalName String
@@ -604,6 +611,20 @@ model NewsletterSubscriber {
   isActive     Boolean  @default(true)
   subscribedAt DateTime @default(now())
   unsubscribedAt DateTime?
+}
+
+/// Anonymous record of public searches, used only for the admin "top searched
+/// keywords" chart. No IP address or user identifier is stored.
+model SearchLog {
+  id          String   @id @default(cuid())
+  /// lower-cased, trimmed, max 100 chars
+  query       String
+  resultCount Int
+  locale      String   @default("en")
+  createdAt   DateTime @default(now())
+
+  @@index([createdAt])
+  @@index([query])
 }
 
 model SiteSetting {

@@ -378,6 +378,23 @@ export function getNextOccurrence(
   return null;
 }
 
+const WEEKDAY_NAMES = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"] as const;
+
+/**
+ * Human text for a weekly rule, used when an editor does not type one:
+ * `{ days:[6], start:"17:00", end:"22:00" }` → "Every Saturday 17:00-22:00".
+ */
+export function describeRecurrence(rule: WeeklyRecurrence): string {
+  const days = [...new Set(rule.days)].sort((a, b) => a - b).map((d) => WEEKDAY_NAMES[d] ?? "?");
+  const when =
+    days.length === 7
+      ? "day"
+      : days.length === 1
+        ? days[0]!
+        : `${days.slice(0, -1).join(", ")} and ${days[days.length - 1]}`;
+  return `Every ${when} ${rule.start}${rule.end ? `-${rule.end}` : ""}`;
+}
+
 // ─── Promo / event windows ───────────────────────────────────────────────────
 
 export interface Window {

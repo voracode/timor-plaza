@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { describe, it } from "node:test";
 import {
   centsToUsd,
+  describeRecurrence,
   diliDaysUntil,
   diliToUtc,
   endOfDiliDay,
@@ -213,6 +214,14 @@ describe("weekly recurrence", () => {
 
   it("returns null for an empty rule", () => {
     assert.equal(getNextOccurrence({ days: [], start: "17:00" }), null);
+  });
+
+  it("describes rules in words", () => {
+    assert.equal(describeRecurrence(market), "Every Saturday 17:00-22:00");
+    assert.equal(describeRecurrence(livestream), "Every Friday 17:00");
+    assert.equal(describeRecurrence({ days: [6, 5], start: "10:00", end: "12:00" }), "Every Friday and Saturday 10:00-12:00");
+    assert.equal(describeRecurrence({ days: [1, 3, 5], start: "09:00" }), "Every Monday, Wednesday and Friday 09:00");
+    assert.equal(describeRecurrence({ days: [0, 1, 2, 3, 4, 5, 6], start: "08:00" }), "Every day 08:00");
   });
 });
 
