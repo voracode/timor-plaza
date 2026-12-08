@@ -4,6 +4,7 @@
     "intro": "Kawasan runcit, perhotelan dan perniagaan terunggul di Dili — dibina dan dikendalikan oleh Dili Development Company Lda., sebahagian daripada The Jape Group of Companies.",
     "groupTitle": "The Jape Group",
     "groupBody": "Ditubuhkan pada 1976 oleh Mr. Jape Kong Su di Darwin, Northern Territory, Jape Group yang dimiliki keluarga ini berasal dari Timor-Leste. Kumpulan ini berkembang ke hartanah komersial di pusat bandar Darwin pada 1980-an dan membuka Jape Homemaker Village pada 1989.",
+    "groupSpecialism": "Dili Development Lda., salah satu syarikat dalam Jape Group of Companies, mengkhusus dalam pembangunan hartanah berskala besar dan berkualiti tinggi untuk disewakan sebagai premis runcit, kediaman dan pejabat di Timor-Leste.",
     "timelineTitle": "Kisah kami",
     "timelineIntro": "Daripada perniagaan keluarga di Darwin ke Pusat Daerah Perniagaan Dili.",
     "timeline": {
@@ -42,6 +43,42 @@
     "cbdBody": "Pejabat, bank, kedutaan dan kedai runcit dalam sekumpulan bangunan yang sedang berkembang bersebelahan Pusat Beli-belah.",
     "anchorsTitle": "Penyewa utama",
     "anchorsBody": "Timor GAP E.P., Syarikat Minyak Nasional Timor-Leste, bank dan syarikat telekomunikasi utama, Medan Selera serta francais Burger King pertama di Timor-Leste semuanya berpangkalan di Timor Plaza.",
+    "place": {
+      "eyebrow": "Mengapa Timor Plaza",
+      "title": "Timor Plaza, destinasi pilihan",
+      "intro": "Timor Plaza dibina untuk mewujudkan Pusat Daerah Perniagaan baharu bagi ibu negara Timor-Leste.",
+      "mall": {
+        "title": "Pusat Beli-belah",
+        "body": "Telah menjadi tumpuan aktiviti komersial dan sosial di Dili."
+      },
+      "hotel": {
+        "title": "Hotel & Restoran",
+        "body": "Tambahan bernilai kepada tawaran perhotelan negara, dengan penginapan dan kemudahan persidangan untuk konvensyen, lawatan VIP dan majlis."
+      },
+      "offices": {
+        "title": "Pejabat sewaan",
+        "body": "Menempatkan beberapa syarikat paling terkemuka di negara ini, antaranya Timor GAP E.P., CGD/BNU, bank ANZ dan Mandiri, Timor Telecom, Telemor dan Telkomcel."
+      },
+      "retail": {
+        "title": "Runcit & santapan",
+        "body": "Ruang pameran produk, barangan dan perkhidmatan tempatan, serta pilihan barangan import yang luas. Medan Selera yang sangat popular dan beberapa restoran bebas, termasuk francais Burger King pertama di Timor-Leste."
+      },
+      "lifestyle": {
+        "title": "Pusat gaya hidup",
+        "body": "Segala keperluan rumah dan keluarga dalam suasana yang menarik, mesra dan selesa, dengan akses mudah dan tempat letak kereta. Centre Court ialah gelanggang terkenal untuk aktiviti sosial, budaya dan komersial."
+      }
+    },
+    "next": {
+      "title": "Apa yang menyusul",
+      "itemsTitle": "Gabungan seimbang",
+      "items": {
+        "retail": "Runcit",
+        "accommodation": "Penginapan",
+        "office": "Pejabat",
+        "tourism": "Pelancongan"
+      },
+      "body": "Dili Development Lda. berhasrat membina lebih banyak bangunan dengan gabungan kemudahan runcit, penginapan, pejabat dan pelancongan yang seimbang: sebuah komuniti komersial yang dinamik yang akan memacu pembangunan sektor swasta di ibu negara untuk tahun-tahun mendatang."
+    },
     "videoTitle": "Jape Group International – About us",
     "operatorTitle": "Dikendalikan oleh"
   },

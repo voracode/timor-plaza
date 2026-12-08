@@ -164,6 +164,25 @@ body {
   }
 }
 
+/* Dialogs (lightbox, search) ease in instead of popping. */
+@keyframes tp-pop {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.97);
+  }
+}
+dialog[open] {
+  animation: tp-pop 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+dialog[open]::backdrop {
+  animation: tp-fade 0.28s ease-out;
+}
+@keyframes tp-fade {
+  from {
+    opacity: 0;
+  }
+}
+
 /* Hero progress segment: fills over the autoplay interval. */
 @keyframes tp-progress {
   from {

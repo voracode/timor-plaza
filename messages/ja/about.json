@@ -4,6 +4,7 @@
     "intro": "Diliを代表する商業、ホスピタリティ、ビジネスの複合エリア。The Jape Group of Companiesの一員であるDili Development Company Lda.が建設・運営しています。",
     "groupTitle": "The Jape Group",
     "groupBody": "1976年、Jape Kong Su氏がオーストラリア北部準州のダーウィンで創業した家族経営のJape Groupは、東ティモールにルーツを持ちます。1980年代にはダーウィン中心部の商業不動産へ事業を広げ、1989年にJape Homemaker Villageを開業しました。",
+    "groupSpecialism": "The Jape Group of Companiesの一員であるDili Development Lda.は、東ティモールで、商業・住宅・オフィス向けに賃貸する大規模で高品質な不動産開発を専門としています。",
     "timelineTitle": "私たちの歩み",
     "timelineIntro": "ダーウィンの家族経営の会社から、Diliの中心業務地区へ。",
     "timeline": {
@@ -42,6 +43,42 @@
     "cbdBody": "モールに隣接する、拡大中のビル群に、オフィス、銀行、大使館、店舗が集まります。",
     "anchorsTitle": "主要テナント",
     "anchorsBody": "東ティモール国営石油会社のTimor GAP E.P.、主要銀行や通信会社、フードコート、東ティモール初のBurger Kingフランチャイズが、Timor Plazaに入居しています。",
+    "place": {
+      "eyebrow": "Timor Plazaが選ばれる理由",
+      "title": "Timor Plaza、人が集まる場所",
+      "intro": "Timor Plazaは、東ティモールの首都に新たな中心業務地区をつくるために建設されました。",
+      "mall": {
+        "title": "ショッピングモール",
+        "body": "Diliにおける商業と社交の拠点となっています。"
+      },
+      "hotel": {
+        "title": "ホテル＆レストラン",
+        "body": "コンベンション、VIPのご来訪、各種催しに対応する宿泊施設と会議施設を備え、東ティモールのホスピタリティを充実させる存在です。"
+      },
+      "offices": {
+        "title": "賃貸オフィス",
+        "body": "Timor GAP E.P.、CGD/BNU、ANZ、Mandiriの各銀行、Timor Telecom、Telemor、Telkomcelなど、東ティモールを代表する企業が入居しています。"
+      },
+      "retail": {
+        "title": "リテール＆ダイニング",
+        "body": "地元の製品、商品、サービスを紹介するショーケースに加え、豊富な輸入品もそろいます。人気のフードコートと、東ティモール初のBurger Kingフランチャイズをはじめとする独立系レストランがあります。"
+      },
+      "lifestyle": {
+        "title": "ライフスタイルセンター",
+        "body": "家庭と家族に必要なものが、魅力的で居心地がよく便利な空間にそろいます。アクセスも駐車場も便利です。センターコートは、社交、文化、商業の舞台として広く知られています。"
+      }
+    },
+    "next": {
+      "title": "これからの展望",
+      "itemsTitle": "バランスよく備える施設",
+      "items": {
+        "retail": "リテール",
+        "accommodation": "宿泊",
+        "office": "オフィス",
+        "tourism": "観光"
+      },
+      "body": "Dili Development Lda.は、リテール、宿泊、オフィス、観光の施設をバランスよく備えた建物をさらに整備していく予定です。今後何年にもわたり、首都の民間セクターの発展をけん引する、活気ある商業コミュニティを目指します。"
+    },
     "videoTitle": "Jape Group International – 会社紹介",
     "operatorTitle": "運営会社"
   },

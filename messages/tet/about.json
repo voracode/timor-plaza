@@ -4,6 +4,7 @@
     "intro": "Área retalhu, hotelaria no negósiu nian ne'ebé di'ak liu iha Dili — harii no jere husi Dili Development Company Lda., parte husi The Jape Group of Companies.",
     "groupTitle": "Jape Group",
     "groupBody": "Harii iha 1976 husi Mr. Jape Kong Su iha Darwin, Northern Territory, Jape Group ne'ebé família nian ne'e iha nia orijen iha Timor-Leste. Iha tinan 1980 sira nia grupu hasa'e ba propriedade komersiál iha sentru sidade Darwin no loke Jape Homemaker Village iha 1989.",
+    "groupSpecialism": "Dili Development Lda., ida husi Jape Group of Companies, espesializa iha dezenvolvimentu propriedade boot no kualidade aas ba arrendamentu nu'udar fatin retalhu, rezidensiál no eskritóriu iha Timor-Leste.",
     "timelineTitle": "Ami-nia istória",
     "timelineIntro": "Husi negósiu família nian iha Darwin to'o Distritu Sentrál Negósiu Dili nian.",
     "timeline": {
@@ -42,6 +43,42 @@
     "cbdBody": "Eskritóriu, banku, embaixada no retalhu iha grupu edifísiu ne'ebé kontinua kresce besik Mall.",
     "anchorsTitle": "Inkilinu prinsipál",
     "anchorsBody": "Timor GAP E.P., Kompañia Petróleu Nasionál Timor-Leste nian, banku no kompañia telekomunikasaun boot sira, Fatin Han no franchise Burger King dahuluk iha Timor-Leste hotu iha Timor Plaza.",
+    "place": {
+      "eyebrow": "Tansá Timor Plaza",
+      "title": "Timor Plaza, fatin ne'ebé ema hotu buka",
+      "intro": "Timor Plaza harii atu kria Distritu Sentrál Negósiu foun ba kapitál Timor-Leste nian.",
+      "mall": {
+        "title": "Mall Retalhu",
+        "body": "Sai ona pontu fokál ba atividade komersiál no sosiál iha Dili."
+      },
+      "hotel": {
+        "title": "Otél no Restaurante",
+        "body": "Adisaun valiozu ba oferta hospitalidade nasaun nian, ho aloja no fasilidade konferénsia ba konvensaun, vizita VIP no eventu."
+      },
+      "offices": {
+        "title": "Eskritóriu arrendadu",
+        "body": "Hela-fatin ba kompañia balu ne'ebé naran boot liu iha nasaun, inklui Timor GAP E.P., banku CGD/BNU, ANZ no Mandiri, Timor Telecom, Telemor no Telkomcel."
+      },
+      "retail": {
+        "title": "Retalhu no hahán",
+        "body": "Fatin hatudu produtu, bein no servisu lokál, no mós eskolla barak husi sasán importadu. Fatin Han ne'ebé ema barak gosta no restaurante independente balu, inklui franchise Burger King dahuluk iha Timor-Leste."
+      },
+      "lifestyle": {
+        "title": "Sentru estilu moris",
+        "body": "Buat hotu ba uma no família iha ambiente ne'ebé atrativu, simpátiku no konvenienti, ho asesu fásil no fatin estasionamentu. Centre Court mak arena sosiál, kulturál no komersiál ne'ebé koñesidu."
+      }
+    },
+    "next": {
+      "title": "Buat ne'ebé sei mai",
+      "itemsTitle": "Oferta ekilibradu husi",
+      "items": {
+        "retail": "Retalhu",
+        "accommodation": "Aloja",
+        "office": "Eskritóriu",
+        "tourism": "Turizmu"
+      },
+      "body": "Dili Development Lda. iha intensaun atu harii edifísiu tan ho oferta retalhu, aloja, eskritóriu no turizmu ne'ebé ekilibradu: komunidade komersiál ne'ebé moris-moris ne'ebé sei haforsa dezenvolvimentu setór privadu iha kapitál ba tinan barak."
+    },
     "videoTitle": "Jape Group International – About us",
     "operatorTitle": "Jere husi"
   },

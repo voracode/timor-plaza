@@ -4,6 +4,7 @@
     "intro": "Ang pangunahing retail, hospitality at business precinct ng Dili — itinayo at pinamamahalaan ng Dili Development Company Lda., bahagi ng The Jape Group of Companies.",
     "groupTitle": "The Jape Group",
     "groupBody": "Itinatag noong 1976 ni G. Jape Kong Su sa Darwin, Northern Territory, ang pag-aari ng pamilyang Jape Group ay may pinagmulan sa Timor-Leste. Pumasok ito sa komersyal na ari-arian sa sentro ng lungsod ng Darwin noong dekada 1980 at binuksan ang Jape Homemaker Village noong 1989.",
+    "groupSpecialism": "Ang Dili Development Lda., isa sa mga kumpanya ng Jape Group of Companies, ay dalubhasa sa malalaki at de-kalidad na proyektong pang-ari-arian na ipinauupa bilang retail, residensyal at opisina sa Timor-Leste.",
     "timelineTitle": "Ang aming kuwento",
     "timelineIntro": "Mula sa negosyo ng pamilya sa Darwin hanggang sa Central Business District ng Dili.",
     "timeline": {
@@ -42,6 +43,42 @@
     "cbdBody": "Mga opisina, bangko, embahada at retail sa lumalaking grupo ng mga gusali sa tabi ng Mall.",
     "anchorsTitle": "Mga pangunahing anchor",
     "anchorsBody": "Ang Timor GAP E.P., ang National Oil Company ng Timor-Leste, mga pangunahing bangko at telecom, ang Food Court at ang kauna-unahang Burger King franchise sa Timor-Leste ay pawang matatagpuan sa Timor Plaza.",
+    "place": {
+      "eyebrow": "Bakit Timor Plaza",
+      "title": "Timor Plaza, ang lugar na dapat puntahan",
+      "intro": "Itinayo ang Timor Plaza upang lumikha ng bagong Central Business District para sa kabisera ng Timor-Leste.",
+      "mall": {
+        "title": "Ang Shopping Mall",
+        "body": "Naging sentro ng komersyal at panlipunang aktibidad sa Dili."
+      },
+      "hotel": {
+        "title": "Hotel at Restaurant",
+        "body": "Mahalagang karagdagan sa hospitality na iniaalok ng bansa, na may tuluyan at mga pasilidad para sa kumperensya para sa mga kombensyon, pagbisita ng mga VIP at mga okasyon."
+      },
+      "offices": {
+        "title": "Mga paupahang opisina",
+        "body": "Tahanan ng ilan sa mga pinakakilalang kumpanya sa bansa, kabilang ang Timor GAP E.P., ang mga bangkong CGD/BNU, ANZ at Mandiri, Timor Telecom, Telemor at Telkomcel."
+      },
+      "retail": {
+        "title": "Retail at kainan",
+        "body": "Tampok dito ang mga lokal na produkto, paninda at serbisyo, pati na ang malawak na pagpipilian ng mga imported na paninda. Isang napakasikat na Food Court at ilang independiyenteng restaurant, kabilang ang kauna-unahang Burger King franchise sa Timor-Leste."
+      },
+      "lifestyle": {
+        "title": "Isang lifestyle centre",
+        "body": "Lahat para sa tahanan at pamilya sa kaaya-aya, nakakaanyaya at maginhawang kapaligiran, na may madaling access at paradahan. Ang Centre Court ay kilalang arena para sa mga aktibidad na panlipunan, pangkultura at komersyal."
+      }
+    },
+    "next": {
+      "title": "Ang susunod na hakbang",
+      "itemsTitle": "Balanseng hanay ng",
+      "items": {
+        "retail": "Retail",
+        "accommodation": "Tuluyan",
+        "office": "Opisina",
+        "tourism": "Turismo"
+      },
+      "body": "Balak ng Dili Development Lda. na magtayo ng mas maraming gusali na may balanseng hanay ng mga pasilidad sa retail, tuluyan, opisina at turismo: isang masiglang komunidad pangkomersyo na magpapasulong sa pagpapaunlad ng pribadong sektor sa kabisera sa mga darating na taon."
+    },
     "videoTitle": "Jape Group International – About us",
     "operatorTitle": "Pinamamahalaan ng"
   },

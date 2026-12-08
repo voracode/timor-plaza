@@ -4,6 +4,7 @@
     "intro": "Dili를 대표하는 리테일, 호스피탈리티, 비즈니스 단지 — The Jape Group of Companies 계열사 Dili Development Company Lda.가 건설하고 운영합니다.",
     "groupTitle": "The Jape Group",
     "groupBody": "1976년 Jape Kong Su 씨가 호주 노던 준주 다윈에서 설립한 가족 소유의 Jape Group은 동티모르에 뿌리를 두고 있습니다. 1980년대에 다윈 도심의 상업용 부동산으로 사업을 확장했고, 1989년 Jape Homemaker Village를 개장했습니다.",
+    "groupSpecialism": "The Jape Group of Companies 계열사인 Dili Development Lda.는 동티모르에서 리테일, 주거, 사무 공간으로 임대할 대규모 고품질 부동산 개발을 전문으로 합니다.",
     "timelineTitle": "우리의 이야기",
     "timelineIntro": "다윈의 가족 사업에서 Dili의 중심 업무 지구까지.",
     "timeline": {
@@ -42,6 +43,42 @@
     "cbdBody": "몰 옆에 늘어나는 건물군 전반에 자리한 사무실, 은행, 대사관, 상업 매장.",
     "anchorsTitle": "주요 입점사",
     "anchorsBody": "동티모르 국영 석유 회사 Timor GAP E.P., 주요 은행과 통신사, 푸드코트, 동티모르 최초의 Burger King 프랜차이즈가 모두 Timor Plaza에 자리하고 있습니다.",
+    "place": {
+      "eyebrow": "Timor Plaza를 선택하는 이유",
+      "title": "Timor Plaza, 모두가 모이는 곳",
+      "intro": "Timor Plaza는 동티모르 수도에 새로운 중심 업무 지구를 만들기 위해 지어졌습니다.",
+      "mall": {
+        "title": "쇼핑몰",
+        "body": "Dili의 상업과 사교 활동의 중심지로 자리 잡았습니다."
+      },
+      "hotel": {
+        "title": "호텔 & 레스토랑",
+        "body": "컨벤션, VIP 방문, 각종 행사를 위한 숙박 및 회의 시설을 갖추어 동티모르의 환대 산업을 한층 풍성하게 합니다."
+      },
+      "offices": {
+        "title": "임대 사무실",
+        "body": "Timor GAP E.P., CGD/BNU, ANZ, Mandiri 은행, Timor Telecom, Telemor, Telkomcel 등 동티모르를 대표하는 기업들이 입주해 있습니다."
+      },
+      "retail": {
+        "title": "리테일 & 다이닝",
+        "body": "현지 제품과 상품, 서비스를 선보이는 쇼케이스는 물론 다양한 수입품까지 만나 보실 수 있습니다. 인기 높은 푸드코트와 동티모르 최초의 Burger King 프랜차이즈를 비롯한 여러 독립 레스토랑이 있습니다."
+      },
+      "lifestyle": {
+        "title": "라이프스타일 센터",
+        "body": "편리한 접근성과 주차 시설을 갖춘, 매력적이고 아늑하며 편안한 공간에서 가정과 가족을 위한 모든 것을 만나 보십시오. 센터 코트는 사교, 문화, 상업 활동의 명소로 널리 알려져 있습니다."
+      }
+    },
+    "next": {
+      "title": "앞으로의 계획",
+      "itemsTitle": "균형 있게 갖춘 시설",
+      "items": {
+        "retail": "리테일",
+        "accommodation": "숙박",
+        "office": "사무실",
+        "tourism": "관광"
+      },
+      "body": "Dili Development Lda.는 리테일, 숙박, 사무실, 관광 시설을 균형 있게 갖춘 더 많은 건물을 조성할 계획입니다. 앞으로 수년간 수도의 민간 부문 발전을 이끌어 갈 활기찬 상업 커뮤니티를 만들고자 합니다."
+    },
     "videoTitle": "Jape Group International – 회사 소개",
     "operatorTitle": "운영사"
   },

@@ -4,6 +4,7 @@
     "intro": "Khu phức hợp bán lẻ, khách sạn và kinh doanh hàng đầu của Dili — do Dili Development Company Lda., thành viên của The Jape Group of Companies, xây dựng và vận hành.",
     "groupTitle": "The Jape Group",
     "groupBody": "Được ông Jape Kong Su thành lập năm 1976 tại Darwin, Lãnh thổ phía Bắc, Jape Group là tập đoàn gia đình có nguồn gốc từ Timor-Leste. Tập đoàn mở rộng sang bất động sản thương mại tại trung tâm thành phố Darwin vào thập niên 1980 và khai trương Jape Homemaker Village năm 1989.",
+    "groupSpecialism": "Dili Development Lda., một thành viên của Jape Group of Companies, chuyên phát triển các dự án bất động sản quy mô lớn, chất lượng cao để cho thuê làm mặt bằng bán lẻ, nhà ở và văn phòng tại Timor-Leste.",
     "timelineTitle": "Câu chuyện của chúng tôi",
     "timelineIntro": "Từ một doanh nghiệp gia đình ở Darwin đến Khu thương mại trung tâm của Dili.",
     "timeline": {
@@ -42,6 +43,42 @@
     "cbdBody": "Văn phòng, ngân hàng, đại sứ quán và bán lẻ trong quần thể các tòa nhà đang mở rộng, liền kề trung tâm thương mại.",
     "anchorsTitle": "Các đơn vị chủ chốt",
     "anchorsBody": "Timor GAP E.P., Công ty Dầu khí Quốc gia của Timor-Leste, các ngân hàng và nhà mạng viễn thông lớn, khu ẩm thực và thương hiệu nhượng quyền Burger King đầu tiên của Timor-Leste đều đặt tại Timor Plaza.",
+    "place": {
+      "eyebrow": "Vì sao chọn Timor Plaza",
+      "title": "Timor Plaza, nơi đáng để đến",
+      "intro": "Timor Plaza được xây dựng nhằm tạo nên một Khu thương mại trung tâm mới cho thủ đô của Timor-Leste.",
+      "mall": {
+        "title": "Trung tâm mua sắm",
+        "body": "Đã trở thành điểm hội tụ của các hoạt động thương mại và xã hội tại Dili."
+      },
+      "hotel": {
+        "title": "Khách sạn & Nhà hàng",
+        "body": "Bổ sung giá trị cho ngành dịch vụ lưu trú của đất nước, với dịch vụ lưu trú và cơ sở vật chất hội nghị phục vụ hội nghị, đón tiếp khách VIP và các sự kiện."
+      },
+      "offices": {
+        "title": "Văn phòng cho thuê",
+        "body": "Nơi đặt trụ sở của một số công ty nổi bật nhất cả nước, trong đó có Timor GAP E.P., các ngân hàng CGD/BNU, ANZ và Mandiri, Timor Telecom, Telemor và Telkomcel."
+      },
+      "retail": {
+        "title": "Bán lẻ & ẩm thực",
+        "body": "Nơi giới thiệu sản phẩm, hàng hóa và dịch vụ địa phương, cùng nhiều lựa chọn hàng nhập khẩu. Khu ẩm thực rất được yêu thích và nhiều nhà hàng độc lập, trong đó có thương hiệu nhượng quyền Burger King đầu tiên của Timor-Leste."
+      },
+      "lifestyle": {
+        "title": "Trung tâm phong cách sống",
+        "body": "Mọi thứ cho ngôi nhà và gia đình trong không gian hấp dẫn, thân thiện và thuận tiện, dễ dàng di chuyển và có bãi đỗ xe. Centre Court là không gian nổi tiếng cho các hoạt động xã hội, văn hóa và thương mại."
+      }
+    },
+    "next": {
+      "title": "Bước tiếp theo",
+      "itemsTitle": "Cơ cấu cân đối gồm",
+      "items": {
+        "retail": "Bán lẻ",
+        "accommodation": "Lưu trú",
+        "office": "Văn phòng",
+        "tourism": "Du lịch"
+      },
+      "body": "Dili Development Lda. dự định xây dựng thêm nhiều tòa nhà với cơ cấu cân đối các tiện ích bán lẻ, lưu trú, văn phòng và du lịch: một cộng đồng thương mại sôi động sẽ thúc đẩy sự phát triển khu vực tư nhân tại thủ đô trong nhiều năm tới."
+    },
     "videoTitle": "Jape Group International – Giới thiệu",
     "operatorTitle": "Đơn vị vận hành"
   },

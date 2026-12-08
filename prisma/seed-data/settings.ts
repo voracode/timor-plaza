@@ -44,7 +44,8 @@ export const siteSettings: { key: string; valueJson: unknown }[] = [
   },
   // Not on the old site: set in Admin → Settings once confirmed.
   { key: "openingHours", valueJson: { mall: null } },
-  { key: "videos", valueJson: { aboutYoutubeId: null, careersYoutubeId: null } },
+  // About video: the Jape Group film supplied by the client (https://youtu.be/kUYY_8819J4). Careers video: not supplied yet.
+  { key: "videos", valueJson: { aboutYoutubeId: "kUYY_8819J4", careersYoutubeId: null } },
   {
     key: "hero",
     valueJson: {
