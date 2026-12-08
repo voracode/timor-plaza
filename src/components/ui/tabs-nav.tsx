@@ -8,7 +8,7 @@ export function TabsNav({
   className,
 }: {
   label: string;
-  tabs: { href: string; label: string; active: boolean }[];
+  tabs: { href: string; label: string; active: boolean; count?: number }[];
   className?: string;
 }) {
   return (
@@ -28,6 +28,7 @@ export function TabsNav({
               )}
             >
               {tab.label}
+              {tab.count !== undefined ? <span className="ms-2 text-xs opacity-60">{tab.count}</span> : null}
             </Link>
           </li>
         ))}

@@ -27,7 +27,15 @@
     "noItems": "Nada agendado de momento",
     "noItemsHint": "Volte em breve — novos eventos e ofertas são adicionados regularmente.",
     "back": "Voltar a Promoções e Eventos",
-    "timesDili": "Todas as horas são apresentadas em hora de Díli (UTC+9)."
+    "timesDili": "Todas as horas são apresentadas em hora de Díli (UTC+9).",
+    "upNext": "A seguir",
+    "viewDetails": "Ver detalhes",
+    "readMore": "Ler mais",
+    "moreEyebrow": "Planeie a sua visita",
+    "moreTitle": "Mais para descobrir",
+    "latestNews": "Últimas notícias",
+    "cinemaBandTitle": "Uma noite no cinema",
+    "cinemaBandBody": "Veja o que está em cartaz e as estreias do Timor Plaza Cinema, com horários na hora de Dili."
   },
   "Cinema": {
     "title": "Cinema",

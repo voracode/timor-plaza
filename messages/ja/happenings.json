@@ -27,7 +27,15 @@
     "noItems": "現在、予定はありません",
     "noItemsHint": "新しいイベントやオファーは随時追加されます。またご確認ください。",
     "back": "プロモーション＆イベントに戻る",
-    "timesDili": "時刻はすべてDili時間（UTC+9）です。"
+    "timesDili": "時刻はすべてDili時間（UTC+9）です。",
+    "upNext": "次の予定",
+    "viewDetails": "詳細を見る",
+    "readMore": "続きを読む",
+    "moreEyebrow": "ご来館の計画を",
+    "moreTitle": "さらに見どころ",
+    "latestNews": "最新ニュース",
+    "cinemaBandTitle": "映画館で過ごす夜",
+    "cinemaBandBody": "Timor Plaza Cinemaの上映中・公開予定の作品を、ディリ時間の上映スケジュールとともにご覧ください。"
   },
   "Cinema": {
     "title": "シネマ",

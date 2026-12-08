@@ -27,7 +27,15 @@
     "noItems": "Walang nakaiskedyul sa ngayon",
     "noItemsHint": "Bumalik muli sa lalong madaling panahon — regular kaming nagdaragdag ng mga bagong event at alok.",
     "back": "Bumalik sa Mga Promo at Event",
-    "timesDili": "Lahat ng oras ay nasa oras ng Dili (UTC+9)."
+    "timesDili": "Lahat ng oras ay nasa oras ng Dili (UTC+9).",
+    "upNext": "Susunod",
+    "viewDetails": "Tingnan ang detalye",
+    "readMore": "Magbasa pa",
+    "moreEyebrow": "Planuhin ang iyong pagbisita",
+    "moreTitle": "Higit pang tuklasin",
+    "latestNews": "Pinakabagong balita",
+    "cinemaBandTitle": "Isang gabi sa sinehan",
+    "cinemaBandBody": "Tingnan ang mga palabas ngayon at paparating sa Timor Plaza Cinema, na may oras ng palabas sa oras ng Dili."
   },
   "Cinema": {
     "title": "Sinehan",

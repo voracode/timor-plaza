@@ -27,7 +27,15 @@
     "noItems": "Tiada yang dijadualkan buat masa ini",
     "noItemsHint": "Sila semak semula tidak lama lagi — acara dan tawaran baharu ditambah dari semasa ke semasa.",
     "back": "Kembali ke Promosi & Acara",
-    "timesDili": "Semua waktu dipaparkan mengikut waktu Dili (UTC+9)."
+    "timesDili": "Semua waktu dipaparkan mengikut waktu Dili (UTC+9).",
+    "upNext": "Seterusnya",
+    "viewDetails": "Lihat butiran",
+    "readMore": "Baca lagi",
+    "moreEyebrow": "Rancang lawatan anda",
+    "moreTitle": "Lebih banyak untuk diterokai",
+    "latestNews": "Berita terkini",
+    "cinemaBandTitle": "Satu malam di pawagam",
+    "cinemaBandBody": "Lihat filem yang sedang ditayangkan dan akan datang di Timor Plaza Cinema, dengan waktu tayangan mengikut waktu Dili."
   },
   "Cinema": {
     "title": "Pawagam",

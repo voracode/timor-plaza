@@ -27,7 +27,15 @@
     "noItems": "현재 예정된 일정이 없습니다",
     "noItemsHint": "새로운 이벤트와 혜택이 수시로 추가되니 다시 확인해 주십시오.",
     "back": "프로모션 & 이벤트로 돌아가기",
-    "timesDili": "모든 시간은 Dili 시간(UTC+9) 기준입니다."
+    "timesDili": "모든 시간은 Dili 시간(UTC+9) 기준입니다.",
+    "upNext": "다음 일정",
+    "viewDetails": "자세히 보기",
+    "readMore": "더 읽기",
+    "moreEyebrow": "방문 계획하기",
+    "moreTitle": "더 둘러보기",
+    "latestNews": "최신 소식",
+    "cinemaBandTitle": "영화관에서 보내는 저녁",
+    "cinemaBandBody": "Timor Plaza Cinema의 상영작과 개봉 예정작을 딜리 시간 기준 상영 시간표와 함께 확인하세요."
   },
   "Cinema": {
     "title": "영화관",

@@ -27,7 +27,15 @@
     "noItems": "Belum ada yang dijadwalkan saat ini",
     "noItemsHint": "Kunjungi lagi nanti — acara dan penawaran baru ditambahkan secara berkala.",
     "back": "Kembali ke Promo & Acara",
-    "timesDili": "Semua waktu ditampilkan dalam waktu Dili (UTC+9)."
+    "timesDili": "Semua waktu ditampilkan dalam waktu Dili (UTC+9).",
+    "upNext": "Berikutnya",
+    "viewDetails": "Lihat detail",
+    "readMore": "Baca selengkapnya",
+    "moreEyebrow": "Rencanakan kunjungan Anda",
+    "moreTitle": "Lebih banyak untuk dijelajahi",
+    "latestNews": "Berita terbaru",
+    "cinemaBandTitle": "Malam di bioskop",
+    "cinemaBandBody": "Lihat film yang sedang tayang dan segera tayang di Timor Plaza Cinema, dengan jadwal dalam waktu Dili."
   },
   "Cinema": {
     "title": "Bioskop",

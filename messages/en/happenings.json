@@ -27,7 +27,15 @@
     "noItems": "Nothing scheduled right now",
     "noItemsHint": "Check back soon — new events and offers are added regularly.",
     "back": "Back to Promos & Events",
-    "timesDili": "All times are shown in Dili time (UTC+9)."
+    "timesDili": "All times are shown in Dili time (UTC+9).",
+    "upNext": "Up next",
+    "viewDetails": "View details",
+    "readMore": "Read more",
+    "moreEyebrow": "Plan your visit",
+    "moreTitle": "More to explore",
+    "latestNews": "Latest news",
+    "cinemaBandTitle": "An evening at the cinema",
+    "cinemaBandBody": "See what is now showing and coming soon at Timor Plaza Cinema, with showtimes in Dili time."
   },
   "Cinema": {
     "title": "Cinema",

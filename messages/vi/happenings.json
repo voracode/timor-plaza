@@ -27,7 +27,15 @@
     "noItems": "Hiện chưa có lịch nào",
     "noItemsHint": "Hãy quay lại sớm — các sự kiện và ưu đãi mới được bổ sung thường xuyên.",
     "back": "Quay lại Ưu đãi & Sự kiện",
-    "timesDili": "Tất cả giờ hiển thị theo giờ Dili (UTC+9)."
+    "timesDili": "Tất cả giờ hiển thị theo giờ Dili (UTC+9).",
+    "upNext": "Sắp tới",
+    "viewDetails": "Xem chi tiết",
+    "readMore": "Đọc thêm",
+    "moreEyebrow": "Lên kế hoạch cho chuyến thăm",
+    "moreTitle": "Khám phá thêm",
+    "latestNews": "Tin mới nhất",
+    "cinemaBandTitle": "Một buổi tối tại rạp chiếu phim",
+    "cinemaBandBody": "Xem phim đang chiếu và sắp chiếu tại Timor Plaza Cinema, với suất chiếu theo giờ Dili."
   },
   "Cinema": {
     "title": "Rạp phim",

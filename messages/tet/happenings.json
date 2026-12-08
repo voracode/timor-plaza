@@ -27,7 +27,15 @@
     "noItems": "La iha buat ida agenda agora",
     "noItemsHint": "Fila fali lalais — eventu no oferta foun aumenta kleur-kleur.",
     "back": "Fila ba Promosaun no Eventu",
-    "timesDili": "Oras hotu hatudu iha oras Dili (UTC+9)."
+    "timesDili": "Oras hotu hatudu iha oras Dili (UTC+9).",
+    "upNext": "Tuir mai",
+    "viewDetails": "Haree detallu",
+    "readMore": "Lee tan",
+    "moreEyebrow": "Prepara ita-nia vizita",
+    "moreTitle": "Seluk tan atu esplora",
+    "latestNews": "Notísia foufoun",
+    "cinemaBandTitle": "Kalan ida iha sinema",
+    "cinemaBandBody": "Haree filme sira ne'ebé hala'o agora no mai ba oin iha Timor Plaza Cinema, ho oras hatudu iha oras Dili."
   },
   "Cinema": {
     "title": "Sinema",
