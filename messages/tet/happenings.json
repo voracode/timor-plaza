@@ -1,0 +1,113 @@
+{
+  "Happenings": {
+    "title": "Promosaun no Eventu",
+    "intro": "Merkadu, espetákulu ao vivu, livestream semanal no oferta espesiál iha Timor Plaza.",
+    "tabs": {
+      "all": "Hotu",
+      "EVENT": "Eventu",
+      "PROMO": "Promosaun",
+      "NEWS": "Notísia",
+      "cinema": "Sinema"
+    },
+    "types": {
+      "EVENT": "Eventu",
+      "PROMO": "Promosaun",
+      "NEWS": "Notísia"
+    },
+    "nextOccurrence": "Tuir mai: {when}",
+    "liveNow": "Agora daudaun",
+    "startsOn": "Hahú {date}",
+    "endsOn": "To'o {date}",
+    "endsToday": "Remata ohin",
+    "endsTomorrow": "Remata aban",
+    "endsInDays": "Remata iha loron {days}",
+    "minSpend": "Gastu minimu {amount}",
+    "location": "Fatin",
+    "atTenant": "Iha {tenant}",
+    "noItems": "La iha buat ida agenda agora",
+    "noItemsHint": "Fila fali lalais — eventu no oferta foun aumenta kleur-kleur.",
+    "back": "Fila ba Promosaun no Eventu",
+    "timesDili": "Oras hotu hatudu iha oras Dili (UTC+9)."
+  },
+  "Cinema": {
+    "title": "Sinema",
+    "intro": "Agora daudaun no besik mai iha Sinema Timor Plaza.",
+    "nowShowing": "Agora daudaun",
+    "comingSoon": "Besik mai",
+    "showtimes": "Oras filme",
+    "noShowtimes": "La iha oras filme",
+    "ticket": "Bilete {price}",
+    "minutes": "minutu {minutes}",
+    "rating": "Klasifikasaun {rating}",
+    "trailer": "Haree trailer",
+    "closeTrailer": "Taka trailer",
+    "emptyTitle": "Oras filme sei mai lalais",
+    "emptyBody": "Tuir ami-nia mídia sosiál ka kontaktu ami atu hatene programa sinema ikus liu.",
+    "releases": "Lansa {date}",
+    "today": "Ohin",
+    "tomorrow": "Aban",
+    "timesDili": "Oras filme iha oras Dili."
+  },
+  "Careers": {
+    "title": "Karreira",
+    "intro": "Tuir ekipa ne'ebé halo área retalhu, hotelaria no negósiu nian iha Dili.",
+    "workingTitle": "Serbisu iha Timor Plaza – Dili Central",
+    "workingBody": "Retalhu, otél, manutensaun, finansas, márketing no seluk tan — Dili Development Company oferese karreira iha departamentu sanulu-resin-rua iha Dili no Hera.",
+    "videoTitle": "Dili Development Company: Together We Grow",
+    "watchOnYoutube": "Haree iha YouTube",
+    "playVideo": "Hatudu vídeu",
+    "openRoles": "Vaga loke",
+    "roleCount": "vaga loke {count}",
+    "allDepartments": "Departamentu hotu",
+    "noRoles": "La iha vaga loke agora",
+    "noRolesBody": "Haruka ita-nia CV ba ami-nia bankun talentu no ami sei kontaktu ita bainhira vaga ida ne'ebé di'ak loke.",
+    "mandarin": "Presiza lian Mandarim",
+    "locations": {
+      "DILI": "Dili",
+      "HERA": "Hera"
+    },
+    "types": {
+      "FULL_TIME": "Tempu tomak",
+      "PART_TIME": "Tempu parsiál",
+      "CONTRACT": "Kontratu"
+    },
+    "deadline": "Aplika molok {date}",
+    "posted": "Publika iha {date}",
+    "salary": "Saláriu {range}",
+    "apply": "Aplika agora",
+    "backToJobs": "Fila ba vaga hotu",
+    "description": "Kona-ba pozisaun ne'e",
+    "requirements": "Rekizitu",
+    "descriptionEmpty": "Detalle ba pozisaun ne'e sei fahe durante prosesu aplikasaun.",
+    "talentTitle": "La hetan vaga ne'ebé ita buka?",
+    "talentBody": "Tama ba ami-nia bankun talentu. Konta kona-ba ita-nia an no hatama ita-nia CV; ami sei kontaktu ita bainhira iha buat ne'ebé di'ak.",
+    "hrContact": "Iha pergunta? Hakerek ba {email}"
+  },
+  "Apply": {
+    "title": "Aplika ba {role}",
+    "talentTitle": "Tama ba ami-nia bankun talentu",
+    "fullName": "Naran kompletu",
+    "email": "Enderesu email",
+    "phone": "Telefone / WhatsApp",
+    "coverLetter": "Karta apresentasaun (opsionál)",
+    "coverHint": "Liña balun kona-ba ita no tanbasá ita interese.",
+    "resume": "Kuríkulu / CV",
+    "resumeHint": "PDF ka Word (.docx), to'o 10 MB",
+    "department": "Departamentu ne'ebé ita hili",
+    "anyDepartment": "Departamentu ruma",
+    "consent": "Haʼu konkorda katak Dili Development Company bele rai haʼu-nia aplikasaun no kontaktu haʼu kona-ba vaga sira.",
+    "submit": "Haruka aplikasaun",
+    "sending": "Haruka…",
+    "success": "Obrigadu! Ami simu ona ita-nia aplikasaun.",
+    "errors": {
+      "generic": "Iha buat ruma ne'ebé la los. Favór koko fali.",
+      "fields": "Favór verifika kampu ne'ebé marka.",
+      "fileType": "Favór hatama fó PDF ka Word (.docx).",
+      "fileSize": "Fó ne'e boot liu 10 MB.",
+      "duplicate": "Ita aplika ona dadauk ne'e. Ami-nia ekipa Rekursu Umanu sei kontaktu ita.",
+      "rateLimited": "Tentativa barak liu. Favór koko fali ba kleur.",
+      "closed": "Vaga ne'e taka ona.",
+      "consent": "Favór simu deklarasaun konsentimentu."
+    }
+  }
+}

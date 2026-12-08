@@ -3,6 +3,7 @@ import type { NextRequest } from "next/server";
 import type { AuthUser } from "@/lib/auth-user";
 import { requirePermission } from "@/lib/auth-guards";
 import type { Permission } from "@/lib/rbac";
+import { revalidatePublic } from "@/lib/public-cache";
 import { enforceRateLimit } from "@/lib/rate-limit";
 import type { z } from "zod";
 import { idSchema } from "@/lib/validation/common";
@@ -38,7 +39,12 @@ export function adminRoute<Ctx = unknown>(
     const user = await requirePermission(permission, req);
     if (mutating) enforceRateLimit("adminWrite", getClientIp(req.headers), user.id);
 
-    return handler({ req, ctx, user });
+    const result = await handler({ req, ctx, user });
+
+    // A successful write may change what visitors see: expire the public cache now
+    // (a handler that throws never reaches this line, so failed writes cost nothing).
+    if (mutating) revalidatePublic();
+    return result;
   });
 }
 

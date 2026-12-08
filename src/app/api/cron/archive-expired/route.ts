@@ -2,6 +2,7 @@ import { timingSafeEqual } from "node:crypto";
 import { getAuthEnv } from "@/lib/env";
 import { Errors } from "@/lib/http/errors";
 import { json, route } from "@/lib/http/handler";
+import { revalidatePublic } from "@/lib/public-cache";
 import { archiveExpired } from "@/server/services/maintenance";
 
 /** Constant-time comparison of the presented bearer token with CRON_SECRET. */
@@ -20,7 +21,9 @@ function authorised(header: string | null): boolean {
  */
 const handler = route(async (req) => {
   if (!authorised(req.headers.get("authorization"))) throw Errors.unauthenticated("Invalid cron credentials");
-  return json(await archiveExpired());
+  const result = await archiveExpired();
+  if (result.eventsArchived || result.vacanciesClosed) revalidatePublic(["events", "jobs"]);
+  return json(result);
 });
 
 export const POST = handler;

@@ -1,0 +1,90 @@
+{
+  "About": {
+    "title": "Kona-ba Timor Plaza",
+    "intro": "Área retalhu, hotelaria no negósiu nian ne'ebé di'ak liu iha Dili — harii no jere husi Dili Development Company Lda., parte husi The Jape Group of Companies.",
+    "groupTitle": "Jape Group",
+    "groupBody": "Harii iha 1976 husi Mr. Jape Kong Su iha Darwin, Northern Territory, Jape Group ne'ebé família nian ne'e iha nia orijen iha Timor-Leste. Iha tinan 1980 sira nia grupu hasa'e ba propriedade komersiál iha sentru sidade Darwin no loke Jape Homemaker Village iha 1989.",
+    "timelineTitle": "Ami-nia istória",
+    "timelineIntro": "Husi negósiu família nian iha Darwin to'o Distritu Sentrál Negósiu Dili nian.",
+    "timeline": {
+      "founded": {
+        "year": "1976",
+        "title": "Jape Group harii",
+        "body": "Mr. Jape Kong Su harii grupu família nian iha Darwin, Northern Territory, ho orijen iha Timor-Leste."
+      },
+      "darwin": {
+        "year": "Tinan 1980",
+        "title": "Propriedade iha sentru sidade Darwin",
+        "body": "Grupu hasa'e ba propriedade komersiál iha klaran Darwin nian."
+      },
+      "homemaker": {
+        "year": "1989",
+        "title": "Jape Homemaker Village",
+        "body": "Jape Homemaker Village loke iha Darwin."
+      },
+      "opening": {
+        "year": "Outubru 2011",
+        "title": "Timor Plaza loke",
+        "body": "Fase 1 loke nu'udar mall retalhu no estilu moris ne'ebé di'ak liu iha Dili."
+      },
+      "centre": {
+        "year": "Ohin loron",
+        "title": "Centre Court no Otél",
+        "body": "Timor Plaza Centre Court mak arena sosiál, kulturál no komersiál, no Timor Plaza Hotel & Restaurant oferese aloja, konvensaun, vizita VIP no fasilidade konferénsia."
+      },
+      "cbd": {
+        "year": "Ohin loron",
+        "title": "Distritu Sentrál Negósiu ne'ebé kontinua dezenvolve",
+        "body": "CBD 10 kompletu ona, no Distritu Sentrál Negósiu ho edifísiu barak — CBD 1, 2, 3, 4 no 10 — kontinua kresce iha klaran Dili nian."
+      }
+    },
+    "cbdTitle": "Distritu Sentrál Negósiu",
+    "cbdBody": "Eskritóriu, banku, embaixada no retalhu iha grupu edifísiu ne'ebé kontinua kresce besik Mall.",
+    "anchorsTitle": "Inkilinu prinsipál",
+    "anchorsBody": "Timor GAP E.P., Kompañia Petróleu Nasionál Timor-Leste nian, banku no kompañia telekomunikasaun boot sira, Fatin Han no franchise Burger King dahuluk iha Timor-Leste hotu iha Timor Plaza.",
+    "videoTitle": "Jape Group International – About us",
+    "operatorTitle": "Jere husi"
+  },
+  "Contact": {
+    "title": "Kontaktu",
+    "intro": "Ami kontente atu rona husi ita.",
+    "fasterResponse": "Atu hetan resposta lalais, kontaktu ami diretamente:",
+    "whatsappConcierge": "WhatsApp Konsierje",
+    "phone": "Telefone",
+    "address": "Enderesu",
+    "hours": "Oras loke",
+    "hoursUnknown": "Oras loke sei publika lalais. Favór telefone ka haruka mensajen ba ami.",
+    "mapTitle": "Buka ami",
+    "loadMap": "Karga mapa interativu",
+    "mapPrivacy": "Karga mapa sei liga ba Google Maps.",
+    "openMaps": "Loke iha Google Maps",
+    "hr": "Karreira no Rekursu Umanu",
+    "formTitle": "Haruka mensajen ba ami",
+    "socialTitle": "Tuir Timor Plaza",
+    "socialBody": "Buka ami iha Facebook, Instagram no YouTube."
+  },
+  "ContactForm": {
+    "department": "Departamentu",
+    "departments": {
+      "GENERAL": "Pergunta jerál",
+      "LEASING": "Arrendamentu",
+      "MARKETING_EVENTS": "Márketing no eventu",
+      "HOTEL": "Otél",
+      "CENTRE_MANAGEMENT": "Jestaun sentru",
+      "HR": "Karreira no Rekursu Umanu"
+    },
+    "fullName": "Naran kompletu",
+    "email": "Enderesu email",
+    "phone": "Telefone (opsionál)",
+    "company": "Kompañia (opsionál)",
+    "message": "Ita-nia mensajen",
+    "send": "Haruka mensajen",
+    "sending": "Haruka…",
+    "success": "Obrigadu! Ami simu ona ita-nia mensajen.",
+    "errors": {
+      "generic": "Iha buat ruma ne'ebé la los. Favór koko fali.",
+      "fields": "Favór verifika kampu ne'ebé marka.",
+      "rateLimited": "Tentativa barak liu. Favór koko fali ba kleur."
+    }
+  }
+}

@@ -18,11 +18,13 @@
     "db:migrate": "prisma migrate dev",
     "db:deploy": "prisma migrate deploy",
     "db:seed": "prisma db seed",
+    "db:seed:demo": "tsx prisma/seed-demo.ts",
     "db:reset": "prisma migrate reset",
     "db:studio": "prisma studio",
     "db:up": "docker compose up -d db",
     "admin:create": "tsx scripts/create-admin.ts",
     "test:e2e": "tsx scripts/e2e-phase2.ts",
+    "test:e2e:web": "tsx scripts/e2e-phase3.ts",
     "postinstall": "prisma generate"
   },
   "dependencies": {
@@ -36,6 +38,7 @@
     "clsx": "^2.1.1",
     "fflate": "^0.8.4",
     "file-type": "^22.3.0",
+    "framer-motion": "^15.0.1",
     "lucide-react": "^1.88.0",
     "next": "^16.5.1",
     "next-intl": "^4.16.4",

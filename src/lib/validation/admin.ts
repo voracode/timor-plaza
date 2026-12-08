@@ -432,6 +432,13 @@ export const SETTING_SCHEMAS = {
     /** Inbox for new contact / leasing enquiries. No address is assumed: set it here. */
     inquiryEmail: email.optional(),
   }),
+  /** Mall opening hours (Asia/Dili). `null` until confirmed: the site then shows no Open/Closed status. */
+  openingHours: z.object({ mall: z.union([openingHoursSchema, z.null()]) }),
+  /** 11-character YouTube video ids; `null` shows a link to YouTube instead of an embed. */
+  videos: z.object({
+    aboutYoutubeId: z.union([z.string().regex(/^[A-Za-z0-9_-]{11}$/, "Not a YouTube video id"), z.null()]),
+    careersYoutubeId: z.union([z.string().regex(/^[A-Za-z0-9_-]{11}$/, "Not a YouTube video id"), z.null()]),
+  }),
   localization: z.object({
     defaultLocale: z.enum(["en", "tet", "pt", "id"]),
     locales: z.array(z.enum(["en", "tet", "pt", "id"])).min(1),

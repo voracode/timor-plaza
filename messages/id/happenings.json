@@ -1,0 +1,113 @@
+{
+  "Happenings": {
+    "title": "Promo & Acara",
+    "intro": "Pasar, pertunjukan langsung, livestream mingguan, dan penawaran spesial di Timor Plaza.",
+    "tabs": {
+      "all": "Semua",
+      "EVENT": "Acara",
+      "PROMO": "Promo",
+      "NEWS": "Berita",
+      "cinema": "Bioskop"
+    },
+    "types": {
+      "EVENT": "Acara",
+      "PROMO": "Promo",
+      "NEWS": "Berita"
+    },
+    "nextOccurrence": "Berikutnya: {when}",
+    "liveNow": "Sedang berlangsung",
+    "startsOn": "Mulai {date}",
+    "endsOn": "Sampai {date}",
+    "endsToday": "Berakhir hari ini",
+    "endsTomorrow": "Berakhir besok",
+    "endsInDays": "Berakhir dalam {days} hari",
+    "minSpend": "Belanja minimal {amount}",
+    "location": "Lokasi",
+    "atTenant": "Di {tenant}",
+    "noItems": "Belum ada yang dijadwalkan saat ini",
+    "noItemsHint": "Kunjungi lagi nanti — acara dan penawaran baru ditambahkan secara berkala.",
+    "back": "Kembali ke Promo & Acara",
+    "timesDili": "Semua waktu ditampilkan dalam waktu Dili (UTC+9)."
+  },
+  "Cinema": {
+    "title": "Bioskop",
+    "intro": "Sedang tayang dan segera tayang di Bioskop Timor Plaza.",
+    "nowShowing": "Sedang tayang",
+    "comingSoon": "Segera tayang",
+    "showtimes": "Jadwal tayang",
+    "noShowtimes": "Belum ada jadwal tayang",
+    "ticket": "Tiket {price}",
+    "minutes": "{minutes} mnt",
+    "rating": "Kategori {rating}",
+    "trailer": "Tonton trailer",
+    "closeTrailer": "Tutup trailer",
+    "emptyTitle": "Jadwal tayang segera hadir",
+    "emptyBody": "Ikuti media sosial kami atau hubungi kami untuk jadwal bioskop terbaru.",
+    "releases": "Rilis {date}",
+    "today": "Hari ini",
+    "tomorrow": "Besok",
+    "timesDili": "Jadwal tayang menggunakan waktu Dili."
+  },
+  "Careers": {
+    "title": "Karier",
+    "intro": "Bergabunglah dengan tim di balik kawasan ritel, perhotelan, dan bisnis terkemuka di Dili.",
+    "workingTitle": "Bekerja di Timor Plaza – Dili Central",
+    "workingBody": "Ritel, hotel, pemeliharaan, keuangan, pemasaran, dan lainnya — Dili Development Company menawarkan karier di dua belas departemen di Dili dan Hera.",
+    "videoTitle": "Dili Development Company: Together We Grow",
+    "watchOnYoutube": "Tonton di YouTube",
+    "playVideo": "Putar video",
+    "openRoles": "Lowongan terbuka",
+    "roleCount": "{count} lowongan terbuka",
+    "allDepartments": "Semua departemen",
+    "noRoles": "Belum ada lowongan terbuka saat ini",
+    "noRolesBody": "Kirimkan CV Anda ke talent pool kami dan kami akan menghubungi Anda saat ada posisi yang sesuai.",
+    "mandarin": "Wajib berbahasa Mandarin",
+    "locations": {
+      "DILI": "Dili",
+      "HERA": "Hera"
+    },
+    "types": {
+      "FULL_TIME": "Penuh waktu",
+      "PART_TIME": "Paruh waktu",
+      "CONTRACT": "Kontrak"
+    },
+    "deadline": "Lamar sebelum {date}",
+    "posted": "Diposting {date}",
+    "salary": "Gaji {range}",
+    "apply": "Lamar sekarang",
+    "backToJobs": "Kembali ke semua lowongan",
+    "description": "Tentang posisi ini",
+    "requirements": "Persyaratan",
+    "descriptionEmpty": "Rincian posisi ini akan disampaikan selama proses lamaran.",
+    "talentTitle": "Tidak menemukan posisi yang Anda cari?",
+    "talentBody": "Bergabunglah dengan talent pool kami. Ceritakan tentang diri Anda dan lampirkan CV; kami akan menghubungi Anda saat ada yang sesuai.",
+    "hrContact": "Ada pertanyaan? Tulis ke {email}"
+  },
+  "Apply": {
+    "title": "Lamar posisi {role}",
+    "talentTitle": "Bergabung dengan talent pool kami",
+    "fullName": "Nama lengkap",
+    "email": "Alamat email",
+    "phone": "Telepon / WhatsApp",
+    "coverLetter": "Surat lamaran (opsional)",
+    "coverHint": "Beberapa baris tentang Anda dan alasan ketertarikan Anda.",
+    "resume": "Resume / CV",
+    "resumeHint": "PDF atau Word (.docx), maksimal 10 MB",
+    "department": "Departemen yang diminati",
+    "anyDepartment": "Departemen mana saja",
+    "consent": "Saya setuju Dili Development Company menyimpan lamaran saya dan menghubungi saya terkait lowongan.",
+    "submit": "Kirim lamaran",
+    "sending": "Mengirim…",
+    "success": "Terima kasih! Lamaran Anda telah kami terima.",
+    "errors": {
+      "generic": "Terjadi kesalahan. Silakan coba lagi.",
+      "fields": "Periksa kolom yang ditandai.",
+      "fileType": "Lampirkan file PDF atau Word (.docx).",
+      "fileSize": "Ukuran file lebih dari 10 MB.",
+      "duplicate": "Anda sudah melamar baru-baru ini. Tim HR kami akan menghubungi Anda.",
+      "rateLimited": "Terlalu banyak percobaan. Silakan coba lagi nanti.",
+      "closed": "Lowongan ini sudah tidak dibuka.",
+      "consent": "Harap setujui pernyataan persetujuan."
+    }
+  }
+}

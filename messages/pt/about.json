@@ -1,0 +1,90 @@
+{
+  "About": {
+    "title": "Sobre o Timor Plaza",
+    "intro": "O principal espaço de comércio, hotelaria e negócios de Díli — construído e operado pela Dili Development Company Lda., parte do The Jape Group of Companies.",
+    "groupTitle": "O Jape Group",
+    "groupBody": "Fundado em 1976 por Mr. Jape Kong Su em Darwin, Território do Norte, o Jape Group, de natureza familiar, tem origens em Timor-Leste. Expandiu-se para o imobiliário comercial no centro de Darwin na década de 1980 e abriu o Jape Homemaker Village em 1989.",
+    "timelineTitle": "A nossa história",
+    "timelineIntro": "De um negócio familiar em Darwin ao Distrito Central de Negócios de Díli.",
+    "timeline": {
+      "founded": {
+        "year": "1976",
+        "title": "Fundação do Jape Group",
+        "body": "Mr. Jape Kong Su funda o grupo familiar em Darwin, Território do Norte, com origens em Timor-Leste."
+      },
+      "darwin": {
+        "year": "Década de 1980",
+        "title": "Imobiliário no centro de Darwin",
+        "body": "O grupo expande-se para o imobiliário comercial no coração de Darwin."
+      },
+      "homemaker": {
+        "year": "1989",
+        "title": "Jape Homemaker Village",
+        "body": "O Jape Homemaker Village abre em Darwin."
+      },
+      "opening": {
+        "year": "Outubro de 2011",
+        "title": "Abre o Timor Plaza",
+        "body": "A Fase 1 abre como o principal centro comercial e de lifestyle de Díli."
+      },
+      "centre": {
+        "year": "Hoje",
+        "title": "Centre Court e Hotel",
+        "body": "O Timor Plaza Centre Court é um espaço social, cultural e comercial, e o Timor Plaza Hotel & Restaurant oferece alojamento, convenções, visitas VIP e instalações para conferências."
+      },
+      "cbd": {
+        "year": "Hoje",
+        "title": "Um Distrito Central de Negócios em crescimento",
+        "body": "O CBD 10 está concluído e o Distrito Central de Negócios de vários edifícios — CBD 1, 2, 3, 4 e 10 — continua a crescer no coração de Díli."
+      }
+    },
+    "cbdTitle": "O Distrito Central de Negócios",
+    "cbdBody": "Escritórios, bancos, embaixadas e comércio num conjunto crescente de edifícios junto ao Mall.",
+    "anchorsTitle": "Principais âncoras",
+    "anchorsBody": "A Timor GAP E.P., a Empresa Nacional de Petróleo de Timor-Leste, grandes bancos e operadoras, a Praça de Alimentação e a primeira franquia Burger King de Timor-Leste têm todos casa no Timor Plaza.",
+    "videoTitle": "Jape Group International – About us",
+    "operatorTitle": "Operado por"
+  },
+  "Contact": {
+    "title": "Contacto",
+    "intro": "Teremos todo o gosto em ouvi-lo.",
+    "fasterResponse": "Para uma resposta mais rápida, contacte-nos diretamente:",
+    "whatsappConcierge": "Concierge WhatsApp",
+    "phone": "Telefone",
+    "address": "Morada",
+    "hours": "Horário de funcionamento",
+    "hoursUnknown": "O horário será publicado em breve. Ligue ou envie-nos uma mensagem.",
+    "mapTitle": "Como nos encontrar",
+    "loadMap": "Carregar mapa interativo",
+    "mapPrivacy": "Carregar o mapa liga-o ao Google Maps.",
+    "openMaps": "Abrir no Google Maps",
+    "hr": "Carreiras e RH",
+    "formTitle": "Envie-nos uma mensagem",
+    "socialTitle": "Siga o Timor Plaza",
+    "socialBody": "Encontre-nos no Facebook, Instagram e YouTube."
+  },
+  "ContactForm": {
+    "department": "Departamento",
+    "departments": {
+      "GENERAL": "Informações gerais",
+      "LEASING": "Arrendamento",
+      "MARKETING_EVENTS": "Marketing e eventos",
+      "HOTEL": "Hotel",
+      "CENTRE_MANAGEMENT": "Gestão do centro",
+      "HR": "Carreiras e RH"
+    },
+    "fullName": "Nome completo",
+    "email": "Endereço de email",
+    "phone": "Telefone (opcional)",
+    "company": "Empresa (opcional)",
+    "message": "A sua mensagem",
+    "send": "Enviar mensagem",
+    "sending": "A enviar…",
+    "success": "Obrigado! Recebemos a sua mensagem.",
+    "errors": {
+      "generic": "Algo correu mal. Tente novamente.",
+      "fields": "Verifique os campos assinalados.",
+      "rateLimited": "Demasiadas tentativas. Tente novamente mais tarde."
+    }
+  }
+}

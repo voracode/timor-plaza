@@ -1,0 +1,113 @@
+{
+  "Happenings": {
+    "title": "Promos & Events",
+    "intro": "Markets, live shows, weekly livestreams and special offers at Timor Plaza.",
+    "tabs": {
+      "all": "All",
+      "EVENT": "Events",
+      "PROMO": "Promos",
+      "NEWS": "News",
+      "cinema": "Cinema"
+    },
+    "types": {
+      "EVENT": "Event",
+      "PROMO": "Promo",
+      "NEWS": "News"
+    },
+    "nextOccurrence": "Next: {when}",
+    "liveNow": "Live now",
+    "startsOn": "Starts {date}",
+    "endsOn": "Until {date}",
+    "endsToday": "Ends today",
+    "endsTomorrow": "Ends tomorrow",
+    "endsInDays": "Ends in {days} days",
+    "minSpend": "Minimum spend {amount}",
+    "location": "Location",
+    "atTenant": "At {tenant}",
+    "noItems": "Nothing scheduled right now",
+    "noItemsHint": "Check back soon — new events and offers are added regularly.",
+    "back": "Back to Promos & Events",
+    "timesDili": "All times are shown in Dili time (UTC+9)."
+  },
+  "Cinema": {
+    "title": "Cinema",
+    "intro": "Now showing and coming soon at Timor Plaza Cinema.",
+    "nowShowing": "Now showing",
+    "comingSoon": "Coming soon",
+    "showtimes": "Showtimes",
+    "noShowtimes": "No upcoming showtimes",
+    "ticket": "Ticket {price}",
+    "minutes": "{minutes} min",
+    "rating": "Rated {rating}",
+    "trailer": "Watch trailer",
+    "closeTrailer": "Close trailer",
+    "emptyTitle": "Showtimes are coming soon",
+    "emptyBody": "Follow our social channels or contact us for the latest cinema schedule.",
+    "releases": "Releases {date}",
+    "today": "Today",
+    "tomorrow": "Tomorrow",
+    "timesDili": "Showtimes are in Dili time."
+  },
+  "Careers": {
+    "title": "Careers",
+    "intro": "Join the team behind Dili's premier retail, hospitality and business precinct.",
+    "workingTitle": "Working at Timor Plaza – Dili Central",
+    "workingBody": "Retail, hotel, maintenance, finance, marketing and more — Dili Development Company offers careers across twelve departments in Dili and Hera.",
+    "videoTitle": "Dili Development Company: Together We Grow",
+    "watchOnYoutube": "Watch on YouTube",
+    "playVideo": "Play video",
+    "openRoles": "Open vacancies",
+    "roleCount": "{count} open roles",
+    "allDepartments": "All departments",
+    "noRoles": "No open vacancies right now",
+    "noRolesBody": "Send us your CV for our talent pool and we will contact you when a suitable role opens.",
+    "mandarin": "Mandarin required",
+    "locations": {
+      "DILI": "Dili",
+      "HERA": "Hera"
+    },
+    "types": {
+      "FULL_TIME": "Full time",
+      "PART_TIME": "Part time",
+      "CONTRACT": "Contract"
+    },
+    "deadline": "Apply by {date}",
+    "posted": "Posted {date}",
+    "salary": "Salary {range}",
+    "apply": "Apply now",
+    "backToJobs": "Back to all vacancies",
+    "description": "About the role",
+    "requirements": "Requirements",
+    "descriptionEmpty": "Details for this role will be shared during the application process.",
+    "talentTitle": "Don't see the role you're looking for?",
+    "talentBody": "Join our talent pool. Tell us about yourself and attach your CV; we will be in touch when something suits you.",
+    "hrContact": "Questions? Write to {email}"
+  },
+  "Apply": {
+    "title": "Apply for {role}",
+    "talentTitle": "Join our talent pool",
+    "fullName": "Full name",
+    "email": "Email address",
+    "phone": "Phone / WhatsApp",
+    "coverLetter": "Cover letter (optional)",
+    "coverHint": "A few lines about you and why you are interested.",
+    "resume": "Résumé / CV",
+    "resumeHint": "PDF or Word (.docx), up to 10 MB",
+    "department": "Preferred department",
+    "anyDepartment": "Any department",
+    "consent": "I agree that Dili Development Company may store my application and contact me about vacancies.",
+    "submit": "Submit application",
+    "sending": "Sending…",
+    "success": "Thank you! Your application has been received.",
+    "errors": {
+      "generic": "Something went wrong. Please try again.",
+      "fields": "Please check the highlighted fields.",
+      "fileType": "Please attach a PDF or Word (.docx) file.",
+      "fileSize": "The file is larger than 10 MB.",
+      "duplicate": "You have already applied recently. Our HR team will be in touch.",
+      "rateLimited": "Too many attempts. Please try again later.",
+      "closed": "This vacancy is no longer open.",
+      "consent": "Please accept the consent statement."
+    }
+  }
+}

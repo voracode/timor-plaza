@@ -26,7 +26,7 @@ const eslintConfig = defineConfig([
   },
   {
     // CLI scripts, the seed runner and tests legitimately print to the console.
-    files: ["prisma/seed.ts", "scripts/**", "**/*.test.ts"],
+    files: ["prisma/seed.ts", "prisma/seed-demo.ts", "scripts/**", "**/*.test.ts"],
     rules: { "no-console": "off" },
   },
   {

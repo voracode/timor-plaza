@@ -1,0 +1,113 @@
+{
+  "Happenings": {
+    "title": "Promoções e Eventos",
+    "intro": "Mercados, espetáculos ao vivo, livestreams semanais e ofertas especiais no Timor Plaza.",
+    "tabs": {
+      "all": "Tudo",
+      "EVENT": "Eventos",
+      "PROMO": "Promoções",
+      "NEWS": "Notícias",
+      "cinema": "Cinema"
+    },
+    "types": {
+      "EVENT": "Evento",
+      "PROMO": "Promoção",
+      "NEWS": "Notícia"
+    },
+    "nextOccurrence": "Próximo: {when}",
+    "liveNow": "A decorrer",
+    "startsOn": "Começa {date}",
+    "endsOn": "Até {date}",
+    "endsToday": "Termina hoje",
+    "endsTomorrow": "Termina amanhã",
+    "endsInDays": "Termina em {days} dias",
+    "minSpend": "Compra mínima {amount}",
+    "location": "Local",
+    "atTenant": "Em {tenant}",
+    "noItems": "Nada agendado de momento",
+    "noItemsHint": "Volte em breve — novos eventos e ofertas são adicionados regularmente.",
+    "back": "Voltar a Promoções e Eventos",
+    "timesDili": "Todas as horas são apresentadas em hora de Díli (UTC+9)."
+  },
+  "Cinema": {
+    "title": "Cinema",
+    "intro": "Em exibição e brevemente no Cinema Timor Plaza.",
+    "nowShowing": "Em exibição",
+    "comingSoon": "Brevemente",
+    "showtimes": "Sessões",
+    "noShowtimes": "Sem sessões programadas",
+    "ticket": "Bilhete {price}",
+    "minutes": "{minutes} min",
+    "rating": "Classificação {rating}",
+    "trailer": "Ver trailer",
+    "closeTrailer": "Fechar trailer",
+    "emptyTitle": "As sessões serão divulgadas em breve",
+    "emptyBody": "Siga as nossas redes sociais ou contacte-nos para saber a programação mais recente do cinema.",
+    "releases": "Estreia {date}",
+    "today": "Hoje",
+    "tomorrow": "Amanhã",
+    "timesDili": "As sessões estão em hora de Díli."
+  },
+  "Careers": {
+    "title": "Carreiras",
+    "intro": "Junte-se à equipa por trás do principal espaço de comércio, hotelaria e negócios de Díli.",
+    "workingTitle": "Trabalhar no Timor Plaza – Dili Central",
+    "workingBody": "Retalho, hotel, manutenção, finanças, marketing e mais — a Dili Development Company oferece carreiras em doze departamentos, em Díli e Hera.",
+    "videoTitle": "Dili Development Company: Together We Grow",
+    "watchOnYoutube": "Ver no YouTube",
+    "playVideo": "Reproduzir vídeo",
+    "openRoles": "Vagas abertas",
+    "roleCount": "{count} vagas abertas",
+    "allDepartments": "Todos os departamentos",
+    "noRoles": "Não há vagas abertas de momento",
+    "noRolesBody": "Envie-nos o seu CV para o nosso banco de talentos e contactaremos quando surgir uma vaga adequada.",
+    "mandarin": "Mandarim obrigatório",
+    "locations": {
+      "DILI": "Díli",
+      "HERA": "Hera"
+    },
+    "types": {
+      "FULL_TIME": "Tempo inteiro",
+      "PART_TIME": "Tempo parcial",
+      "CONTRACT": "Contrato"
+    },
+    "deadline": "Candidaturas até {date}",
+    "posted": "Publicado em {date}",
+    "salary": "Salário {range}",
+    "apply": "Candidatar-me",
+    "backToJobs": "Voltar a todas as vagas",
+    "description": "Sobre a função",
+    "requirements": "Requisitos",
+    "descriptionEmpty": "Os detalhes desta função serão partilhados durante o processo de candidatura.",
+    "talentTitle": "Não encontra a vaga que procura?",
+    "talentBody": "Junte-se ao nosso banco de talentos. Fale-nos de si e anexe o seu CV; entraremos em contacto quando houver algo adequado.",
+    "hrContact": "Dúvidas? Escreva para {email}"
+  },
+  "Apply": {
+    "title": "Candidatura a {role}",
+    "talentTitle": "Junte-se ao nosso banco de talentos",
+    "fullName": "Nome completo",
+    "email": "Endereço de email",
+    "phone": "Telefone / WhatsApp",
+    "coverLetter": "Carta de apresentação (opcional)",
+    "coverHint": "Algumas linhas sobre si e o seu interesse.",
+    "resume": "Currículo / CV",
+    "resumeHint": "PDF ou Word (.docx), até 10 MB",
+    "department": "Departamento preferido",
+    "anyDepartment": "Qualquer departamento",
+    "consent": "Concordo que a Dili Development Company guarde a minha candidatura e me contacte sobre vagas.",
+    "submit": "Enviar candidatura",
+    "sending": "A enviar…",
+    "success": "Obrigado! A sua candidatura foi recebida.",
+    "errors": {
+      "generic": "Algo correu mal. Tente novamente.",
+      "fields": "Verifique os campos assinalados.",
+      "fileType": "Anexe um ficheiro PDF ou Word (.docx).",
+      "fileSize": "O ficheiro é maior do que 10 MB.",
+      "duplicate": "Já se candidatou recentemente. A nossa equipa de RH entrará em contacto.",
+      "rateLimited": "Demasiadas tentativas. Tente novamente mais tarde.",
+      "closed": "Esta vaga já não está aberta.",
+      "consent": "Aceite a declaração de consentimento."
+    }
+  }
+}

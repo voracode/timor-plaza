@@ -1,0 +1,90 @@
+{
+  "About": {
+    "title": "About Timor Plaza",
+    "intro": "Dili's premier retail, hospitality and business precinct — built and operated by Dili Development Company Lda., part of The Jape Group of Companies.",
+    "groupTitle": "The Jape Group",
+    "groupBody": "Founded in 1976 by Mr. Jape Kong Su in Darwin, Northern Territory, the family-owned Jape Group has its origins in Timor-Leste. It expanded into commercial property in Darwin's city centre in the 1980s and opened Jape Homemaker Village in 1989.",
+    "timelineTitle": "Our story",
+    "timelineIntro": "From a family business in Darwin to Dili's Central Business District.",
+    "timeline": {
+      "founded": {
+        "year": "1976",
+        "title": "The Jape Group is founded",
+        "body": "Mr. Jape Kong Su founds the family-owned group in Darwin, Northern Territory, with its origins in Timor-Leste."
+      },
+      "darwin": {
+        "year": "1980s",
+        "title": "Darwin city-centre property",
+        "body": "The group expands into commercial property in the heart of Darwin."
+      },
+      "homemaker": {
+        "year": "1989",
+        "title": "Jape Homemaker Village",
+        "body": "Jape Homemaker Village opens in Darwin."
+      },
+      "opening": {
+        "year": "October 2011",
+        "title": "Timor Plaza opens",
+        "body": "Phase 1 opens as Dili's premier retail and lifestyle mall."
+      },
+      "centre": {
+        "year": "Today",
+        "title": "Centre Court & Hotel",
+        "body": "Timor Plaza Centre Court is a social, cultural and commercial arena, and Timor Plaza Hotel & Restaurant offers accommodation, conventions, VIP visits and conference facilities."
+      },
+      "cbd": {
+        "year": "Today",
+        "title": "A growing Central Business District",
+        "body": "CBD 10 is complete, and the multi-building Central Business District — CBD 1, 2, 3, 4 and 10 — continues to grow in the heart of Dili."
+      }
+    },
+    "cbdTitle": "The Central Business District",
+    "cbdBody": "Offices, banks, embassies and retail across a growing group of buildings next to the Mall.",
+    "anchorsTitle": "Key anchors",
+    "anchorsBody": "Timor GAP E.P., Timor-Leste's National Oil Company, major banks and telecoms, the Food Court and Timor-Leste's first Burger King franchise all call Timor Plaza home.",
+    "videoTitle": "Jape Group International – About us",
+    "operatorTitle": "Operated by"
+  },
+  "Contact": {
+    "title": "Contact",
+    "intro": "We would love to hear from you.",
+    "fasterResponse": "For a faster response, connect with us directly:",
+    "whatsappConcierge": "WhatsApp Concierge",
+    "phone": "Phone",
+    "address": "Address",
+    "hours": "Opening hours",
+    "hoursUnknown": "Opening hours will be published soon. Please call or message us.",
+    "mapTitle": "Find us",
+    "loadMap": "Load interactive map",
+    "mapPrivacy": "Loading the map connects to Google Maps.",
+    "openMaps": "Open in Google Maps",
+    "hr": "Careers & HR",
+    "formTitle": "Send us a message",
+    "socialTitle": "Follow Timor Plaza",
+    "socialBody": "Find us on Facebook, Instagram and YouTube."
+  },
+  "ContactForm": {
+    "department": "Department",
+    "departments": {
+      "GENERAL": "General enquiries",
+      "LEASING": "Leasing",
+      "MARKETING_EVENTS": "Marketing & events",
+      "HOTEL": "Hotel",
+      "CENTRE_MANAGEMENT": "Centre management",
+      "HR": "Careers & HR"
+    },
+    "fullName": "Full name",
+    "email": "Email address",
+    "phone": "Phone (optional)",
+    "company": "Company (optional)",
+    "message": "Your message",
+    "send": "Send message",
+    "sending": "Sending…",
+    "success": "Thank you! We have received your message.",
+    "errors": {
+      "generic": "Something went wrong. Please try again.",
+      "fields": "Please check the highlighted fields.",
+      "rateLimited": "Too many attempts. Please try again later."
+    }
+  }
+}

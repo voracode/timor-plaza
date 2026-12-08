@@ -1,0 +1,103 @@
+{
+  "Brand": {
+    "name": "Timor Plaza",
+    "tagline": "Dili Central",
+    "logoAlt": "Timor Plaza — Dili Central"
+  },
+  "Nav": {
+    "home": "Home",
+    "about": "About",
+    "promosEvents": "Promos & Events",
+    "storesDining": "Stores & Dining",
+    "corporateLeasing": "Corporate & Leasing",
+    "careers": "Careers",
+    "contact": "Contact",
+    "menu": "Menu",
+    "closeMenu": "Close menu",
+    "primaryLabel": "Primary navigation"
+  },
+  "Language": {
+    "label": "Language",
+    "switchTo": "Switch language"
+  },
+  "Common": {
+    "skipToContent": "Skip to content",
+    "openNow": "Open now",
+    "closed": "Closed",
+    "opensAt": "Opens {time}",
+    "closesAt": "Closes {time}",
+    "hoursNotListed": "Hours not listed",
+    "search": "Search",
+    "getDirections": "Get directions",
+    "learnMore": "Learn more",
+    "viewAll": "View all",
+    "readMore": "Read more",
+    "previous": "Previous",
+    "next": "Next",
+    "page": "Page {page} of {pages}",
+    "results": "{count} results",
+    "noResults": "No results",
+    "clearFilters": "Clear filters",
+    "all": "All",
+    "call": "Call",
+    "whatsapp": "WhatsApp",
+    "email": "Email",
+    "website": "Website",
+    "phone": "Phone",
+    "address": "Address",
+    "featured": "Featured",
+    "loading": "Loading…",
+    "close": "Close",
+    "required": "Required"
+  },
+  "NotFound": {
+    "title": "Page not found",
+    "body": "The page you're looking for doesn't exist or has moved.",
+    "backHome": "Back to Timor Plaza"
+  },
+  "Search": {
+    "open": "Search",
+    "title": "Search Timor Plaza",
+    "placeholder": "Search stores, dining, offices, events and jobs…",
+    "hint": "Type at least 2 characters to search.",
+    "empty": "Nothing found for “{query}”.",
+    "error": "Search is unavailable right now. Please try again.",
+    "searching": "Searching…",
+    "close": "Close search",
+    "navigateHint": "↑↓ to navigate · Enter to open · Esc to close",
+    "groups": {
+      "stores": "Stores",
+      "dining": "Dining",
+      "corporate": "Corporate & Embassies",
+      "events": "Events & Promos",
+      "jobs": "Careers"
+    }
+  },
+  "Footer": {
+    "operatedBy": "Operated by {operator}, part of {group}.",
+    "rights": "All rights reserved.",
+    "explore": "Explore",
+    "visit": "Visit us",
+    "follow": "Follow us",
+    "newsletterTitle": "Plaza News & Announcements",
+    "newsletterBody": "Events, offers and news from Timor Plaza, straight to your inbox.",
+    "contactUs": "Contact us"
+  },
+  "Newsletter": {
+    "email": "Email address",
+    "submit": "Subscribe",
+    "sending": "Subscribing…",
+    "success": "Thank you! You are subscribed.",
+    "error": "We could not subscribe you. Please check your email address.",
+    "limited": "Too many attempts. Please try again later.",
+    "privacy": "We only use your email to send Plaza news. Unsubscribe any time."
+  },
+  "Whatsapp": {
+    "label": "Chat with our WhatsApp concierge"
+  },
+  "Social": {
+    "facebook": "Facebook",
+    "instagram": "Instagram",
+    "youtube": "YouTube"
+  }
+}

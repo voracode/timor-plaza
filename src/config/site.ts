@@ -40,6 +40,38 @@ export const siteConfig = {
   },
 } as const;
 
+export interface SocialLink {
+  network: "facebook" | "instagram" | "youtube";
+  /** Visible / accessible name, e.g. "@timorplazadili". */
+  label: string;
+  href: string;
+}
+
+/**
+ * Public links for the social channels. Facebook and Instagram use their
+ * handles; for YouTube only the channel *names* are known, so those links open
+ * a YouTube search for the channel until an exact channel URL is configured.
+ */
+export function buildSocialLinks(social: {
+  facebook: { handle: string; label: string };
+  instagram: string[];
+  youtube: string[];
+}): SocialLink[] {
+  return [
+    { network: "facebook", label: social.facebook.label, href: `https://www.facebook.com/${social.facebook.handle}` },
+    ...social.instagram.map((h) => ({
+      network: "instagram" as const,
+      label: `@${h}`,
+      href: `https://www.instagram.com/${h}`,
+    })),
+    ...social.youtube.map((name) => ({
+      network: "youtube" as const,
+      label: name,
+      href: `https://www.youtube.com/results?search_query=${encodeURIComponent(name)}`,
+    })),
+  ];
+}
+
 export function formattedAddress(): string {
   const a = siteConfig.address;
   return `${a.street}, ${a.district}, ${a.city}, ${a.country}`;

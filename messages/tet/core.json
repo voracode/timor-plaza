@@ -1,0 +1,103 @@
+{
+  "Brand": {
+    "name": "Timor Plaza",
+    "tagline": "Dili Central",
+    "logoAlt": "Timor Plaza — Dili Central"
+  },
+  "Nav": {
+    "home": "Uma",
+    "about": "Kona-ba",
+    "promosEvents": "Promosaun no Eventu",
+    "storesDining": "Loja no Fatin Han",
+    "corporateLeasing": "Korporativu no Arrendamentu",
+    "careers": "Karreira",
+    "contact": "Kontaktu",
+    "menu": "Menu",
+    "closeMenu": "Taka menu",
+    "primaryLabel": "Navigasaun prinsipál"
+  },
+  "Language": {
+    "label": "Lian",
+    "switchTo": "Troka lian"
+  },
+  "Common": {
+    "skipToContent": "Hakat ba konteúdu",
+    "openNow": "Loke agora",
+    "closed": "Taka",
+    "opensAt": "Loke tuku {time}",
+    "closesAt": "Taka tuku {time}",
+    "hoursNotListed": "Oras la hatudu",
+    "search": "Buka",
+    "getDirections": "Hetan dalan",
+    "learnMore": "Hatene liu tan",
+    "viewAll": "Haree hotu",
+    "readMore": "Lee liu tan",
+    "previous": "Molok",
+    "next": "Tuir mai",
+    "page": "Pájina {page} husi {pages}",
+    "results": "rezultadu {count}",
+    "noResults": "La iha rezultadu",
+    "clearFilters": "Hamoos filtru",
+    "all": "Hotu",
+    "call": "Telefone",
+    "whatsapp": "WhatsApp",
+    "email": "Email",
+    "website": "Website",
+    "phone": "Telefone",
+    "address": "Enderesu",
+    "featured": "Destake",
+    "loading": "Karga…",
+    "close": "Taka",
+    "required": "Presiza"
+  },
+  "NotFound": {
+    "title": "Pájina la hetan",
+    "body": "Pájina ne'ebé ita buka la existe ka muda ona.",
+    "backHome": "Fila ba Timor Plaza"
+  },
+  "Search": {
+    "open": "Buka",
+    "title": "Buka iha Timor Plaza",
+    "placeholder": "Buka loja, fatin han, eskritóriu, eventu no vaga…",
+    "hint": "Hakerek karakter 2 ka liu atu buka.",
+    "empty": "La hetan buat ida ba “{query}”.",
+    "error": "Buka la servisu agora. Favór koko fali.",
+    "searching": "Buka…",
+    "close": "Taka buka",
+    "navigateHint": "↑↓ atu muda · Enter atu loke · Esc atu taka",
+    "groups": {
+      "stores": "Loja",
+      "dining": "Fatin Han",
+      "corporate": "Korporativu no Embaixada",
+      "events": "Eventu no Promosaun",
+      "jobs": "Karreira"
+    }
+  },
+  "Footer": {
+    "operatedBy": "Jere husi {operator}, parte husi {group}.",
+    "rights": "Direitu hotu rezerva.",
+    "explore": "Esplora",
+    "visit": "Vizita ami",
+    "follow": "Tuir ami",
+    "newsletterTitle": "Notísia no Anúnsiu Plaza",
+    "newsletterBody": "Eventu, oferta no notísia husi Timor Plaza, direta ba ita-nia email.",
+    "contactUs": "Kontaktu ami"
+  },
+  "Newsletter": {
+    "email": "Enderesu email",
+    "submit": "Asina",
+    "sending": "Prosesu…",
+    "success": "Obrigadu! Ita asina ona.",
+    "error": "Ami la bele asina ita. Favór verifika ita-nia enderesu email.",
+    "limited": "Tentativa barak liu. Favór koko fali ba kleur.",
+    "privacy": "Ami uza ita-nia email de'it atu haruka notísia Plaza. Ita bele hapara bainhira de'it."
+  },
+  "Whatsapp": {
+    "label": "Papa ho ami-nia konsierje iha WhatsApp"
+  },
+  "Social": {
+    "facebook": "Facebook",
+    "instagram": "Instagram",
+    "youtube": "YouTube"
+  }
+}

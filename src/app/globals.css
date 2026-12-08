@@ -23,12 +23,21 @@
   --color-ocean: #0284c7;
   --color-emerald: #16a34a;
 
-  /* AA-safe text variants on white / alabaster (>= 4.5:1) */
-  --color-crimson-ink: #be123c;
-  --color-amber-ink: #92400e;
-  --color-teal-ink: #0f766e;
-  --color-ocean-ink: #0369a1;
-  --color-emerald-ink: #15803d;
+  /* AA-safe text variants (>= 4.5:1). They follow the theme: darker on light surfaces,
+     lighter on dark ones, so the same class works in both modes. */
+  --color-crimson-ink: var(--tp-crimson-ink);
+  --color-amber-ink: var(--tp-amber-ink);
+  --color-teal-ink: var(--tp-teal-ink);
+  --color-ocean-ink: var(--tp-ocean-ink);
+  --color-emerald-ink: var(--tp-emerald-ink);
+
+  /* Logo mark colours (sampled from the supplied artwork) for decorative squares */
+  --color-mark-red: #e5322e;
+  --color-mark-orange: #f1812d;
+  --color-mark-yellow: #ffd022;
+  --color-mark-green: #039743;
+  --color-mark-lime: #95c13a;
+  --color-mark-blue: #009fd6;
 
   /* Semantic surface tokens (swapped for dark mode below) */
   --color-background: var(--tp-background);
@@ -49,6 +58,11 @@
   --tp-foreground: #0f172a;
   --tp-muted: #475569;
   --tp-line: #e2e8f0;
+  --tp-crimson-ink: #be123c;
+  --tp-amber-ink: #92400e;
+  --tp-teal-ink: #0f766e;
+  --tp-ocean-ink: #0369a1;
+  --tp-emerald-ink: #15803d;
   color-scheme: light;
 }
 
@@ -57,8 +71,13 @@
     --tp-background: #0b1220;
     --tp-surface: #111a2e;
     --tp-foreground: #f1f5f9;
-    --tp-muted: #94a3b8;
-    --tp-line: #1e293b;
+    --tp-muted: #a8b5c7;
+    --tp-line: #243047;
+    --tp-crimson-ink: #fda4af;
+    --tp-amber-ink: #fcd34d;
+    --tp-teal-ink: #5eead4;
+    --tp-ocean-ink: #7dd3fc;
+    --tp-emerald-ink: #86efac;
     color-scheme: dark;
   }
 }
@@ -67,8 +86,13 @@
   --tp-background: #0b1220;
   --tp-surface: #111a2e;
   --tp-foreground: #f1f5f9;
-  --tp-muted: #94a3b8;
-  --tp-line: #1e293b;
+  --tp-muted: #a8b5c7;
+  --tp-line: #243047;
+  --tp-crimson-ink: #fda4af;
+  --tp-amber-ink: #fcd34d;
+  --tp-teal-ink: #5eead4;
+  --tp-ocean-ink: #7dd3fc;
+  --tp-emerald-ink: #86efac;
   color-scheme: dark;
 }
 
@@ -93,6 +117,51 @@ body {
     animation-duration: 0.01ms !important;
     transition-duration: 0.01ms !important;
   }
+}
+
+/* Admin-authored rich text (already sanitised on the server to a tiny safe subset). */
+.rich-text {
+  line-height: 1.7;
+}
+.rich-text > * + * {
+  margin-top: 1em;
+}
+.rich-text h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  margin-top: 1.6em;
+}
+.rich-text h3,
+.rich-text h4 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-top: 1.4em;
+}
+.rich-text ul {
+  list-style: disc;
+  padding-left: 1.4em;
+}
+.rich-text ol {
+  list-style: decimal;
+  padding-left: 1.4em;
+}
+.rich-text li + li {
+  margin-top: 0.35em;
+}
+.rich-text a {
+  color: var(--color-ocean-ink);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.rich-text blockquote {
+  border-left: 3px solid var(--color-teal);
+  padding-left: 1em;
+  color: var(--color-muted);
+}
+.rich-text hr {
+  border: 0;
+  border-top: 1px solid var(--color-line);
 }
 
 :focus-visible {

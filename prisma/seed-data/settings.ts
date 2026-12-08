@@ -42,6 +42,9 @@ export const siteSettings: { key: string; valueJson: unknown }[] = [
       currency: siteConfig.currency,
     },
   },
+  // Not on the old site: set in Admin → Settings once confirmed.
+  { key: "openingHours", valueJson: { mall: null } },
+  { key: "videos", valueJson: { aboutYoutubeId: null, careersYoutubeId: null } },
   {
     key: "hero",
     valueJson: {

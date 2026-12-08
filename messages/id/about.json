@@ -1,0 +1,90 @@
+{
+  "About": {
+    "title": "Tentang Timor Plaza",
+    "intro": "Kawasan ritel, perhotelan, dan bisnis terkemuka di Dili — dibangun dan dioperasikan oleh Dili Development Company Lda., bagian dari The Jape Group of Companies.",
+    "groupTitle": "Jape Group",
+    "groupBody": "Didirikan pada 1976 oleh Mr. Jape Kong Su di Darwin, Northern Territory, Jape Group yang dimiliki keluarga ini berasal dari Timor-Leste. Pada 1980-an grup ini memperluas usaha ke properti komersial di pusat kota Darwin dan membuka Jape Homemaker Village pada 1989.",
+    "timelineTitle": "Kisah kami",
+    "timelineIntro": "Dari usaha keluarga di Darwin hingga Kawasan Pusat Bisnis Dili.",
+    "timeline": {
+      "founded": {
+        "year": "1976",
+        "title": "Jape Group berdiri",
+        "body": "Mr. Jape Kong Su mendirikan grup keluarga ini di Darwin, Northern Territory, dengan akar dari Timor-Leste."
+      },
+      "darwin": {
+        "year": "1980-an",
+        "title": "Properti di pusat kota Darwin",
+        "body": "Grup memperluas usaha ke properti komersial di jantung kota Darwin."
+      },
+      "homemaker": {
+        "year": "1989",
+        "title": "Jape Homemaker Village",
+        "body": "Jape Homemaker Village dibuka di Darwin."
+      },
+      "opening": {
+        "year": "Oktober 2011",
+        "title": "Timor Plaza dibuka",
+        "body": "Tahap 1 dibuka sebagai pusat perbelanjaan dan gaya hidup terkemuka di Dili."
+      },
+      "centre": {
+        "year": "Hari ini",
+        "title": "Centre Court & Hotel",
+        "body": "Timor Plaza Centre Court adalah arena sosial, budaya, dan komersial, sedangkan Timor Plaza Hotel & Restaurant menyediakan akomodasi, konvensi, kunjungan VIP, dan fasilitas konferensi."
+      },
+      "cbd": {
+        "year": "Hari ini",
+        "title": "Kawasan Pusat Bisnis yang terus tumbuh",
+        "body": "CBD 10 telah rampung, dan Kawasan Pusat Bisnis multi-gedung — CBD 1, 2, 3, 4, dan 10 — terus berkembang di jantung kota Dili."
+      }
+    },
+    "cbdTitle": "Kawasan Pusat Bisnis",
+    "cbdBody": "Kantor, bank, kedutaan, dan ritel di sekelompok gedung yang terus bertambah di samping Mall.",
+    "anchorsTitle": "Penyewa utama",
+    "anchorsBody": "Timor GAP E.P., Perusahaan Minyak Nasional Timor-Leste, bank dan operator telekomunikasi besar, Food Court, serta waralaba Burger King pertama di Timor-Leste semuanya berada di Timor Plaza.",
+    "videoTitle": "Jape Group International – About us",
+    "operatorTitle": "Dioperasikan oleh"
+  },
+  "Contact": {
+    "title": "Kontak",
+    "intro": "Kami senang mendengar dari Anda.",
+    "fasterResponse": "Untuk respons lebih cepat, hubungi kami langsung:",
+    "whatsappConcierge": "Concierge WhatsApp",
+    "phone": "Telepon",
+    "address": "Alamat",
+    "hours": "Jam operasional",
+    "hoursUnknown": "Jam operasional akan segera dipublikasikan. Silakan telepon atau kirim pesan kepada kami.",
+    "mapTitle": "Temukan kami",
+    "loadMap": "Muat peta interaktif",
+    "mapPrivacy": "Memuat peta akan terhubung ke Google Maps.",
+    "openMaps": "Buka di Google Maps",
+    "hr": "Karier & HR",
+    "formTitle": "Kirim pesan kepada kami",
+    "socialTitle": "Ikuti Timor Plaza",
+    "socialBody": "Temukan kami di Facebook, Instagram, dan YouTube."
+  },
+  "ContactForm": {
+    "department": "Departemen",
+    "departments": {
+      "GENERAL": "Pertanyaan umum",
+      "LEASING": "Penyewaan",
+      "MARKETING_EVENTS": "Pemasaran & acara",
+      "HOTEL": "Hotel",
+      "CENTRE_MANAGEMENT": "Manajemen pusat",
+      "HR": "Karier & HR"
+    },
+    "fullName": "Nama lengkap",
+    "email": "Alamat email",
+    "phone": "Telepon (opsional)",
+    "company": "Perusahaan (opsional)",
+    "message": "Pesan Anda",
+    "send": "Kirim pesan",
+    "sending": "Mengirim…",
+    "success": "Terima kasih! Pesan Anda telah kami terima.",
+    "errors": {
+      "generic": "Terjadi kesalahan. Silakan coba lagi.",
+      "fields": "Periksa kolom yang ditandai.",
+      "rateLimited": "Terlalu banyak percobaan. Silakan coba lagi nanti."
+    }
+  }
+}
