@@ -1,0 +1,90 @@
+{
+  "About": {
+    "title": "Giới thiệu Timor Plaza",
+    "intro": "Khu phức hợp bán lẻ, khách sạn và kinh doanh hàng đầu của Dili — do Dili Development Company Lda., thành viên của The Jape Group of Companies, xây dựng và vận hành.",
+    "groupTitle": "The Jape Group",
+    "groupBody": "Được ông Jape Kong Su thành lập năm 1976 tại Darwin, Lãnh thổ phía Bắc, Jape Group là tập đoàn gia đình có nguồn gốc từ Timor-Leste. Tập đoàn mở rộng sang bất động sản thương mại tại trung tâm thành phố Darwin vào thập niên 1980 và khai trương Jape Homemaker Village năm 1989.",
+    "timelineTitle": "Câu chuyện của chúng tôi",
+    "timelineIntro": "Từ một doanh nghiệp gia đình ở Darwin đến Khu thương mại trung tâm của Dili.",
+    "timeline": {
+      "founded": {
+        "year": "1976",
+        "title": "The Jape Group được thành lập",
+        "body": "Ông Jape Kong Su thành lập tập đoàn gia đình tại Darwin, Lãnh thổ phía Bắc, với nguồn gốc từ Timor-Leste."
+      },
+      "darwin": {
+        "year": "Thập niên 1980",
+        "title": "Bất động sản trung tâm thành phố Darwin",
+        "body": "Tập đoàn mở rộng sang bất động sản thương mại giữa lòng Darwin."
+      },
+      "homemaker": {
+        "year": "1989",
+        "title": "Jape Homemaker Village",
+        "body": "Jape Homemaker Village khai trương tại Darwin."
+      },
+      "opening": {
+        "year": "Tháng 10/2011",
+        "title": "Timor Plaza khai trương",
+        "body": "Giai đoạn 1 khai trương, trở thành trung tâm thương mại và phong cách sống hàng đầu của Dili."
+      },
+      "centre": {
+        "year": "Ngày nay",
+        "title": "Centre Court & Khách sạn",
+        "body": "Timor Plaza Centre Court là không gian giao lưu xã hội, văn hóa và thương mại, còn Timor Plaza Hotel & Restaurant cung cấp dịch vụ lưu trú, hội nghị, đón tiếp khách VIP và cơ sở vật chất cho hội thảo."
+      },
+      "cbd": {
+        "year": "Ngày nay",
+        "title": "Khu thương mại trung tâm đang phát triển",
+        "body": "CBD 10 đã hoàn thành, và Khu thương mại trung tâm gồm nhiều tòa nhà — CBD 1, 2, 3, 4 và 10 — tiếp tục phát triển giữa lòng Dili."
+      }
+    },
+    "cbdTitle": "Khu thương mại trung tâm",
+    "cbdBody": "Văn phòng, ngân hàng, đại sứ quán và bán lẻ trong quần thể các tòa nhà đang mở rộng, liền kề trung tâm thương mại.",
+    "anchorsTitle": "Các đơn vị chủ chốt",
+    "anchorsBody": "Timor GAP E.P., Công ty Dầu khí Quốc gia của Timor-Leste, các ngân hàng và nhà mạng viễn thông lớn, khu ẩm thực và thương hiệu nhượng quyền Burger King đầu tiên của Timor-Leste đều đặt tại Timor Plaza.",
+    "videoTitle": "Jape Group International – Giới thiệu",
+    "operatorTitle": "Đơn vị vận hành"
+  },
+  "Contact": {
+    "title": "Liên hệ",
+    "intro": "Chúng tôi rất mong được lắng nghe quý khách.",
+    "fasterResponse": "Để được phản hồi nhanh hơn, hãy liên hệ trực tiếp với chúng tôi:",
+    "whatsappConcierge": "Trợ lý WhatsApp",
+    "phone": "Điện thoại",
+    "address": "Địa chỉ",
+    "hours": "Giờ mở cửa",
+    "hoursUnknown": "Giờ mở cửa sẽ sớm được công bố. Vui lòng gọi điện hoặc nhắn tin cho chúng tôi.",
+    "mapTitle": "Tìm chúng tôi",
+    "loadMap": "Tải bản đồ tương tác",
+    "mapPrivacy": "Khi tải bản đồ, trang sẽ kết nối đến Google Maps.",
+    "openMaps": "Mở trong Google Maps",
+    "hr": "Tuyển dụng & Nhân sự",
+    "formTitle": "Gửi tin nhắn cho chúng tôi",
+    "socialTitle": "Theo dõi Timor Plaza",
+    "socialBody": "Tìm chúng tôi trên Facebook, Instagram và YouTube."
+  },
+  "ContactForm": {
+    "department": "Bộ phận",
+    "departments": {
+      "GENERAL": "Yêu cầu chung",
+      "LEASING": "Cho thuê",
+      "MARKETING_EVENTS": "Tiếp thị & sự kiện",
+      "HOTEL": "Khách sạn",
+      "CENTRE_MANAGEMENT": "Quản lý trung tâm",
+      "HR": "Tuyển dụng & Nhân sự"
+    },
+    "fullName": "Họ và tên",
+    "email": "Địa chỉ email",
+    "phone": "Điện thoại (không bắt buộc)",
+    "company": "Công ty (không bắt buộc)",
+    "message": "Nội dung tin nhắn",
+    "send": "Gửi tin nhắn",
+    "sending": "Đang gửi…",
+    "success": "Cảm ơn quý khách! Chúng tôi đã nhận được tin nhắn của quý khách.",
+    "errors": {
+      "generic": "Đã xảy ra lỗi. Vui lòng thử lại.",
+      "fields": "Vui lòng kiểm tra các trường được đánh dấu.",
+      "rateLimited": "Quá nhiều lần thử. Vui lòng thử lại sau."
+    }
+  }
+}

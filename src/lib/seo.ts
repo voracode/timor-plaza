@@ -11,7 +11,21 @@ export function languageAlternates(path: string): Record<string, string> {
   };
 }
 
-const OG_LOCALE: Record<string, string> = { en: "en_US", tet: "pt_TL", pt: "pt_PT", id: "id_ID" };
+const OG_LOCALE: Record<string, string> = {
+  en: "en_US",
+  tet: "pt_TL",
+  pt: "pt_PT",
+  id: "id_ID",
+  ms: "ms_MY",
+  fil: "fil_PH",
+  km: "km_KH",
+  my: "my_MM",
+  th: "th_TH",
+  lo: "lo_LA",
+  vi: "vi_VN",
+  ko: "ko_KR",
+  ja: "ja_JP",
+};
 
 export interface PageMeta {
   locale: string;

@@ -37,7 +37,7 @@ export const siteSettings: { key: string; valueJson: unknown }[] = [
     key: "localization",
     valueJson: {
       defaultLocale: "en",
-      locales: ["en", "tet", "pt", "id"],
+      locales: ["en", "tet", "pt", "id", "ms", "fil", "km", "my", "th", "lo", "vi", "ko", "ja"],
       timeZone: siteConfig.timeZone,
       currency: siteConfig.currency,
     },

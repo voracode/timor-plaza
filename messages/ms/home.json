@@ -1,0 +1,198 @@
+{
+  "Home": {
+    "heroEyebrow": "Hab gaya hidup urban & perniagaan Dili",
+    "heroTitle": "Pasar Malam Sabtu — Tempat Dili Berhimpun",
+    "heroSubtitle": "Juadah Menyelerakan · Hiburan Langsung · Eratkan Komuniti · Saat Gembira",
+    "hero": {
+      "mall": {
+        "eyebrow": "Destinasi utama Timor-Leste",
+        "title": "Selamat Datang ke Timor Plaza",
+        "subtitle": "Beli-belah, Santapan, Gaya Hidup & Perniagaan di Jantung Dili",
+        "body": "Terokai kedai, hidangan antarabangsa, penginapan hotel dan hiburan kontemporari. Mercu tanda komersial Timor-Leste.",
+        "primary": "Terokai Direktori",
+        "secondary": "Rancang Lawatan Anda"
+      },
+      "hotel": {
+        "eyebrow": "Penginapan mewah & apartmen",
+        "title": "Hotel & Apartmen Timor Plaza",
+        "subtitle": "Penginapan Premium Anda di Dili",
+        "body": "Nikmati layanan bertaraf dunia, suite eksekutif kontemporari dan akses terus ke kompleks beli-belah, santapan dan perniagaan Dili. Sesuai untuk pengembara korporat dan tetamu santai.",
+        "primary": "Tempah Penginapan Anda",
+        "secondary": "Terokai Bangunan"
+      },
+      "market": {
+        "eyebrow": "Gaya hidup hujung minggu & komuniti",
+        "title": "Pasar Malam Sabtu",
+        "subtitle": "Tempat Dili Berhimpun",
+        "body": "Nikmati makanan jalanan tempatan dan antarabangsa, muzik langsung, gerai kraf artisan dan malam komuniti yang meriah di bawah bintang di Timor Plaza.",
+        "primary": "Terokai Gerai & Menu",
+        "secondary": "Jadual Acara"
+      },
+      "eventSchedule": "Jadual Acara",
+      "facts": {
+        "openDaily": "Buka setiap hari {from}–{to}",
+        "stores": "{count} kedai",
+        "dining": "{count} tempat makan",
+        "location": "Dili, Timor-Leste",
+        "hotelApartments": "Hotel & apartmen",
+        "mallAccess": "Akses terus ke Pusat Beli-belah",
+        "locationCentral": "Dili Central, Timor-Leste",
+        "weekly": "Setiap {day} {from}–{to}",
+        "liveMusic": "Muzik langsung & makanan jalanan",
+        "family": "Mesra keluarga",
+        "courtyard": "Halaman Timor Plaza, Dili"
+      }
+    },
+    "searchPlaceholder": "Cari kedai, restoran, pejabat, acara…",
+    "liveNow": "Berlangsung sekarang",
+    "nextUp": "Seterusnya: {when}",
+    "slideLabel": "Sorotan pilihan",
+    "goToSlide": "Pergi ke slaid {n}",
+    "pause": "Jeda tayangan slaid",
+    "play": "Mainkan tayangan slaid",
+    "ticker": { "shop": "Beli-belah", "dine": "Santap", "stay": "Menginap", "work": "Bekerja", "play": "Bermain", "gather": "Berhimpun" },
+    "worldsEyebrow": "Segalanya di satu tempat",
+    "worldsTitle": "Satu alamat untuk segala-galanya di Dili",
+    "statsLabels": { "stores": "Kedai", "dining": "Tempat makan", "corporate": "Syarikat & kedutaan", "happenings": "Aktiviti kini" },
+    "weeklyChip": "Setiap {day}",
+    "pillars": {
+      "food": {
+        "kicker": "Cari makanan",
+        "title": "Cari tempat makan",
+        "body": "Kedai makan, kafe, Medan Selera dan restoran.",
+        "stat": "{count} tempat makan",
+        "cta": "Terokai santapan"
+      },
+      "fun": {
+        "kicker": "Cari keseronokan",
+        "title": "Ketahui apa yang berlaku",
+        "body": "Waktu tayangan pawagam, persembahan langsung, Pasar Malam Sabtu, Siaran Langsung Pusat Beli-belah dan acara Centre Court.",
+        "stat": "{count} aktiviti kini",
+        "cta": "Lihat yang sedang berlangsung"
+      },
+      "business": {
+        "kicker": "Jalankan perniagaan",
+        "title": "Cari perniagaan & sewa ruang",
+        "body": "Pejabat korporat, kedutaan, hab perbankan, serta penyewaan pejabat, runcit dan atrium.",
+        "stat": "{count} syarikat & kedutaan",
+        "cta": "Terokai perniagaan"
+      }
+    },
+    "upcomingTitle": "Akan datang",
+    "upcomingIntro": "Yang berlangsung di Plaza",
+    "emptyEvents": "Acara baharu akan diumumkan tidak lama lagi.",
+    "featuredTitle": "Kedai & restoran pilihan",
+    "featuredIntro": "Sedikit gambaran tentang apa yang menanti anda di bawah satu bumbung.",
+    "anchorsTitle": "Penyewa utama kawasan ini",
+    "anchorsIntro": "Bank, telekomunikasi, tenaga dan banyak lagi — bersama Burger King pertama di Timor-Leste.",
+    "leaseTitle": "Mencari ruang di jantung Dili?",
+    "leaseBody": "Pejabat, unit runcit dan reruai atrium di seluruh Plaza dan bangunan CBD.",
+    "leaseCta": "Terokai penyewaan",
+    "socialTitle": "Ikuti Timor Plaza",
+    "socialBody": "Sorotan siaran langsung mingguan, malam pasar dan ketibaan baharu di saluran sosial kami."
+  },
+  "QuickLinks": {
+    "label": "Pautan pantas",
+    "specialOffers": "Tawaran Istimewa",
+    "storeDirectory": "Direktori Kedai",
+    "openingTimes": "Waktu Operasi",
+    "plazaNews": "Berita Plaza",
+    "eatingOut": "Makan di Luar",
+    "findContact": "Cari Kenalan",
+    "hint": {
+      "specialOffers": "Promosi & kempen",
+      "openingTimes": "Waktu pusat beli-belah & kedai",
+      "storeDirectory": "Kedai & perkhidmatan",
+      "plazaNews": "Pengumuman & kemas kini",
+      "eatingOut": "Restoran & medan selera",
+      "findContact": "Pejabat & kedutaan"
+    }
+  },
+  "News": {
+    "title": "Berita & Pengumuman Plaza",
+    "empty": "Tiada pengumuman buat masa ini."
+  },
+  "Directory": {
+    "storesTitle": "Kedai & Restoran",
+    "storesIntro": "Fesyen, elektronik, perbankan, kafe dan restoran — segalanya di bawah satu bumbung di jantung Dili.",
+    "corporateTitle": "Pejabat Korporat & Kedutaan",
+    "corporateIntro": "Bank, syarikat tenaga, firma guaman, syarikat telekomunikasi dan misi diplomatik yang berpangkalan di Timor Plaza.",
+    "searchLabel": "Cari dalam direktori",
+    "searchPlaceholder": "Cari mengikut nama…",
+    "searchButton": "Cari",
+    "filterGroup": "Jenis",
+    "filterCategory": "Kategori",
+    "filterBuilding": "Bangunan",
+    "filterFloor": "Tingkat",
+    "groups": {
+      "all": "Kedai & Restoran",
+      "stores": "Kedai",
+      "dining": "Restoran"
+    },
+    "showing": "Menunjukkan {from}–{to} daripada {total}",
+    "noResults": "Tiada padanan dengan penapis anda",
+    "noResultsHint": "Cuba alih keluar penapis atau cari dengan nama lain.",
+    "mapTitle": "Penjelajah kawasan",
+    "mapHint": "Pilih bangunan untuk melihat apa yang ada di dalamnya.",
+    "mapSchematic": "Skematik — bukan mengikut skala.",
+    "mapAll": "Semua bangunan",
+    "mapCount": "{count} penyewa",
+    "unit": "Unit {unit}",
+    "unitLabel": "Unit",
+    "floorLabel": "Tingkat {floor}",
+    "location": "Lokasi",
+    "contact": "Hubungi",
+    "hours": "Waktu operasi",
+    "hoursUnknown": "Waktu operasi belum disenaraikan.",
+    "dayClosed": "Tutup",
+    "days": {
+      "mon": "Isnin",
+      "tue": "Selasa",
+      "wed": "Rabu",
+      "thu": "Khamis",
+      "fri": "Jumaat",
+      "sat": "Sabtu",
+      "sun": "Ahad"
+    },
+    "related": "Anda mungkin juga suka",
+    "backStores": "Kembali ke Kedai & Restoran",
+    "backCorporate": "Kembali ke Korporat & Kedutaan",
+    "visitWebsite": "Layari laman web",
+    "logoSoon": "Logo akan datang",
+    "tenantsCount": "{count} disenaraikan"
+  },
+  "Leasing": {
+    "title": "Penyewaan Komersial",
+    "intro": "Pejabat, unit runcit dan reruai atrium di Timor Plaza dan bangunan CBD.",
+    "tabCorporate": "Korporat & Kedutaan",
+    "tabLeasing": "Penyewaan",
+    "available": "Tersedia",
+    "reserved": "Ditempah",
+    "types": {
+      "RETAIL": "Runcit",
+      "OFFICE": "Pejabat",
+      "ATRIUM_BOOTH": "Reruai atrium",
+      "WAREHOUSE": "Gudang"
+    },
+    "area": "Keluasan",
+    "rate": "Kadar bulanan",
+    "ratePerSqm": "Setiap m²",
+    "sqm": "{value} m²",
+    "perMonth": "{amount} / bulan",
+    "floorplan": "Muat turun pelan lantai (PDF)",
+    "enquire": "Buat pertanyaan tentang ruang ini",
+    "amenities": "Kemudahan",
+    "filterType": "Jenis ruang",
+    "filterBuilding": "Bangunan",
+    "allTypes": "Semua jenis",
+    "allBuildings": "Semua bangunan",
+    "emptyTitle": "Tiada ruang disenaraikan buat masa ini",
+    "emptyBody": "Unit baharu ditambah dari semasa ke semasa. Hantarkan keperluan anda kepada kami dan pasukan penyewaan kami akan menghubungi anda.",
+    "formTitle": "Pertanyaan penyewaan",
+    "formIntro": "Beritahu kami apa yang anda cari dan pasukan penyewaan kami akan menghubungi anda.",
+    "interestedIn": "Berminat dengan",
+    "generalEnquiry": "Pertanyaan umum (tiada unit tertentu)",
+    "company": "Syarikat",
+    "budget": "Bajet bulanan (USD, pilihan)"
+  }
+}

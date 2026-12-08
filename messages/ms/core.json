@@ -1,0 +1,104 @@
+{
+  "Brand": {
+    "name": "Timor Plaza",
+    "tagline": "Dili Central",
+    "logoAlt": "Timor Plaza — Dili Central"
+  },
+  "Nav": {
+    "home": "Utama",
+    "about": "Tentang Kami",
+    "promosEvents": "Promosi & Acara",
+    "storesDining": "Kedai & Restoran",
+    "corporateLeasing": "Korporat & Penyewaan",
+    "careers": "Kerjaya",
+    "contact": "Hubungi Kami",
+    "menu": "Menu",
+    "closeMenu": "Tutup menu",
+    "primaryLabel": "Navigasi utama"
+  },
+  "Language": {
+    "label": "Bahasa",
+    "switchTo": "Tukar bahasa"
+  },
+  "Common": {
+    "skipToContent": "Langkau ke kandungan",
+    "backToTop": "Kembali ke atas",
+    "openNow": "Buka sekarang",
+    "closed": "Tutup",
+    "opensAt": "Buka pada {time}",
+    "closesAt": "Tutup pada {time}",
+    "hoursNotListed": "Waktu operasi tidak disenaraikan",
+    "search": "Cari",
+    "getDirections": "Dapatkan arah",
+    "learnMore": "Ketahui lebih lanjut",
+    "viewAll": "Lihat semua",
+    "readMore": "Baca lagi",
+    "previous": "Sebelumnya",
+    "next": "Seterusnya",
+    "page": "Halaman {page} daripada {pages}",
+    "results": "{count} hasil",
+    "noResults": "Tiada hasil",
+    "clearFilters": "Kosongkan penapis",
+    "all": "Semua",
+    "call": "Hubungi",
+    "whatsapp": "WhatsApp",
+    "email": "E-mel",
+    "website": "Laman web",
+    "phone": "Telefon",
+    "address": "Alamat",
+    "featured": "Pilihan",
+    "loading": "Memuatkan…",
+    "close": "Tutup",
+    "required": "Wajib"
+  },
+  "NotFound": {
+    "title": "Halaman tidak dijumpai",
+    "body": "Halaman yang anda cari tidak wujud atau telah dipindahkan.",
+    "backHome": "Kembali ke Timor Plaza"
+  },
+  "Search": {
+    "open": "Cari",
+    "title": "Cari di Timor Plaza",
+    "placeholder": "Cari kedai, restoran, pejabat, acara dan jawatan…",
+    "hint": "Taip sekurang-kurangnya 2 aksara untuk mencari.",
+    "empty": "Tiada hasil untuk “{query}”.",
+    "error": "Carian tidak tersedia buat masa ini. Sila cuba lagi.",
+    "searching": "Sedang mencari…",
+    "close": "Tutup carian",
+    "navigateHint": "↑↓ untuk navigasi · Enter untuk buka · Esc untuk tutup",
+    "groups": {
+      "stores": "Kedai",
+      "dining": "Restoran",
+      "corporate": "Korporat & Kedutaan",
+      "events": "Acara & Promosi",
+      "jobs": "Kerjaya"
+    }
+  },
+  "Footer": {
+    "operatedBy": "Dikendalikan oleh {operator}, sebahagian daripada {group}.",
+    "rights": "Hak cipta terpelihara.",
+    "explore": "Terokai",
+    "visit": "Kunjungi kami",
+    "follow": "Ikuti kami",
+    "newsletterTitle": "Berita & Pengumuman Plaza",
+    "newsletterBody": "Acara, tawaran dan berita daripada Timor Plaza, terus ke peti masuk anda.",
+    "contactUs": "Hubungi kami"
+  },
+  "Newsletter": {
+    "email": "Alamat e-mel",
+    "submit": "Langgan",
+    "sending": "Sedang melanggan…",
+    "success": "Terima kasih! Anda telah melanggan.",
+    "error": "Kami tidak dapat mendaftarkan langganan anda. Sila semak alamat e-mel anda.",
+    "limited": "Terlalu banyak percubaan. Sila cuba lagi kemudian.",
+    "privacy": "E-mel anda hanya digunakan untuk menghantar berita Plaza. Berhenti melanggan pada bila-bila masa."
+  },
+  "Whatsapp": {
+    "label": "Berbual dengan konsierj WhatsApp kami"
+  },
+  "Social": {
+    "facebook": "Facebook",
+    "instagram": "Instagram",
+    "youtube": "YouTube"
+  }
+}

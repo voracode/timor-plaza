@@ -22,12 +22,26 @@ const MS_PER_MINUTE = 60_000;
 const MS_PER_DAY = 24 * 60 * MS_PER_MINUTE;
 const DILI_OFFSET_MS = DILI_UTC_OFFSET_MINUTES * MS_PER_MINUTE;
 
-/** Maps our site locales to a BCP-47 tag Intl understands. Tetun has no CLDR data, so it uses Portuguese conventions. */
+/**
+ * Maps our site locales to a BCP-47 tag Intl understands. Tetun has no CLDR data, so it uses
+ * Portuguese conventions. Thai is pinned to the Gregorian calendar (not Buddhist-era years) and
+ * Khmer / Lao / Burmese to Latin digits, so dates and times match the opening-hours text, which
+ * is always written with digits 0–9.
+ */
 const INTL_LOCALES: Record<string, string> = {
   en: "en-US",
   tet: "pt-PT",
   pt: "pt-PT",
   id: "id-ID",
+  ms: "ms-MY",
+  fil: "fil-PH",
+  km: "km-KH-u-nu-latn",
+  my: "my-MM-u-nu-latn",
+  th: "th-TH-u-ca-gregory-nu-latn",
+  lo: "lo-LA-u-nu-latn",
+  vi: "vi-VN",
+  ko: "ko-KR",
+  ja: "ja-JP",
 };
 
 export function toIntlLocale(locale: string): string {

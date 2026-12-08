@@ -1,0 +1,90 @@
+{
+  "About": {
+    "title": "Timor Plazaについて",
+    "intro": "Diliを代表する商業、ホスピタリティ、ビジネスの複合エリア。The Jape Group of Companiesの一員であるDili Development Company Lda.が建設・運営しています。",
+    "groupTitle": "The Jape Group",
+    "groupBody": "1976年、Jape Kong Su氏がオーストラリア北部準州のダーウィンで創業した家族経営のJape Groupは、東ティモールにルーツを持ちます。1980年代にはダーウィン中心部の商業不動産へ事業を広げ、1989年にJape Homemaker Villageを開業しました。",
+    "timelineTitle": "私たちの歩み",
+    "timelineIntro": "ダーウィンの家族経営の会社から、Diliの中心業務地区へ。",
+    "timeline": {
+      "founded": {
+        "year": "1976",
+        "title": "The Jape Group創業",
+        "body": "Jape Kong Su氏が、東ティモールにルーツを持つ家族経営のグループを、北部準州のダーウィンで創業します。"
+      },
+      "darwin": {
+        "year": "1980年代",
+        "title": "ダーウィン中心部の不動産",
+        "body": "グループはダーウィン中心部の商業不動産へ事業を拡大します。"
+      },
+      "homemaker": {
+        "year": "1989",
+        "title": "Jape Homemaker Village",
+        "body": "Jape Homemaker Villageがダーウィンにオープンします。"
+      },
+      "opening": {
+        "year": "2011年10月",
+        "title": "Timor Plazaオープン",
+        "body": "第1期が、Diliを代表するリテール＆ライフスタイルモールとしてオープンします。"
+      },
+      "centre": {
+        "year": "現在",
+        "title": "センターコートとホテル",
+        "body": "Timor Plazaセンターコートは社交、文化、商業の舞台です。Timor Plaza Hotel & Restaurantでは、宿泊、コンベンション、VIPのご来訪、会議施設をご利用いただけます。"
+      },
+      "cbd": {
+        "year": "現在",
+        "title": "拡大を続ける中心業務地区",
+        "body": "CBD 10は完成しており、CBD 1、2、3、4、10からなる複数ビルの中心業務地区は、Diliの中心で成長を続けています。"
+      }
+    },
+    "cbdTitle": "中心業務地区",
+    "cbdBody": "モールに隣接する、拡大中のビル群に、オフィス、銀行、大使館、店舗が集まります。",
+    "anchorsTitle": "主要テナント",
+    "anchorsBody": "東ティモール国営石油会社のTimor GAP E.P.、主要銀行や通信会社、フードコート、東ティモール初のBurger Kingフランチャイズが、Timor Plazaに入居しています。",
+    "videoTitle": "Jape Group International – 会社紹介",
+    "operatorTitle": "運営会社"
+  },
+  "Contact": {
+    "title": "お問い合わせ",
+    "intro": "皆さまからのご連絡をお待ちしています。",
+    "fasterResponse": "お急ぎの場合は、こちらから直接ご連絡ください。",
+    "whatsappConcierge": "WhatsAppコンシェルジュ",
+    "phone": "電話",
+    "address": "住所",
+    "hours": "営業時間",
+    "hoursUnknown": "営業時間は近日掲載します。お電話またはメッセージでお問い合わせください。",
+    "mapTitle": "アクセス",
+    "loadMap": "インタラクティブマップを読み込む",
+    "mapPrivacy": "マップを読み込むとGoogleマップに接続します。",
+    "openMaps": "Googleマップで開く",
+    "hr": "採用・人事",
+    "formTitle": "メッセージを送る",
+    "socialTitle": "Timor Plazaをフォロー",
+    "socialBody": "Facebook、Instagram、YouTubeでもご覧いただけます。"
+  },
+  "ContactForm": {
+    "department": "部門",
+    "departments": {
+      "GENERAL": "一般のお問い合わせ",
+      "LEASING": "リーシング",
+      "MARKETING_EVENTS": "マーケティング＆イベント",
+      "HOTEL": "ホテル",
+      "CENTRE_MANAGEMENT": "センター管理",
+      "HR": "採用・人事"
+    },
+    "fullName": "氏名",
+    "email": "メールアドレス",
+    "phone": "電話番号（任意）",
+    "company": "会社名（任意）",
+    "message": "メッセージ",
+    "send": "送信する",
+    "sending": "送信中…",
+    "success": "ありがとうございます。メッセージを受け付けました。",
+    "errors": {
+      "generic": "問題が発生しました。もう一度お試しください。",
+      "fields": "ハイライトされた項目をご確認ください。",
+      "rateLimited": "試行回数が多すぎます。しばらくしてからもう一度お試しください。"
+    }
+  }
+}

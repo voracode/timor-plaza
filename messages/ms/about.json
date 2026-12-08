@@ -1,0 +1,90 @@
+{
+  "About": {
+    "title": "Tentang Timor Plaza",
+    "intro": "Kawasan runcit, perhotelan dan perniagaan terunggul di Dili — dibina dan dikendalikan oleh Dili Development Company Lda., sebahagian daripada The Jape Group of Companies.",
+    "groupTitle": "The Jape Group",
+    "groupBody": "Ditubuhkan pada 1976 oleh Mr. Jape Kong Su di Darwin, Northern Territory, Jape Group yang dimiliki keluarga ini berasal dari Timor-Leste. Kumpulan ini berkembang ke hartanah komersial di pusat bandar Darwin pada 1980-an dan membuka Jape Homemaker Village pada 1989.",
+    "timelineTitle": "Kisah kami",
+    "timelineIntro": "Daripada perniagaan keluarga di Darwin ke Pusat Daerah Perniagaan Dili.",
+    "timeline": {
+      "founded": {
+        "year": "1976",
+        "title": "The Jape Group ditubuhkan",
+        "body": "Mr. Jape Kong Su menubuhkan kumpulan milik keluarga ini di Darwin, Northern Territory, dengan asal-usulnya di Timor-Leste."
+      },
+      "darwin": {
+        "year": "1980-an",
+        "title": "Hartanah di pusat bandar Darwin",
+        "body": "Kumpulan ini berkembang ke hartanah komersial di jantung Darwin."
+      },
+      "homemaker": {
+        "year": "1989",
+        "title": "Jape Homemaker Village",
+        "body": "Jape Homemaker Village dibuka di Darwin."
+      },
+      "opening": {
+        "year": "Oktober 2011",
+        "title": "Timor Plaza dibuka",
+        "body": "Fasa 1 dibuka sebagai pusat beli-belah dan gaya hidup terunggul di Dili."
+      },
+      "centre": {
+        "year": "Kini",
+        "title": "Centre Court & Hotel",
+        "body": "Timor Plaza Centre Court ialah gelanggang sosial, budaya dan komersial, manakala Timor Plaza Hotel & Restaurant menawarkan penginapan, konvensyen, lawatan VIP dan kemudahan persidangan."
+      },
+      "cbd": {
+        "year": "Kini",
+        "title": "Pusat Daerah Perniagaan yang sedang berkembang",
+        "body": "CBD 10 telah siap, dan Pusat Daerah Perniagaan berbilang bangunan — CBD 1, 2, 3, 4 dan 10 — terus berkembang di jantung Dili."
+      }
+    },
+    "cbdTitle": "Pusat Daerah Perniagaan",
+    "cbdBody": "Pejabat, bank, kedutaan dan kedai runcit dalam sekumpulan bangunan yang sedang berkembang bersebelahan Pusat Beli-belah.",
+    "anchorsTitle": "Penyewa utama",
+    "anchorsBody": "Timor GAP E.P., Syarikat Minyak Nasional Timor-Leste, bank dan syarikat telekomunikasi utama, Medan Selera serta francais Burger King pertama di Timor-Leste semuanya berpangkalan di Timor Plaza.",
+    "videoTitle": "Jape Group International – About us",
+    "operatorTitle": "Dikendalikan oleh"
+  },
+  "Contact": {
+    "title": "Hubungi Kami",
+    "intro": "Kami ingin mendengar daripada anda.",
+    "fasterResponse": "Untuk respons yang lebih pantas, hubungi kami secara langsung:",
+    "whatsappConcierge": "Konsierj WhatsApp",
+    "phone": "Telefon",
+    "address": "Alamat",
+    "hours": "Waktu operasi",
+    "hoursUnknown": "Waktu operasi akan diumumkan tidak lama lagi. Sila hubungi atau mesej kami.",
+    "mapTitle": "Cari kami",
+    "loadMap": "Muatkan peta interaktif",
+    "mapPrivacy": "Memuatkan peta akan menyambung ke Google Maps.",
+    "openMaps": "Buka di Google Maps",
+    "hr": "Kerjaya & HR",
+    "formTitle": "Hantar mesej kepada kami",
+    "socialTitle": "Ikuti Timor Plaza",
+    "socialBody": "Temui kami di Facebook, Instagram dan YouTube."
+  },
+  "ContactForm": {
+    "department": "Jabatan",
+    "departments": {
+      "GENERAL": "Pertanyaan umum",
+      "LEASING": "Penyewaan",
+      "MARKETING_EVENTS": "Pemasaran & acara",
+      "HOTEL": "Hotel",
+      "CENTRE_MANAGEMENT": "Pengurusan pusat",
+      "HR": "Kerjaya & HR"
+    },
+    "fullName": "Nama penuh",
+    "email": "Alamat e-mel",
+    "phone": "Telefon (pilihan)",
+    "company": "Syarikat (pilihan)",
+    "message": "Mesej anda",
+    "send": "Hantar mesej",
+    "sending": "Menghantar…",
+    "success": "Terima kasih! Mesej anda telah kami terima.",
+    "errors": {
+      "generic": "Sesuatu telah berlaku. Sila cuba lagi.",
+      "fields": "Sila semak ruangan yang diserlahkan.",
+      "rateLimited": "Terlalu banyak percubaan. Sila cuba lagi kemudian."
+    }
+  }
+}

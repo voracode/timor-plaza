@@ -1,0 +1,198 @@
+{
+  "Home": {
+    "heroEyebrow": "Dili의 도심 라이프스타일 & 비즈니스 허브",
+    "heroTitle": "토요 나이트 마켓 — Dili가 하나 되는 곳",
+    "heroSubtitle": "미식 · 라이브 공연 · 커뮤니티 · 즐거운 시간",
+    "hero": {
+      "mall": {
+        "eyebrow": "동티모르 최고의 명소",
+        "title": "Timor Plaza에 오신 것을 환영합니다",
+        "subtitle": "Dili 중심부에서 만나는 쇼핑, 다이닝, 라이프스타일 & 비즈니스",
+        "body": "다양한 매장, 국제 다이닝, 호텔 숙박, 현대적인 엔터테인먼트를 만나 보십시오. 동티모르의 대표적인 상업 랜드마크입니다.",
+        "primary": "디렉터리 둘러보기",
+        "secondary": "방문 계획하기"
+      },
+      "hotel": {
+        "eyebrow": "고급 숙박 & 아파트먼트",
+        "title": "Timor Plaza 호텔 & 아파트먼트",
+        "subtitle": "Dili에서 누리는 프리미엄 스테이",
+        "body": "세계적 수준의 환대, 현대적인 이그제큐티브 스위트, 그리고 Dili의 쇼핑·다이닝·비즈니스 복합단지로 바로 이어지는 접근성을 경험하십시오. 출장 고객과 휴양 고객 모두에게 이상적입니다.",
+        "primary": "객실 예약하기",
+        "secondary": "건물 둘러보기"
+      },
+      "market": {
+        "eyebrow": "주말 라이프스타일 & 커뮤니티",
+        "title": "토요 나이트 마켓",
+        "subtitle": "Dili가 하나 되는 곳",
+        "body": "Timor Plaza의 별빛 아래에서 현지 및 해외 길거리 음식, 라이브 음악, 수공예 노점, 활기찬 커뮤니티의 저녁을 즐기십시오.",
+        "primary": "노점 & 메뉴 보기",
+        "secondary": "이벤트 일정"
+      },
+      "eventSchedule": "이벤트 일정",
+      "facts": {
+        "openDaily": "매일 {from}–{to} 영업",
+        "stores": "매장 {count}곳",
+        "dining": "식당 {count}곳",
+        "location": "동티모르 Dili",
+        "hotelApartments": "호텔 & 아파트먼트",
+        "mallAccess": "몰과 바로 연결",
+        "locationCentral": "동티모르 Dili Central",
+        "weekly": "매주 {day} {from}–{to}",
+        "liveMusic": "라이브 음악 & 길거리 음식",
+        "family": "가족 친화",
+        "courtyard": "Dili, Timor Plaza 코트야드"
+      }
+    },
+    "searchPlaceholder": "매장, 다이닝, 사무실, 이벤트 검색…",
+    "liveNow": "진행 중",
+    "nextUp": "다음: {when}",
+    "slideLabel": "추천 하이라이트",
+    "goToSlide": "{n}번 슬라이드로 이동",
+    "pause": "슬라이드쇼 일시정지",
+    "play": "슬라이드쇼 재생",
+    "ticker": { "shop": "쇼핑", "dine": "식사", "stay": "숙박", "work": "업무", "play": "여가", "gather": "모임" },
+    "worldsEyebrow": "모든 것을 한곳에서",
+    "worldsTitle": "Dili의 모든 것을 담은 하나의 주소",
+    "statsLabels": { "stores": "매장", "dining": "식당", "corporate": "기업 & 대사관", "happenings": "진행 중인 소식" },
+    "weeklyChip": "매주 {day}",
+    "pillars": {
+      "food": {
+        "kicker": "맛집 찾기",
+        "title": "식당 찾기",
+        "body": "간이식당, 다이너, 카페, 푸드코트, 레스토랑.",
+        "stat": "식당 {count}곳",
+        "cta": "다이닝 둘러보기"
+      },
+      "fun": {
+        "kicker": "즐길 거리",
+        "title": "지금 열리는 행사 확인",
+        "body": "영화 상영 시간표, 라이브 공연, 토요 나이트 마켓, 몰 라이브 스트림, 센터 코트 이벤트.",
+        "stat": "진행 중인 소식 {count}건",
+        "cta": "행사 보기"
+      },
+      "business": {
+        "kicker": "비즈니스",
+        "title": "기업 찾기 & 공간 임대",
+        "body": "기업 사무실, 대사관, 금융 허브, 그리고 사무실·상업 매장·아트리움 임대.",
+        "stat": "기업 & 대사관 {count}곳",
+        "cta": "비즈니스 둘러보기"
+      }
+    },
+    "upcomingTitle": "곧 시작됩니다",
+    "upcomingIntro": "플라자의 예정 행사",
+    "emptyEvents": "새로운 이벤트가 곧 공지됩니다.",
+    "featuredTitle": "추천 매장 & 다이닝",
+    "featuredIntro": "한 지붕 아래에서 만나실 수 있는 매력을 맛보기로 소개합니다.",
+    "anchorsTitle": "단지의 주요 입점사",
+    "anchorsIntro": "은행, 통신, 에너지 등 다양한 기업과 동티모르 최초의 Burger King이 함께합니다.",
+    "leaseTitle": "Dili 중심부에서 공간을 찾고 계십니까?",
+    "leaseBody": "플라자와 CBD 건물 전반의 사무실, 상업 매장, 아트리움 부스.",
+    "leaseCta": "임대 둘러보기",
+    "socialTitle": "Timor Plaza 팔로우",
+    "socialBody": "매주 진행하는 라이브 스트림 하이라이트, 마켓 나이트, 새로운 입점 소식을 소셜 채널에서 만나 보십시오."
+  },
+  "QuickLinks": {
+    "label": "바로가기",
+    "specialOffers": "특별 혜택",
+    "storeDirectory": "매장 디렉터리",
+    "openingTimes": "영업시간",
+    "plazaNews": "플라자 소식",
+    "eatingOut": "외식",
+    "findContact": "연락처 찾기",
+    "hint": {
+      "specialOffers": "프로모션 & 캠페인",
+      "openingTimes": "몰 및 매장 영업시간",
+      "storeDirectory": "매장 & 서비스",
+      "plazaNews": "공지 & 업데이트",
+      "eatingOut": "레스토랑 & 푸드코트",
+      "findContact": "사무실 & 대사관"
+    }
+  },
+  "News": {
+    "title": "플라자 소식 & 공지",
+    "empty": "현재 공지가 없습니다."
+  },
+  "Directory": {
+    "storesTitle": "매장 & 다이닝",
+    "storesIntro": "패션, 전자제품, 금융, 카페, 레스토랑까지 — Dili 중심부의 한 지붕 아래 모두 모였습니다.",
+    "corporateTitle": "기업 사무실 & 대사관",
+    "corporateIntro": "Timor Plaza에 입주한 은행, 에너지 기업, 법률사무소, 통신사, 외교 공관.",
+    "searchLabel": "디렉터리 검색",
+    "searchPlaceholder": "이름으로 검색…",
+    "searchButton": "검색",
+    "filterGroup": "유형",
+    "filterCategory": "카테고리",
+    "filterBuilding": "건물",
+    "filterFloor": "층",
+    "groups": {
+      "all": "매장 & 다이닝",
+      "stores": "매장",
+      "dining": "다이닝"
+    },
+    "showing": "총 {total}건 중 {from}–{to}번째 표시",
+    "noResults": "조건에 맞는 결과가 없습니다",
+    "noResultsHint": "필터를 해제하거나 다른 이름으로 검색해 보십시오.",
+    "mapTitle": "단지 탐색",
+    "mapHint": "건물을 선택하면 입점 현황을 볼 수 있습니다.",
+    "mapSchematic": "개략도이며 실제 축척과 다릅니다.",
+    "mapAll": "전체 건물",
+    "mapCount": "입점 {count}곳",
+    "unit": "{unit}호",
+    "unitLabel": "호실",
+    "floorLabel": "{floor}층",
+    "location": "위치",
+    "contact": "연락처",
+    "hours": "영업시간",
+    "hoursUnknown": "영업시간이 아직 등록되지 않았습니다.",
+    "dayClosed": "휴무",
+    "days": {
+      "mon": "월요일",
+      "tue": "화요일",
+      "wed": "수요일",
+      "thu": "목요일",
+      "fri": "금요일",
+      "sat": "토요일",
+      "sun": "일요일"
+    },
+    "related": "추천 장소",
+    "backStores": "매장 & 다이닝으로 돌아가기",
+    "backCorporate": "기업 & 대사관으로 돌아가기",
+    "visitWebsite": "웹사이트 방문",
+    "logoSoon": "로고 준비 중",
+    "tenantsCount": "{count}곳 등록"
+  },
+  "Leasing": {
+    "title": "상업 임대",
+    "intro": "Timor Plaza와 CBD 건물의 사무실, 상업 매장, 아트리움 부스.",
+    "tabCorporate": "기업 & 대사관",
+    "tabLeasing": "임대",
+    "available": "임대 가능",
+    "reserved": "예약됨",
+    "types": {
+      "RETAIL": "상업 매장",
+      "OFFICE": "사무실",
+      "ATRIUM_BOOTH": "아트리움 부스",
+      "WAREHOUSE": "창고"
+    },
+    "area": "면적",
+    "rate": "월 임대료",
+    "ratePerSqm": "㎡당",
+    "sqm": "{value}㎡",
+    "perMonth": "월 {amount}",
+    "floorplan": "평면도 다운로드 (PDF)",
+    "enquire": "이 공간 문의하기",
+    "amenities": "편의시설",
+    "filterType": "공간 유형",
+    "filterBuilding": "건물",
+    "allTypes": "전체 유형",
+    "allBuildings": "전체 건물",
+    "emptyTitle": "현재 등록된 공간이 없습니다",
+    "emptyBody": "새로운 공간이 수시로 추가됩니다. 요청 사항을 보내 주시면 임대 담당 팀이 연락드리겠습니다.",
+    "formTitle": "임대 문의",
+    "formIntro": "찾고 계신 공간을 알려 주시면 임대 담당 팀이 연락드리겠습니다.",
+    "interestedIn": "관심 공간",
+    "generalEnquiry": "일반 문의 (특정 호실 없음)",
+    "company": "회사명",
+    "budget": "월 예산 (USD, 선택)"
+  }
+}

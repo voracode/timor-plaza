@@ -1,0 +1,90 @@
+{
+  "About": {
+    "title": "Tungkol sa Timor Plaza",
+    "intro": "Ang pangunahing retail, hospitality at business precinct ng Dili — itinayo at pinamamahalaan ng Dili Development Company Lda., bahagi ng The Jape Group of Companies.",
+    "groupTitle": "The Jape Group",
+    "groupBody": "Itinatag noong 1976 ni G. Jape Kong Su sa Darwin, Northern Territory, ang pag-aari ng pamilyang Jape Group ay may pinagmulan sa Timor-Leste. Pumasok ito sa komersyal na ari-arian sa sentro ng lungsod ng Darwin noong dekada 1980 at binuksan ang Jape Homemaker Village noong 1989.",
+    "timelineTitle": "Ang aming kuwento",
+    "timelineIntro": "Mula sa negosyo ng pamilya sa Darwin hanggang sa Central Business District ng Dili.",
+    "timeline": {
+      "founded": {
+        "year": "1976",
+        "title": "Itinatag ang The Jape Group",
+        "body": "Itinatag ni G. Jape Kong Su ang grupong pag-aari ng pamilya sa Darwin, Northern Territory, na may pinagmulan sa Timor-Leste."
+      },
+      "darwin": {
+        "year": "1980s",
+        "title": "Ari-arian sa sentro ng lungsod ng Darwin",
+        "body": "Pumapasok ang grupo sa komersyal na ari-arian sa puso ng Darwin."
+      },
+      "homemaker": {
+        "year": "1989",
+        "title": "Jape Homemaker Village",
+        "body": "Nagbubukas ang Jape Homemaker Village sa Darwin."
+      },
+      "opening": {
+        "year": "Oktubre 2011",
+        "title": "Nagbukas ang Timor Plaza",
+        "body": "Nagbubukas ang Phase 1 bilang pangunahing retail at lifestyle mall ng Dili."
+      },
+      "centre": {
+        "year": "Ngayon",
+        "title": "Centre Court at Hotel",
+        "body": "Ang Timor Plaza Centre Court ay isang panlipunan, pangkultura at komersyal na arena, at ang Timor Plaza Hotel & Restaurant ay nag-aalok ng tuluyan, kombensyon, VIP na pagbisita at mga pasilidad para sa kumperensya."
+      },
+      "cbd": {
+        "year": "Ngayon",
+        "title": "Patuloy na lumalagong Central Business District",
+        "body": "Tapos na ang CBD 10, at patuloy na lumalago sa puso ng Dili ang Central Business District na binubuo ng maraming gusali — CBD 1, 2, 3, 4 at 10."
+      }
+    },
+    "cbdTitle": "Ang Central Business District",
+    "cbdBody": "Mga opisina, bangko, embahada at retail sa lumalaking grupo ng mga gusali sa tabi ng Mall.",
+    "anchorsTitle": "Mga pangunahing anchor",
+    "anchorsBody": "Ang Timor GAP E.P., ang National Oil Company ng Timor-Leste, mga pangunahing bangko at telecom, ang Food Court at ang kauna-unahang Burger King franchise sa Timor-Leste ay pawang matatagpuan sa Timor Plaza.",
+    "videoTitle": "Jape Group International – About us",
+    "operatorTitle": "Pinamamahalaan ng"
+  },
+  "Contact": {
+    "title": "Makipag-ugnayan",
+    "intro": "Gusto naming marinig mula sa iyo.",
+    "fasterResponse": "Para sa mas mabilis na tugon, direktang makipag-ugnayan sa amin:",
+    "whatsappConcierge": "WhatsApp Concierge",
+    "phone": "Telepono",
+    "address": "Address",
+    "hours": "Oras ng pagbubukas",
+    "hoursUnknown": "Malapit nang ilathala ang oras ng pagbubukas. Mangyaring tumawag o magpadala ng mensahe.",
+    "mapTitle": "Hanapin kami",
+    "loadMap": "I-load ang interactive na mapa",
+    "mapPrivacy": "Kumokonekta sa Google Maps ang pag-load ng mapa.",
+    "openMaps": "Buksan sa Google Maps",
+    "hr": "Karera at HR",
+    "formTitle": "Magpadala ng mensahe",
+    "socialTitle": "Sundan ang Timor Plaza",
+    "socialBody": "Hanapin kami sa Facebook, Instagram at YouTube."
+  },
+  "ContactForm": {
+    "department": "Departamento",
+    "departments": {
+      "GENERAL": "Pangkalahatang katanungan",
+      "LEASING": "Pagpapaupa",
+      "MARKETING_EVENTS": "Marketing at mga event",
+      "HOTEL": "Hotel",
+      "CENTRE_MANAGEMENT": "Pamamahala ng sentro",
+      "HR": "Karera at HR"
+    },
+    "fullName": "Buong pangalan",
+    "email": "Email address",
+    "phone": "Telepono (opsyonal)",
+    "company": "Kumpanya (opsyonal)",
+    "message": "Iyong mensahe",
+    "send": "Ipadala ang mensahe",
+    "sending": "Ipinapadala…",
+    "success": "Salamat! Natanggap na namin ang iyong mensahe.",
+    "errors": {
+      "generic": "May nangyaring mali. Pakisubukan muli.",
+      "fields": "Pakisuri ang mga naka-highlight na field.",
+      "rateLimited": "Masyadong maraming pagsubok. Pakisubukan muli mamaya."
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "Brand": {
+    "name": "Timor Plaza",
+    "tagline": "Dili Central",
+    "logoAlt": "Timor Plaza — Dili Central"
+  },
+  "Nav": {
+    "home": "ホーム",
+    "about": "会社概要",
+    "promosEvents": "プロモーション＆イベント",
+    "storesDining": "ショッピング＆ダイニング",
+    "corporateLeasing": "企業＆リーシング",
+    "careers": "採用情報",
+    "contact": "お問い合わせ",
+    "menu": "メニュー",
+    "closeMenu": "メニューを閉じる",
+    "primaryLabel": "メインナビゲーション"
+  },
+  "Language": {
+    "label": "言語",
+    "switchTo": "言語を切り替える"
+  },
+  "Common": {
+    "skipToContent": "本文へスキップ",
+    "backToTop": "ページの先頭へ",
+    "openNow": "営業中",
+    "closed": "休業",
+    "opensAt": "{time}に開店",
+    "closesAt": "{time}に閉店",
+    "hoursNotListed": "営業時間は未掲載です",
+    "search": "検索",
+    "getDirections": "経路を見る",
+    "learnMore": "詳しく見る",
+    "viewAll": "すべて見る",
+    "readMore": "続きを読む",
+    "previous": "前へ",
+    "next": "次へ",
+    "page": "{pages}ページ中{page}ページ目",
+    "results": "{count}件",
+    "noResults": "該当なし",
+    "clearFilters": "絞り込みを解除",
+    "all": "すべて",
+    "call": "電話する",
+    "whatsapp": "WhatsApp",
+    "email": "メール",
+    "website": "ウェブサイト",
+    "phone": "電話",
+    "address": "住所",
+    "featured": "注目",
+    "loading": "読み込み中…",
+    "close": "閉じる",
+    "required": "必須"
+  },
+  "NotFound": {
+    "title": "ページが見つかりません",
+    "body": "お探しのページは存在しないか、移動した可能性があります。",
+    "backHome": "Timor Plazaに戻る"
+  },
+  "Search": {
+    "open": "検索",
+    "title": "Timor Plazaを検索",
+    "placeholder": "店舗、ダイニング、オフィス、イベント、求人を検索…",
+    "hint": "2文字以上入力して検索してください。",
+    "empty": "「{query}」に該当するものは見つかりませんでした。",
+    "error": "現在、検索をご利用いただけません。もう一度お試しください。",
+    "searching": "検索中…",
+    "close": "検索を閉じる",
+    "navigateHint": "↑↓ で移動 · Enter で開く · Esc で閉じる",
+    "groups": {
+      "stores": "店舗",
+      "dining": "ダイニング",
+      "corporate": "企業＆大使館",
+      "events": "イベント＆プロモーション",
+      "jobs": "採用情報"
+    }
+  },
+  "Footer": {
+    "operatedBy": "運営：{operator}（{group}）",
+    "rights": "無断転載を禁じます。",
+    "explore": "サイトマップ",
+    "visit": "アクセス",
+    "follow": "フォローする",
+    "newsletterTitle": "プラザニュース＆お知らせ",
+    "newsletterBody": "Timor Plazaのイベント、お得な情報、ニュースをメールでお届けします。",
+    "contactUs": "お問い合わせ"
+  },
+  "Newsletter": {
+    "email": "メールアドレス",
+    "submit": "登録する",
+    "sending": "登録中…",
+    "success": "ありがとうございます。登録が完了しました。",
+    "error": "登録できませんでした。メールアドレスをご確認ください。",
+    "limited": "試行回数が多すぎます。しばらくしてからもう一度お試しください。",
+    "privacy": "メールアドレスはプラザのニュース配信にのみ使用します。配信はいつでも停止できます。"
+  },
+  "Whatsapp": {
+    "label": "WhatsAppコンシェルジュに問い合わせる"
+  },
+  "Social": {
+    "facebook": "Facebook",
+    "instagram": "Instagram",
+    "youtube": "YouTube"
+  }
+}

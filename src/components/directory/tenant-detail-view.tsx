@@ -1,10 +1,9 @@
-import { ArrowLeft, Clock, Globe, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
+import { Clock, Globe, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
 import { getTranslations } from "next-intl/server";
 import { FacebookIcon, InstagramIcon } from "@/components/brand/social-icons";
 import { JsonLd } from "@/components/seo/json-ld";
 import { Badge } from "@/components/ui/badge";
-import { Container } from "@/components/ui/layout";
-import { Link } from "@/i18n/navigation";
+import { Container, PageHero } from "@/components/ui/layout";
 import { DAY_KEYS, getDiliParts, type DayKey } from "@/lib/format";
 import { absoluteUrl } from "@/lib/seo";
 import { scopeOfTenant } from "@/lib/tenant-scope";
@@ -62,26 +61,37 @@ export async function TenantDetailView({ tenant, scope, locale, path }: { tenant
         }}
       />
 
-      <Container className="py-8">
-        <Link href={backPath} className="inline-flex items-center gap-2 text-sm font-semibold text-muted hover:text-foreground">
-          <ArrowLeft className="size-4" aria-hidden />
-          {scope === "corporate" ? t("backCorporate") : t("backStores")}
-        </Link>
+      <PageHero
+        photo={scope === "corporate" ? "hotel" : "mall"}
+        back={{ href: backPath, label: scope === "corporate" ? t("backCorporate") : t("backStores") }}
+        eyebrow={tenant.category?.name}
+        title={tenant.name}
+        description={tenant.legalName && tenant.legalName !== tenant.name ? tenant.legalName : undefined}
+        emblem={
+          <div className="rounded-3xl bg-white p-2 shadow-2xl">
+            <TenantLogo name={tenant.name} logoUrl={tenant.logoUrl} ratio="1/1" priority className="w-40 rounded-2xl xl:w-48" />
+          </div>
+        }
+      >
+        {tag || tenant.isFeatured ? (
+          <div className="flex flex-wrap items-center gap-2">
+            {tag ? <Badge className="bg-white/15 text-white">{tag}</Badge> : null}
+            {tenant.isFeatured ? <Badge className="bg-amber text-slate-deep">{common("featured")}</Badge> : null}
+          </div>
+        ) : null}
+      </PageHero>
 
-        <div className="mt-6 grid gap-8 lg:grid-cols-[22rem_1fr]">
-          <div>
-            <TenantLogo name={tenant.name} logoUrl={tenant.logoUrl} ratio="1/1" priority />
+      <Container className="py-12">
+        <div>
+          {/* the logo sits in the banner on desktop; on phones it leads the page body */}
+          <div className="mb-6 w-36 lg:hidden">
+            <TenantLogo name={tenant.name} logoUrl={tenant.logoUrl} ratio="1/1" />
           </div>
 
           <div>
             <div className="flex flex-wrap items-center gap-2">
-              {tenant.category ? <Badge tone="teal">{tenant.category.name}</Badge> : null}
-              {tag ? <Badge tone="ocean">{tag}</Badge> : null}
-              {tenant.isFeatured ? <Badge tone="amber">{common("featured")}</Badge> : null}
               <OpenBadge hours={hours} withTime />
             </div>
-            <h1 className="mt-3 text-3xl font-bold tracking-tight text-balance sm:text-4xl">{tenant.name}</h1>
-            {tenant.legalName && tenant.legalName !== tenant.name ? <p className="mt-1 text-muted">{tenant.legalName}</p> : null}
             {tenant.description ? <p className="mt-5 max-w-2xl text-lg text-pretty whitespace-pre-line">{tenant.description}</p> : null}
 
             <div className="mt-8 grid gap-6 md:grid-cols-2">

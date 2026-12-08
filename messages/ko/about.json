@@ -1,0 +1,90 @@
+{
+  "About": {
+    "title": "Timor Plaza 소개",
+    "intro": "Dili를 대표하는 리테일, 호스피탈리티, 비즈니스 단지 — The Jape Group of Companies 계열사 Dili Development Company Lda.가 건설하고 운영합니다.",
+    "groupTitle": "The Jape Group",
+    "groupBody": "1976년 Jape Kong Su 씨가 호주 노던 준주 다윈에서 설립한 가족 소유의 Jape Group은 동티모르에 뿌리를 두고 있습니다. 1980년대에 다윈 도심의 상업용 부동산으로 사업을 확장했고, 1989년 Jape Homemaker Village를 개장했습니다.",
+    "timelineTitle": "우리의 이야기",
+    "timelineIntro": "다윈의 가족 사업에서 Dili의 중심 업무 지구까지.",
+    "timeline": {
+      "founded": {
+        "year": "1976",
+        "title": "The Jape Group 설립",
+        "body": "Jape Kong Su 씨가 호주 노던 준주 다윈에서 동티모르에 뿌리를 둔 가족 소유 그룹을 설립합니다."
+      },
+      "darwin": {
+        "year": "1980년대",
+        "title": "다윈 도심 부동산",
+        "body": "그룹이 다윈 중심부의 상업용 부동산으로 사업을 확장합니다."
+      },
+      "homemaker": {
+        "year": "1989",
+        "title": "Jape Homemaker Village",
+        "body": "Jape Homemaker Village가 다윈에 문을 엽니다."
+      },
+      "opening": {
+        "year": "2011년 10월",
+        "title": "Timor Plaza 개장",
+        "body": "1단계가 Dili를 대표하는 리테일 & 라이프스타일 몰로 문을 엽니다."
+      },
+      "centre": {
+        "year": "현재",
+        "title": "센터 코트 & 호텔",
+        "body": "Timor Plaza 센터 코트는 사교, 문화, 상업이 어우러진 공간이며, Timor Plaza 호텔 & 레스토랑은 숙박, 컨벤션, VIP 방문, 회의 시설을 제공합니다."
+      },
+      "cbd": {
+        "year": "현재",
+        "title": "성장하는 중심 업무 지구",
+        "body": "CBD 10이 완공되었으며, CBD 1, 2, 3, 4, 10으로 이루어진 복합 건물 중심 업무 지구는 Dili 중심부에서 계속 성장하고 있습니다."
+      }
+    },
+    "cbdTitle": "중심 업무 지구",
+    "cbdBody": "몰 옆에 늘어나는 건물군 전반에 자리한 사무실, 은행, 대사관, 상업 매장.",
+    "anchorsTitle": "주요 입점사",
+    "anchorsBody": "동티모르 국영 석유 회사 Timor GAP E.P., 주요 은행과 통신사, 푸드코트, 동티모르 최초의 Burger King 프랜차이즈가 모두 Timor Plaza에 자리하고 있습니다.",
+    "videoTitle": "Jape Group International – 회사 소개",
+    "operatorTitle": "운영사"
+  },
+  "Contact": {
+    "title": "문의",
+    "intro": "여러분의 이야기를 기다립니다.",
+    "fasterResponse": "더 빠른 답변을 원하시면 아래로 직접 연락해 주십시오.",
+    "whatsappConcierge": "WhatsApp 컨시어지",
+    "phone": "전화번호",
+    "address": "주소",
+    "hours": "영업시간",
+    "hoursUnknown": "영업시간은 곧 게시됩니다. 전화 또는 메시지로 문의해 주십시오.",
+    "mapTitle": "오시는 길",
+    "loadMap": "인터랙티브 지도 불러오기",
+    "mapPrivacy": "지도를 불러오면 Google Maps에 연결됩니다.",
+    "openMaps": "Google Maps에서 열기",
+    "hr": "채용 & 인사",
+    "formTitle": "메시지 보내기",
+    "socialTitle": "Timor Plaza 팔로우",
+    "socialBody": "Facebook, Instagram, YouTube에서 만나 보십시오."
+  },
+  "ContactForm": {
+    "department": "부서",
+    "departments": {
+      "GENERAL": "일반 문의",
+      "LEASING": "임대",
+      "MARKETING_EVENTS": "마케팅 & 이벤트",
+      "HOTEL": "호텔",
+      "CENTRE_MANAGEMENT": "센터 관리",
+      "HR": "채용 & 인사"
+    },
+    "fullName": "성명",
+    "email": "이메일 주소",
+    "phone": "전화번호 (선택)",
+    "company": "회사명 (선택)",
+    "message": "문의 내용",
+    "send": "메시지 보내기",
+    "sending": "전송 중…",
+    "success": "감사합니다! 메시지가 접수되었습니다.",
+    "errors": {
+      "generic": "문제가 발생했습니다. 다시 시도해 주십시오.",
+      "fields": "강조 표시된 항목을 확인해 주십시오.",
+      "rateLimited": "시도 횟수가 너무 많습니다. 잠시 후 다시 시도해 주십시오."
+    }
+  }
+}

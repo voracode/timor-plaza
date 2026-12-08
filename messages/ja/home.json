@@ -1,0 +1,198 @@
+{
+  "Home": {
+    "heroEyebrow": "Diliのアーバンライフスタイル＆ビジネスの拠点",
+    "heroTitle": "サタデーナイトマーケット — Diliが一つになる夜",
+    "heroSubtitle": "グルメ · ライブエンターテインメント · コミュニティ · 楽しいひととき",
+    "hero": {
+      "mall": {
+        "eyebrow": "東ティモールを代表する複合施設",
+        "title": "Timor Plazaへようこそ",
+        "subtitle": "ショッピング、ダイニング、ライフスタイル、ビジネスがそろうDiliの中心地",
+        "body": "ショップ、国際色豊かなダイニング、ホテル、現代的なエンターテインメントをお楽しみいただけます。東ティモールの商業のランドマークです。",
+        "primary": "ディレクトリを見る",
+        "secondary": "ご来場のご案内"
+      },
+      "hotel": {
+        "eyebrow": "ラグジュアリーな宿泊とアパートメント",
+        "title": "Timor Plaza Hotel & Apartments",
+        "subtitle": "Diliでの上質な滞在",
+        "body": "世界水準のおもてなしと、現代的なエグゼクティブスイート。Diliのショッピング、ダイニング、ビジネスの複合施設に直結しています。出張にも、ご旅行にも最適です。",
+        "primary": "宿泊を予約する",
+        "secondary": "館内を見る"
+      },
+      "market": {
+        "eyebrow": "週末のライフスタイルとコミュニティ",
+        "title": "サタデーナイトマーケット",
+        "subtitle": "Diliが一つになる夜",
+        "body": "地元と世界のストリートフード、ライブ音楽、職人の手による屋台、星空の下のにぎやかなコミュニティの夜を、Timor Plazaでお楽しみください。",
+        "primary": "屋台とメニューを見る",
+        "secondary": "イベントスケジュール"
+      },
+      "eventSchedule": "イベントスケジュール",
+      "facts": {
+        "openDaily": "毎日 {from}～{to} 営業",
+        "stores": "{count}店舗",
+        "dining": "飲食店 {count}軒",
+        "location": "東ティモール、Dili",
+        "hotelApartments": "ホテル＆アパートメント",
+        "mallAccess": "モールに直結",
+        "locationCentral": "Dili Central、東ティモール",
+        "weekly": "毎週{day} {from}～{to}",
+        "liveMusic": "ライブ音楽とストリートフード",
+        "family": "ご家族連れ歓迎",
+        "courtyard": "Timor Plazaコートヤード、Dili"
+      }
+    },
+    "searchPlaceholder": "店舗、ダイニング、オフィス、イベントを検索…",
+    "liveNow": "開催中",
+    "nextUp": "次回：{when}",
+    "slideLabel": "注目のハイライト",
+    "goToSlide": "スライド{n}へ移動",
+    "pause": "スライドショーを一時停止",
+    "play": "スライドショーを再生",
+    "ticker": { "shop": "買う", "dine": "味わう", "stay": "泊まる", "work": "働く", "play": "遊ぶ", "gather": "集う" },
+    "worldsEyebrow": "すべてがひとつの場所に",
+    "worldsTitle": "Diliのすべてがそろう、ひとつの住所",
+    "statsLabels": { "stores": "店舗", "dining": "飲食店", "corporate": "企業＆大使館", "happenings": "開催中のイベント" },
+    "weeklyChip": "毎週{day}",
+    "pillars": {
+      "food": {
+        "kicker": "食を探す",
+        "title": "飲食店を探す",
+        "body": "軽食店、ダイナー、カフェ、フードコート、レストラン。",
+        "stat": "飲食店 {count}軒",
+        "cta": "ダイニングを見る"
+      },
+      "fun": {
+        "kicker": "楽しむ",
+        "title": "開催中のイベントを見る",
+        "body": "映画の上映時間、ライブショー、サタデーナイトマーケット、モール・ライブストリーム、センターコートのイベント。",
+        "stat": "開催中のイベント {count}件",
+        "cta": "開催情報を見る"
+      },
+      "business": {
+        "kicker": "ビジネス",
+        "title": "企業を探す・スペースを借りる",
+        "body": "企業オフィス、大使館、バンキングハブ、そしてオフィス、店舗、アトリウムのリーシング。",
+        "stat": "企業＆大使館 {count}件",
+        "cta": "ビジネスを見る"
+      }
+    },
+    "upcomingTitle": "今後の予定",
+    "upcomingIntro": "プラザの開催情報",
+    "emptyEvents": "新しいイベントは近日発表します。",
+    "featuredTitle": "注目の店舗＆ダイニング",
+    "featuredIntro": "ひとつの屋根の下で出会える魅力をご紹介します。",
+    "anchorsTitle": "エリアの主要テナント",
+    "anchorsIntro": "銀行、通信、エネルギーなどに加え、東ティモール初のBurger Kingも入居しています。",
+    "leaseTitle": "Diliの中心でスペースをお探しですか？",
+    "leaseBody": "プラザとCBDの各ビルに、オフィス、店舗区画、アトリウムブースがあります。",
+    "leaseCta": "リーシングを見る",
+    "socialTitle": "Timor Plazaをフォロー",
+    "socialBody": "毎週のライブストリームのハイライト、マーケットの夜、新店情報をSNSでお届けします。"
+  },
+  "QuickLinks": {
+    "label": "クイックリンク",
+    "specialOffers": "特別オファー",
+    "storeDirectory": "店舗ディレクトリ",
+    "openingTimes": "営業時間",
+    "plazaNews": "プラザニュース",
+    "eatingOut": "外食",
+    "findContact": "連絡先を探す",
+    "hint": {
+      "specialOffers": "プロモーション＆キャンペーン",
+      "openingTimes": "モールと店舗の営業時間",
+      "storeDirectory": "ショップ＆サービス",
+      "plazaNews": "お知らせと最新情報",
+      "eatingOut": "レストランとフードコート",
+      "findContact": "オフィスと大使館"
+    }
+  },
+  "News": {
+    "title": "プラザニュース＆お知らせ",
+    "empty": "現在、お知らせはありません。"
+  },
+  "Directory": {
+    "storesTitle": "ショッピング＆ダイニング",
+    "storesIntro": "ファッション、家電、銀行、カフェ、レストランまで、Diliの中心にすべてがそろいます。",
+    "corporateTitle": "企業オフィス＆大使館",
+    "corporateIntro": "Timor Plazaに拠点を置く銀行、エネルギー企業、法律事務所、通信会社、外交公館をご紹介します。",
+    "searchLabel": "ディレクトリを検索",
+    "searchPlaceholder": "名称で検索…",
+    "searchButton": "検索",
+    "filterGroup": "種類",
+    "filterCategory": "カテゴリー",
+    "filterBuilding": "ビル",
+    "filterFloor": "フロア",
+    "groups": {
+      "all": "ショッピング＆ダイニング",
+      "stores": "店舗",
+      "dining": "ダイニング"
+    },
+    "showing": "{total}件中 {from}～{to}件を表示",
+    "noResults": "条件に一致するものがありません",
+    "noResultsHint": "絞り込みを解除するか、別の名称で検索してください。",
+    "mapTitle": "エリアマップ",
+    "mapHint": "ビルを選ぶと、入居しているテナントが表示されます。",
+    "mapSchematic": "略図です。縮尺は正確ではありません。",
+    "mapAll": "すべてのビル",
+    "mapCount": "テナント{count}件",
+    "unit": "ユニット{unit}",
+    "unitLabel": "ユニット",
+    "floorLabel": "{floor}階",
+    "location": "所在地",
+    "contact": "連絡先",
+    "hours": "営業時間",
+    "hoursUnknown": "営業時間は未掲載です。",
+    "dayClosed": "休業",
+    "days": {
+      "mon": "月曜日",
+      "tue": "火曜日",
+      "wed": "水曜日",
+      "thu": "木曜日",
+      "fri": "金曜日",
+      "sat": "土曜日",
+      "sun": "日曜日"
+    },
+    "related": "こちらもおすすめ",
+    "backStores": "ショッピング＆ダイニングに戻る",
+    "backCorporate": "企業＆大使館に戻る",
+    "visitWebsite": "ウェブサイトを見る",
+    "logoSoon": "ロゴは近日掲載",
+    "tenantsCount": "{count}件掲載"
+  },
+  "Leasing": {
+    "title": "商業リーシング",
+    "intro": "Timor PlazaとCBDの各ビルにある、オフィス、店舗区画、アトリウムブース。",
+    "tabCorporate": "企業＆大使館",
+    "tabLeasing": "リーシング",
+    "available": "空きあり",
+    "reserved": "予約済み",
+    "types": {
+      "RETAIL": "店舗",
+      "OFFICE": "オフィス",
+      "ATRIUM_BOOTH": "アトリウムブース",
+      "WAREHOUSE": "倉庫"
+    },
+    "area": "面積",
+    "rate": "月額賃料",
+    "ratePerSqm": "1平方メートルあたり",
+    "sqm": "{value}平方メートル",
+    "perMonth": "月額 {amount}",
+    "floorplan": "フロアプランをダウンロード（PDF）",
+    "enquire": "このスペースについて問い合わせる",
+    "amenities": "設備・サービス",
+    "filterType": "スペースの種類",
+    "filterBuilding": "ビル",
+    "allTypes": "すべての種類",
+    "allBuildings": "すべてのビル",
+    "emptyTitle": "現在、掲載中のスペースはありません",
+    "emptyBody": "新しいユニットは随時追加されます。ご希望の条件をお知らせいただければ、リーシング担当よりご連絡します。",
+    "formTitle": "リーシングのお問い合わせ",
+    "formIntro": "ご希望の条件をお知らせください。リーシング担当よりご連絡します。",
+    "interestedIn": "ご希望のスペース",
+    "generalEnquiry": "一般のお問い合わせ（ユニット指定なし）",
+    "company": "会社名",
+    "budget": "月額予算（USD、任意）"
+  }
+}

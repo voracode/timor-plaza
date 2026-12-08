@@ -1,0 +1,198 @@
+{
+  "Home": {
+    "heroEyebrow": "Trung tâm phong cách sống và kinh doanh đô thị của Dili",
+    "heroTitle": "Chợ đêm thứ Bảy — Nơi Dili gặp gỡ",
+    "heroSubtitle": "Ẩm thực hấp dẫn · Giải trí trực tiếp · Kết nối cộng đồng · Khoảnh khắc vui vẻ",
+    "hero": {
+      "mall": {
+        "eyebrow": "Điểm đến hàng đầu của Timor-Leste",
+        "title": "Chào mừng đến với Timor Plaza",
+        "subtitle": "Mua sắm, ẩm thực, phong cách sống và kinh doanh giữa lòng Dili",
+        "body": "Khám phá các cửa hàng, ẩm thực quốc tế, khách sạn lưu trú và giải trí hiện đại. Biểu tượng thương mại của Timor-Leste.",
+        "primary": "Khám phá danh bạ",
+        "secondary": "Lên kế hoạch ghé thăm"
+      },
+      "hotel": {
+        "eyebrow": "Lưu trú sang trọng & căn hộ",
+        "title": "Timor Plaza Hotel & Apartments",
+        "subtitle": "Kỳ nghỉ cao cấp của quý khách tại Dili",
+        "body": "Trải nghiệm dịch vụ lưu trú đẳng cấp thế giới, phòng suite hành chính hiện đại và lối đi trực tiếp đến khu mua sắm, ẩm thực và thương mại của Dili. Lý tưởng cho cả khách công tác lẫn khách nghỉ dưỡng.",
+        "primary": "Đặt phòng",
+        "secondary": "Khám phá tòa nhà"
+      },
+      "market": {
+        "eyebrow": "Phong cách sống & cộng đồng cuối tuần",
+        "title": "Chợ đêm thứ Bảy",
+        "subtitle": "Nơi Dili gặp gỡ",
+        "body": "Thưởng thức ẩm thực đường phố địa phương và quốc tế, nhạc sống, các gian hàng thủ công và những buổi tối cộng đồng sôi động dưới bầu trời sao tại Timor Plaza.",
+        "primary": "Khám phá gian hàng & thực đơn",
+        "secondary": "Lịch sự kiện"
+      },
+      "eventSchedule": "Lịch sự kiện",
+      "facts": {
+        "openDaily": "Mở cửa hằng ngày {from}–{to}",
+        "stores": "{count} cửa hàng",
+        "dining": "{count} địa điểm ẩm thực",
+        "location": "Dili, Timor-Leste",
+        "hotelApartments": "Khách sạn & căn hộ",
+        "mallAccess": "Lối đi trực tiếp vào trung tâm thương mại",
+        "locationCentral": "Dili Central, Timor-Leste",
+        "weekly": "Mỗi {day} {from}–{to}",
+        "liveMusic": "Nhạc sống & ẩm thực đường phố",
+        "family": "Phù hợp cho gia đình",
+        "courtyard": "Sân trong Timor Plaza, Dili"
+      }
+    },
+    "searchPlaceholder": "Tìm cửa hàng, ẩm thực, văn phòng, sự kiện…",
+    "liveNow": "Đang diễn ra",
+    "nextUp": "Tiếp theo: {when}",
+    "slideLabel": "Điểm nhấn nổi bật",
+    "goToSlide": "Chuyển đến slide {n}",
+    "pause": "Tạm dừng trình chiếu",
+    "play": "Phát trình chiếu",
+    "ticker": { "shop": "Mua sắm", "dine": "Ẩm thực", "stay": "Lưu trú", "work": "Làm việc", "play": "Vui chơi", "gather": "Gặp gỡ" },
+    "worldsEyebrow": "Mọi thứ trong một nơi",
+    "worldsTitle": "Một địa chỉ cho mọi nhu cầu tại Dili",
+    "statsLabels": { "stores": "Cửa hàng", "dining": "Địa điểm ẩm thực", "corporate": "Doanh nghiệp & đại sứ quán", "happenings": "Đang diễn ra" },
+    "weeklyChip": "Mỗi {day}",
+    "pillars": {
+      "food": {
+        "kicker": "Tìm món ngon",
+        "title": "Tìm nơi dùng bữa",
+        "body": "Quán ăn, tiệm ăn, quán cà phê, khu ẩm thực và nhà hàng.",
+        "stat": "{count} địa điểm ẩm thực",
+        "cta": "Khám phá ẩm thực"
+      },
+      "fun": {
+        "kicker": "Tận hưởng vui chơi",
+        "title": "Xem có gì đang diễn ra",
+        "body": "Lịch chiếu phim, chương trình biểu diễn trực tiếp, Chợ đêm thứ Bảy, Mall Livestream và các sự kiện tại Centre Court.",
+        "stat": "{count} hoạt động đang diễn ra",
+        "cta": "Xem chương trình"
+      },
+      "business": {
+        "kicker": "Phát triển kinh doanh",
+        "title": "Tìm doanh nghiệp & thuê mặt bằng",
+        "body": "Văn phòng doanh nghiệp, đại sứ quán, trung tâm ngân hàng, cùng dịch vụ cho thuê văn phòng, mặt bằng bán lẻ và gian hàng sảnh trung tâm.",
+        "stat": "{count} doanh nghiệp & đại sứ quán",
+        "cta": "Khám phá kinh doanh"
+      }
+    },
+    "upcomingTitle": "Sắp diễn ra",
+    "upcomingIntro": "Có gì tại Plaza",
+    "emptyEvents": "Các sự kiện mới sẽ sớm được công bố.",
+    "featuredTitle": "Cửa hàng & ẩm thực nổi bật",
+    "featuredIntro": "Một chút hương vị của những gì quý khách sẽ tìm thấy dưới cùng một mái nhà.",
+    "anchorsTitle": "Các đơn vị chủ chốt của khu phức hợp",
+    "anchorsIntro": "Ngân hàng, viễn thông, năng lượng và nhiều hơn nữa — cùng với Burger King đầu tiên của Timor-Leste.",
+    "leaseTitle": "Đang tìm mặt bằng giữa lòng Dili?",
+    "leaseBody": "Văn phòng, mặt bằng bán lẻ và gian hàng sảnh trung tâm tại Plaza và các tòa nhà CBD.",
+    "leaseCta": "Khám phá dịch vụ cho thuê",
+    "socialTitle": "Theo dõi Timor Plaza",
+    "socialBody": "Những điểm nhấn livestream hằng tuần, các đêm chợ và sản phẩm mới trên các kênh mạng xã hội của chúng tôi."
+  },
+  "QuickLinks": {
+    "label": "Liên kết nhanh",
+    "specialOffers": "Ưu đãi đặc biệt",
+    "storeDirectory": "Danh bạ cửa hàng",
+    "openingTimes": "Giờ mở cửa",
+    "plazaNews": "Tin tức Plaza",
+    "eatingOut": "Ăn uống",
+    "findContact": "Tìm liên hệ",
+    "hint": {
+      "specialOffers": "Khuyến mãi & chiến dịch",
+      "openingTimes": "Giờ của trung tâm & cửa hàng",
+      "storeDirectory": "Cửa hàng & dịch vụ",
+      "plazaNews": "Thông báo & cập nhật",
+      "eatingOut": "Nhà hàng & khu ẩm thực",
+      "findContact": "Văn phòng & đại sứ quán"
+    }
+  },
+  "News": {
+    "title": "Tin tức & Thông báo Plaza",
+    "empty": "Hiện chưa có thông báo nào."
+  },
+  "Directory": {
+    "storesTitle": "Cửa hàng & Ẩm thực",
+    "storesIntro": "Thời trang, điện tử, ngân hàng, quán cà phê và nhà hàng — mọi thứ dưới cùng một mái nhà giữa lòng Dili.",
+    "corporateTitle": "Văn phòng doanh nghiệp & Đại sứ quán",
+    "corporateIntro": "Ngân hàng, công ty năng lượng, hãng luật, nhà mạng viễn thông và các cơ quan ngoại giao đặt tại Timor Plaza.",
+    "searchLabel": "Tìm trong danh bạ",
+    "searchPlaceholder": "Tìm theo tên…",
+    "searchButton": "Tìm kiếm",
+    "filterGroup": "Loại",
+    "filterCategory": "Danh mục",
+    "filterBuilding": "Tòa nhà",
+    "filterFloor": "Tầng",
+    "groups": {
+      "all": "Cửa hàng & Ẩm thực",
+      "stores": "Cửa hàng",
+      "dining": "Ẩm thực"
+    },
+    "showing": "Hiển thị {from}–{to} trong tổng số {total}",
+    "noResults": "Không có kết quả phù hợp với bộ lọc",
+    "noResultsHint": "Hãy thử bỏ bớt một bộ lọc hoặc tìm theo tên khác.",
+    "mapTitle": "Bản đồ khu phức hợp",
+    "mapHint": "Chọn một tòa nhà để xem bên trong có gì.",
+    "mapSchematic": "Sơ đồ minh họa — không theo tỷ lệ.",
+    "mapAll": "Tất cả tòa nhà",
+    "mapCount": "{count} đơn vị thuê",
+    "unit": "Căn {unit}",
+    "unitLabel": "Căn",
+    "floorLabel": "Tầng {floor}",
+    "location": "Vị trí",
+    "contact": "Liên hệ",
+    "hours": "Giờ mở cửa",
+    "hoursUnknown": "Chưa có thông tin giờ mở cửa.",
+    "dayClosed": "Đóng cửa",
+    "days": {
+      "mon": "Thứ Hai",
+      "tue": "Thứ Ba",
+      "wed": "Thứ Tư",
+      "thu": "Thứ Năm",
+      "fri": "Thứ Sáu",
+      "sat": "Thứ Bảy",
+      "sun": "Chủ Nhật"
+    },
+    "related": "Có thể quý khách cũng thích",
+    "backStores": "Quay lại Cửa hàng & Ẩm thực",
+    "backCorporate": "Quay lại Doanh nghiệp & Đại sứ quán",
+    "visitWebsite": "Truy cập website",
+    "logoSoon": "Logo sắp có",
+    "tenantsCount": "{count} đơn vị"
+  },
+  "Leasing": {
+    "title": "Cho thuê thương mại",
+    "intro": "Văn phòng, mặt bằng bán lẻ và gian hàng sảnh trung tâm tại Timor Plaza và các tòa nhà CBD.",
+    "tabCorporate": "Doanh nghiệp & Đại sứ quán",
+    "tabLeasing": "Cho thuê",
+    "available": "Còn trống",
+    "reserved": "Đã đặt trước",
+    "types": {
+      "RETAIL": "Bán lẻ",
+      "OFFICE": "Văn phòng",
+      "ATRIUM_BOOTH": "Gian hàng sảnh trung tâm",
+      "WAREHOUSE": "Nhà kho"
+    },
+    "area": "Diện tích",
+    "rate": "Giá thuê hằng tháng",
+    "ratePerSqm": "Mỗi m²",
+    "sqm": "{value} m²",
+    "perMonth": "{amount} / tháng",
+    "floorplan": "Tải sơ đồ mặt bằng (PDF)",
+    "enquire": "Liên hệ thuê mặt bằng này",
+    "amenities": "Tiện ích",
+    "filterType": "Loại mặt bằng",
+    "filterBuilding": "Tòa nhà",
+    "allTypes": "Tất cả loại",
+    "allBuildings": "Tất cả tòa nhà",
+    "emptyTitle": "Hiện chưa có mặt bằng nào được đăng",
+    "emptyBody": "Các căn mới được bổ sung thường xuyên. Hãy gửi nhu cầu của quý khách, đội ngũ cho thuê của chúng tôi sẽ phản hồi.",
+    "formTitle": "Yêu cầu thuê mặt bằng",
+    "formIntro": "Hãy cho chúng tôi biết nhu cầu của quý khách, đội ngũ cho thuê sẽ liên hệ lại.",
+    "interestedIn": "Quan tâm đến",
+    "generalEnquiry": "Yêu cầu chung (không chọn căn cụ thể)",
+    "company": "Công ty",
+    "budget": "Ngân sách hằng tháng (USD, không bắt buộc)"
+  }
+}

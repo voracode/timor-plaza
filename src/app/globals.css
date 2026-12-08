@@ -233,6 +233,21 @@ body {
   border-top: 1px solid var(--color-line);
 }
 
+/*
+ * Joined scripts (Khmer, Burmese, Lao, Thai) break when letters are spaced out, and their stacked
+ * marks need more vertical room than the tight Latin headline leading. Content only: the logo
+ * wordmark in the header and footer keeps its tracking.
+ */
+main:is(:lang(km), :lang(my), :lang(lo), :lang(th)) [class*="tracking-"] {
+  letter-spacing: normal;
+}
+main:is(:lang(km), :lang(my), :lang(lo), :lang(th)) :is(h1, h2, h3, h4) {
+  line-height: 1.4;
+}
+main:is(:lang(km), :lang(my), :lang(lo), :lang(th)) :is(p, li, dd, dt, label, a, button) {
+  line-height: 1.7;
+}
+
 :focus-visible {
   outline: 2px solid var(--color-ocean);
   outline-offset: 2px;

@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { locales } from "@/i18n/routing";
 import { DAY_KEYS, parseDiliLocalInput, parseHm, type OpeningHours } from "@/lib/format";
 import { sanitizeRichText } from "@/lib/sanitize";
 import {
@@ -440,8 +441,8 @@ export const SETTING_SCHEMAS = {
     careersYoutubeId: z.union([z.string().regex(/^[A-Za-z0-9_-]{11}$/, "Not a YouTube video id"), z.null()]),
   }),
   localization: z.object({
-    defaultLocale: z.enum(["en", "tet", "pt", "id"]),
-    locales: z.array(z.enum(["en", "tet", "pt", "id"])).min(1),
+    defaultLocale: z.enum(locales),
+    locales: z.array(z.enum(locales)).min(1),
     timeZone: z.literal("Asia/Dili"),
     currency: z.literal("USD"),
   }),

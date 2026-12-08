@@ -1,16 +1,15 @@
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
+import { locales } from "@/i18n/routing";
 import { languageAlternates, pageMetadata } from "./seo";
 
 describe("languageAlternates", () => {
   it("lists every language plus x-default", () => {
-    assert.deepEqual(languageAlternates("/stores"), {
-      en: "/en/stores",
-      tet: "/tet/stores",
-      pt: "/pt/stores",
-      id: "/id/stores",
-      "x-default": "/en/stores",
-    });
+    const alternates = languageAlternates("/stores");
+    assert.deepEqual(Object.keys(alternates), [...locales, "x-default"]);
+    for (const l of locales) assert.equal(alternates[l], `/${l}/stores`);
+    assert.equal(alternates["x-default"], "/en/stores");
+    assert.equal(alternates["ja"], "/ja/stores");
   });
 
   it("handles the home page", () => {

@@ -5,7 +5,8 @@ import { notFound } from "next/navigation";
 import { getTranslations } from "next-intl/server";
 import { JsonLd } from "@/components/seo/json-ld";
 import { Badge } from "@/components/ui/badge";
-import { Container, MarkPattern } from "@/components/ui/layout";
+import { AnimatedLogo } from "@/components/home/animated-logo";
+import { Container } from "@/components/ui/layout";
 import { Link } from "@/i18n/navigation";
 import { getPageLocale } from "@/i18n/page-locale";
 import { formatUsd } from "@/lib/format";
@@ -89,8 +90,10 @@ export default async function HappeningPage({ params }: Props) {
             <div className="absolute inset-0 -z-10 bg-gradient-to-t from-slate-deep via-slate-deep/70 to-slate-deep/30" aria-hidden />
           </>
         ) : (
-          <div className="pointer-events-none absolute top-1/2 right-8 -z-10 hidden -translate-y-1/2 opacity-90 lg:block" aria-hidden>
-            <MarkPattern className="size-56" />
+          <div className="pointer-events-none absolute top-1/2 right-8 z-10 hidden -translate-y-1/2 lg:block">
+            <div className="pointer-events-auto">
+              <AnimatedLogo compact />
+            </div>
           </div>
         )}
         <Container className="py-14 sm:py-20">
@@ -112,7 +115,7 @@ export default async function HappeningPage({ params }: Props) {
               </Badge>
             ) : null}
           </div>
-          <h1 className="mt-4 max-w-3xl text-4xl leading-tight font-extrabold tracking-tight text-balance sm:text-5xl">{item.title}</h1>
+          <h1 className="mt-4 max-w-3xl font-display text-4xl leading-tight font-bold tracking-tight text-balance sm:text-5xl lg:text-6xl">{item.title}</h1>
           {item.summary ? <p className="mt-4 max-w-2xl text-lg text-slate-300 text-pretty">{item.summary}</p> : null}
         </Container>
       </div>

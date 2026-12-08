@@ -6,7 +6,6 @@ import { useEffect, useState } from "react";
 import { useSearchPalette } from "@/components/search/search-provider";
 import { usePathname } from "@/i18n/navigation";
 import { NavLinks } from "./nav-links";
-import { LanguageSwitcher } from "./language-switcher";
 
 /** The ⌘K / Ctrl K button. The platform is only known in the browser, so the hint starts neutral. */
 export function SearchButton() {
@@ -72,9 +71,6 @@ export function MobileMenu() {
       {open ? (
         <div id="mobile-menu" className="absolute inset-x-0 top-full border-b border-line bg-background px-4 pt-2 pb-6 shadow-xl">
           <NavLinks onNavigate={() => setOpen(false)} />
-          <div className="mt-4 flex justify-start">
-            <LanguageSwitcher />
-          </div>
         </div>
       ) : null}
     </div>

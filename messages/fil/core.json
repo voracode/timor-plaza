@@ -1,0 +1,104 @@
+{
+  "Brand": {
+    "name": "Timor Plaza",
+    "tagline": "Dili Central",
+    "logoAlt": "Timor Plaza — Dili Central"
+  },
+  "Nav": {
+    "home": "Home",
+    "about": "Tungkol Sa Amin",
+    "promosEvents": "Mga Promo at Event",
+    "storesDining": "Mga Tindahan at Kainan",
+    "corporateLeasing": "Korporasyon at Pagpapaupa",
+    "careers": "Karera",
+    "contact": "Makipag-ugnayan",
+    "menu": "Menu",
+    "closeMenu": "Isara ang menu",
+    "primaryLabel": "Pangunahing nabigasyon"
+  },
+  "Language": {
+    "label": "Wika",
+    "switchTo": "Palitan ang wika"
+  },
+  "Common": {
+    "skipToContent": "Dumiretso sa nilalaman",
+    "backToTop": "Bumalik sa itaas",
+    "openNow": "Bukas ngayon",
+    "closed": "Sarado",
+    "opensAt": "Magbubukas ng {time}",
+    "closesAt": "Magsasara ng {time}",
+    "hoursNotListed": "Walang nakalistang oras",
+    "search": "Maghanap",
+    "getDirections": "Kumuha ng direksyon",
+    "learnMore": "Alamin pa",
+    "viewAll": "Tingnan lahat",
+    "readMore": "Magbasa pa",
+    "previous": "Nakaraan",
+    "next": "Susunod",
+    "page": "Pahina {page} ng {pages}",
+    "results": "{count} resulta",
+    "noResults": "Walang resulta",
+    "clearFilters": "I-clear ang mga filter",
+    "all": "Lahat",
+    "call": "Tumawag",
+    "whatsapp": "WhatsApp",
+    "email": "Email",
+    "website": "Website",
+    "phone": "Telepono",
+    "address": "Address",
+    "featured": "Tampok",
+    "loading": "Naglo-load…",
+    "close": "Isara",
+    "required": "Kailangan"
+  },
+  "NotFound": {
+    "title": "Hindi natagpuan ang pahina",
+    "body": "Ang pahinang hinahanap mo ay wala na o inilipat na.",
+    "backHome": "Bumalik sa Timor Plaza"
+  },
+  "Search": {
+    "open": "Maghanap",
+    "title": "Maghanap sa Timor Plaza",
+    "placeholder": "Maghanap ng tindahan, kainan, opisina, event at trabaho…",
+    "hint": "Mag-type ng hindi bababa sa 2 character para maghanap.",
+    "empty": "Walang nahanap para sa “{query}”.",
+    "error": "Hindi available ang paghahanap ngayon. Pakisubukan muli.",
+    "searching": "Naghahanap…",
+    "close": "Isara ang paghahanap",
+    "navigateHint": "↑↓ para mag-navigate · Enter para buksan · Esc para isara",
+    "groups": {
+      "stores": "Mga Tindahan",
+      "dining": "Kainan",
+      "corporate": "Korporasyon at Embahada",
+      "events": "Mga Event at Promo",
+      "jobs": "Karera"
+    }
+  },
+  "Footer": {
+    "operatedBy": "Pinamamahalaan ng {operator}, bahagi ng {group}.",
+    "rights": "Lahat ng karapatan ay nakalaan.",
+    "explore": "Tuklasin",
+    "visit": "Bisitahin kami",
+    "follow": "Sundan kami",
+    "newsletterTitle": "Balita at Anunsyo ng Plaza",
+    "newsletterBody": "Mga event, alok at balita mula sa Timor Plaza, diretso sa iyong inbox.",
+    "contactUs": "Makipag-ugnayan sa amin"
+  },
+  "Newsletter": {
+    "email": "Email address",
+    "submit": "Mag-subscribe",
+    "sending": "Nagsa-subscribe…",
+    "success": "Salamat! Naka-subscribe ka na.",
+    "error": "Hindi ka namin ma-subscribe. Pakisuri ang iyong email address.",
+    "limited": "Masyadong maraming pagsubok. Pakisubukan muli mamaya.",
+    "privacy": "Ginagamit lang namin ang iyong email para magpadala ng balita ng Plaza. Maaari kang mag-unsubscribe anumang oras."
+  },
+  "Whatsapp": {
+    "label": "Makipag-chat sa aming WhatsApp concierge"
+  },
+  "Social": {
+    "facebook": "Facebook",
+    "instagram": "Instagram",
+    "youtube": "YouTube"
+  }
+}

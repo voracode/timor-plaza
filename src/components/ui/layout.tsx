@@ -1,6 +1,9 @@
+import { ArrowLeft } from "lucide-react";
 import Image from "next/image";
 import type { HTMLAttributes, ReactNode } from "react";
+import { AnimatedLogo } from "@/components/home/animated-logo";
 import { PHOTOS, type PhotoKey } from "@/config/photos";
+import { Link } from "@/i18n/navigation";
 import { cn } from "@/lib/utils";
 
 export function Container({ className, ...props }: HTMLAttributes<HTMLDivElement>) {
@@ -77,23 +80,39 @@ export function PageHero({
   title,
   description,
   photo = "mall",
+  back,
+  emblem,
   children,
 }: {
   eyebrow?: ReactNode;
   title: ReactNode;
   description?: ReactNode;
   photo?: PhotoKey;
+  /** "← Back to …" link shown above the eyebrow (detail pages). */
+  back?: { href: string; label: string };
+  /** Right-hand emblem. Default: the animated logo. Pass a node to replace it (e.g. a tenant's logo) or `null` for none. */
+  emblem?: ReactNode;
   children?: ReactNode;
 }) {
   const { src, position } = PHOTOS[photo];
+  const mark = emblem === undefined ? <AnimatedLogo compact /> : emblem;
   return (
     <div data-hero-dark className="group/hero relative isolate overflow-hidden bg-slate-deep text-white">
       <Image src={src} alt="" fill priority sizes="100vw" quality={70} className="-z-20 object-cover" style={{ objectPosition: position }} />
       <div className="absolute inset-0 -z-10 bg-gradient-to-r from-slate-deep via-slate-deep/90 to-slate-deep/45 max-lg:to-slate-deep/70" aria-hidden />
-      <div className="pointer-events-none absolute -right-6 -bottom-8 -z-10 hidden opacity-90 lg:block" aria-hidden>
-        <MarkPattern className="size-44" />
-      </div>
       <Container className="relative py-14 sm:py-20">
+        {/* Emblem (the animated logo, compact): right edge on the content grid, centred vertically. */}
+        {mark ? (
+          <div className="pointer-events-none absolute top-1/2 right-4 hidden -translate-y-1/2 sm:right-6 lg:right-8 lg:block">
+            <div className="pointer-events-auto">{mark}</div>
+          </div>
+        ) : null}
+        {back ? (
+          <Link href={back.href} className="mb-6 flex w-fit items-center gap-2 text-sm font-semibold text-slate-300 transition-colors hover:text-white">
+            <ArrowLeft className="size-4" aria-hidden />
+            {back.label}
+          </Link>
+        ) : null}
         {eyebrow ? (
           <p className="mb-5 inline-flex items-center rounded-full border border-white/20 bg-white/10 px-4 py-1.5 text-xs font-semibold tracking-[0.14em] uppercase backdrop-blur">{eyebrow}</p>
         ) : null}

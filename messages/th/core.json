@@ -1,0 +1,104 @@
+{
+  "Brand": {
+    "name": "Timor Plaza",
+    "tagline": "Dili Central",
+    "logoAlt": "Timor Plaza — Dili Central"
+  },
+  "Nav": {
+    "home": "หน้าแรก",
+    "about": "เกี่ยวกับเรา",
+    "promosEvents": "โปรโมชันและกิจกรรม",
+    "storesDining": "ร้านค้าและร้านอาหาร",
+    "corporateLeasing": "สำนักงานและพื้นที่เช่า",
+    "careers": "ร่วมงานกับเรา",
+    "contact": "ติดต่อเรา",
+    "menu": "เมนู",
+    "closeMenu": "ปิดเมนู",
+    "primaryLabel": "เมนูนำทางหลัก"
+  },
+  "Language": {
+    "label": "ภาษา",
+    "switchTo": "เปลี่ยนภาษา"
+  },
+  "Common": {
+    "skipToContent": "ข้ามไปยังเนื้อหา",
+    "backToTop": "กลับขึ้นด้านบน",
+    "openNow": "เปิดอยู่",
+    "closed": "ปิด",
+    "opensAt": "เปิด {time}",
+    "closesAt": "ปิด {time}",
+    "hoursNotListed": "ไม่ระบุเวลาทำการ",
+    "search": "ค้นหา",
+    "getDirections": "เส้นทาง",
+    "learnMore": "ดูข้อมูลเพิ่มเติม",
+    "viewAll": "ดูทั้งหมด",
+    "readMore": "อ่านต่อ",
+    "previous": "ก่อนหน้า",
+    "next": "ถัดไป",
+    "page": "หน้า {page} จาก {pages}",
+    "results": "{count} รายการ",
+    "noResults": "ไม่พบผลลัพธ์",
+    "clearFilters": "ล้างตัวกรอง",
+    "all": "ทั้งหมด",
+    "call": "โทร",
+    "whatsapp": "WhatsApp",
+    "email": "อีเมล",
+    "website": "เว็บไซต์",
+    "phone": "โทรศัพท์",
+    "address": "ที่อยู่",
+    "featured": "แนะนำ",
+    "loading": "กำลังโหลด…",
+    "close": "ปิด",
+    "required": "จำเป็น"
+  },
+  "NotFound": {
+    "title": "ไม่พบหน้าที่ต้องการ",
+    "body": "หน้าที่คุณกำลังมองหาไม่มีอยู่หรือถูกย้ายไปแล้ว",
+    "backHome": "กลับสู่ Timor Plaza"
+  },
+  "Search": {
+    "open": "ค้นหา",
+    "title": "ค้นหาใน Timor Plaza",
+    "placeholder": "ค้นหาร้านค้า ร้านอาหาร สำนักงาน กิจกรรม และตำแหน่งงาน…",
+    "hint": "พิมพ์อย่างน้อย 2 ตัวอักษรเพื่อค้นหา",
+    "empty": "ไม่พบผลลัพธ์สำหรับ “{query}”",
+    "error": "ขณะนี้ไม่สามารถค้นหาได้ กรุณาลองใหม่อีกครั้ง",
+    "searching": "กำลังค้นหา…",
+    "close": "ปิดการค้นหา",
+    "navigateHint": "↑↓ เพื่อเลื่อน · Enter เพื่อเปิด · Esc เพื่อปิด",
+    "groups": {
+      "stores": "ร้านค้า",
+      "dining": "ร้านอาหาร",
+      "corporate": "สำนักงานบริษัทและสถานทูต",
+      "events": "กิจกรรมและโปรโมชัน",
+      "jobs": "ร่วมงานกับเรา"
+    }
+  },
+  "Footer": {
+    "operatedBy": "บริหารงานโดย {operator} ในเครือ {group}",
+    "rights": "สงวนลิขสิทธิ์",
+    "explore": "สำรวจ",
+    "visit": "มาเยือนเรา",
+    "follow": "ติดตามเรา",
+    "newsletterTitle": "ข่าวสารและประกาศจากพลาซ่า",
+    "newsletterBody": "กิจกรรม ข้อเสนอ และข่าวสารจาก Timor Plaza ส่งตรงถึงอีเมลของคุณ",
+    "contactUs": "ติดต่อเรา"
+  },
+  "Newsletter": {
+    "email": "ที่อยู่อีเมล",
+    "submit": "สมัครรับข่าวสาร",
+    "sending": "กำลังสมัคร…",
+    "success": "ขอบคุณ! คุณสมัครรับข่าวสารเรียบร้อยแล้ว",
+    "error": "ไม่สามารถสมัครรับข่าวสารได้ กรุณาตรวจสอบที่อยู่อีเมลของคุณ",
+    "limited": "ลองหลายครั้งเกินไป กรุณาลองใหม่ภายหลัง",
+    "privacy": "เราใช้อีเมลของคุณเพื่อส่งข่าวสารจากพลาซ่าเท่านั้น และคุณสามารถยกเลิกการรับข่าวสารได้ทุกเมื่อ"
+  },
+  "Whatsapp": {
+    "label": "แชตกับคอนเซียร์จ WhatsApp ของเรา"
+  },
+  "Social": {
+    "facebook": "Facebook",
+    "instagram": "Instagram",
+    "youtube": "YouTube"
+  }
+}

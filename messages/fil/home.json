@@ -1,0 +1,198 @@
+{
+  "Home": {
+    "heroEyebrow": "Sentro ng urban lifestyle at negosyo sa Dili",
+    "heroTitle": "Saturday Night Market — Kung Saan Nagsasama-sama ang Dili",
+    "heroSubtitle": "Masasarap na Pagkain · Live na Libangan · Samahan ng Komunidad · Masasayang Sandali",
+    "hero": {
+      "mall": {
+        "eyebrow": "Pangunahing destinasyon ng Timor-Leste",
+        "title": "Maligayang Pagdating sa Timor Plaza",
+        "subtitle": "Pamimili, Kainan, Lifestyle at Negosyo sa Puso ng Dili",
+        "body": "Tuklasin ang mga tindahan, international na kainan, tuluyan sa hotel at makabagong libangan. Ang komersyal na landmark ng Timor-Leste.",
+        "primary": "Tuklasin ang Direktoryo",
+        "secondary": "Planuhin ang Iyong Pagbisita"
+      },
+      "hotel": {
+        "eyebrow": "Marangyang tuluyan at apartment",
+        "title": "Timor Plaza Hotel & Apartments",
+        "subtitle": "Ang Iyong Premium na Pananatili sa Dili",
+        "body": "Maranasan ang world-class na hospitality, makabagong executive suite, at direktang access sa shopping, kainan at business complex ng Dili. Angkop para sa mga corporate traveller at leisure guest.",
+        "primary": "Mag-book ng Iyong Pananatili",
+        "secondary": "Tuklasin ang Gusali"
+      },
+      "market": {
+        "eyebrow": "Weekend lifestyle at komunidad",
+        "title": "Saturday Night Market",
+        "subtitle": "Kung Saan Nagsasama-sama ang Dili",
+        "body": "Mag-enjoy sa lokal at international na street food, live na musika, mga artisanal na stall, at masisiglang gabi ng komunidad sa ilalim ng mga bituin sa Timor Plaza.",
+        "primary": "Tuklasin ang mga Stall at Menu",
+        "secondary": "Iskedyul ng Event"
+      },
+      "eventSchedule": "Iskedyul ng Event",
+      "facts": {
+        "openDaily": "Bukas araw-araw, {from}–{to}",
+        "stores": "{count} tindahan",
+        "dining": "{count} kainan",
+        "location": "Dili, Timor-Leste",
+        "hotelApartments": "Hotel at mga apartment",
+        "mallAccess": "Direktang access sa Mall",
+        "locationCentral": "Dili Central, Timor-Leste",
+        "weekly": "Tuwing {day}, {from}–{to}",
+        "liveMusic": "Live na musika at street food",
+        "family": "Pang-pamilya",
+        "courtyard": "Timor Plaza Courtyard, Dili"
+      }
+    },
+    "searchPlaceholder": "Maghanap ng tindahan, kainan, opisina, event…",
+    "liveNow": "Live ngayon",
+    "nextUp": "Susunod: {when}",
+    "slideLabel": "Mga tampok na highlight",
+    "goToSlide": "Pumunta sa slide {n}",
+    "pause": "I-pause ang slideshow",
+    "play": "I-play ang slideshow",
+    "ticker": { "shop": "Mamili", "dine": "Kumain", "stay": "Tumuloy", "work": "Magtrabaho", "play": "Magsaya", "gather": "Magtipon" },
+    "worldsEyebrow": "Lahat sa isang lugar",
+    "worldsTitle": "Isang address para sa lahat sa Dili",
+    "statsLabels": { "stores": "Mga Tindahan", "dining": "Mga Kainan", "corporate": "Mga Kumpanya at Embahada", "happenings": "Mga Kaganapan Ngayon" },
+    "weeklyChip": "Tuwing {day}",
+    "pillars": {
+      "food": {
+        "kicker": "Humanap ng pagkain",
+        "title": "Humanap ng makakainan",
+        "body": "Mga kainan, diner, café, ang Food Court at mga restaurant.",
+        "stat": "{count} kainan",
+        "cta": "Tuklasin ang kainan"
+      },
+      "fun": {
+        "kicker": "Magsaya",
+        "title": "Alamin ang mga kaganapan",
+        "body": "Mga showtime ng sinehan, live na palabas, ang Saturday Night Market, ang Mall Livestream at mga event sa Centre Court.",
+        "stat": "{count} kaganapan ngayon",
+        "cta": "Tingnan ang mga kaganapan"
+      },
+      "business": {
+        "kicker": "Magnegosyo",
+        "title": "Humanap ng mga negosyo at umupa ng espasyo",
+        "body": "Mga opisina ng korporasyon, embahada, ang banking hub, at pagpapaupa ng opisina, retail at atrium.",
+        "stat": "{count} kumpanya at embahada",
+        "cta": "Tuklasin ang negosyo"
+      }
+    },
+    "upcomingTitle": "Parating na",
+    "upcomingIntro": "Mga nagaganap sa Plaza",
+    "emptyEvents": "Malapit nang ianunsyo ang mga bagong event.",
+    "featuredTitle": "Mga tampok na tindahan at kainan",
+    "featuredIntro": "Isang sulyap sa matatagpuan mo sa ilalim ng iisang bubong.",
+    "anchorsTitle": "Mga pangunahing anchor ng precinct",
+    "anchorsIntro": "Mga bangko, telecom, enerhiya at iba pa — kasama ang kauna-unahang Burger King sa Timor-Leste.",
+    "leaseTitle": "Naghahanap ng espasyo sa puso ng Dili?",
+    "leaseBody": "Mga opisina, retail unit at atrium booth sa buong Plaza at mga gusali ng CBD.",
+    "leaseCta": "Tuklasin ang pagpapaupa",
+    "socialTitle": "Sundan ang Timor Plaza",
+    "socialBody": "Mga highlight ng lingguhang livestream, mga gabi ng market at mga bagong dating sa aming social channels."
+  },
+  "QuickLinks": {
+    "label": "Mabilis na links",
+    "specialOffers": "Mga Espesyal na Alok",
+    "storeDirectory": "Direktoryo ng Tindahan",
+    "openingTimes": "Oras ng Pagbubukas",
+    "plazaNews": "Balita ng Plaza",
+    "eatingOut": "Kumain sa Labas",
+    "findContact": "Maghanap ng Contact",
+    "hint": {
+      "specialOffers": "Mga promo at kampanya",
+      "openingTimes": "Oras ng mall at mga tindahan",
+      "storeDirectory": "Mga tindahan at serbisyo",
+      "plazaNews": "Mga anunsyo at update",
+      "eatingOut": "Mga restaurant at food court",
+      "findContact": "Mga opisina at embahada"
+    }
+  },
+  "News": {
+    "title": "Balita at Anunsyo ng Plaza",
+    "empty": "Walang anunsyo sa ngayon."
+  },
+  "Directory": {
+    "storesTitle": "Mga Tindahan at Kainan",
+    "storesIntro": "Fashion, electronics, banking, café at restaurant — lahat sa ilalim ng iisang bubong sa puso ng Dili.",
+    "corporateTitle": "Mga Opisina ng Korporasyon at Embahada",
+    "corporateIntro": "Mga bangko, kumpanya ng enerhiya, law firm, telecom at diplomatic mission na nakabase sa Timor Plaza.",
+    "searchLabel": "Maghanap sa direktoryo",
+    "searchPlaceholder": "Maghanap ayon sa pangalan…",
+    "searchButton": "Maghanap",
+    "filterGroup": "Uri",
+    "filterCategory": "Kategorya",
+    "filterBuilding": "Gusali",
+    "filterFloor": "Palapag",
+    "groups": {
+      "all": "Mga Tindahan at Kainan",
+      "stores": "Mga Tindahan",
+      "dining": "Kainan"
+    },
+    "showing": "Ipinapakita ang {from}–{to} sa {total}",
+    "noResults": "Walang tumutugma sa iyong mga filter",
+    "noResultsHint": "Subukang magtanggal ng filter o maghanap ng ibang pangalan.",
+    "mapTitle": "Precinct explorer",
+    "mapHint": "Pumili ng gusali para makita ang laman nito.",
+    "mapSchematic": "Skematiko — hindi ayon sa sukat.",
+    "mapAll": "Lahat ng gusali",
+    "mapCount": "{count} tenant",
+    "unit": "Unit {unit}",
+    "unitLabel": "Unit",
+    "floorLabel": "Palapag {floor}",
+    "location": "Lokasyon",
+    "contact": "Contact",
+    "hours": "Oras ng pagbubukas",
+    "hoursUnknown": "Wala pang nakalistang oras ng pagbubukas.",
+    "dayClosed": "Sarado",
+    "days": {
+      "mon": "Lunes",
+      "tue": "Martes",
+      "wed": "Miyerkules",
+      "thu": "Huwebes",
+      "fri": "Biyernes",
+      "sat": "Sabado",
+      "sun": "Linggo"
+    },
+    "related": "Maaaring magustuhan mo rin",
+    "backStores": "Bumalik sa Mga Tindahan at Kainan",
+    "backCorporate": "Bumalik sa Korporasyon at Embahada",
+    "visitWebsite": "Bisitahin ang website",
+    "logoSoon": "Parating na ang logo",
+    "tenantsCount": "{count} nakalista"
+  },
+  "Leasing": {
+    "title": "Komersyal na Pagpapaupa",
+    "intro": "Mga opisina, retail unit at atrium booth sa Timor Plaza at mga gusali ng CBD.",
+    "tabCorporate": "Korporasyon at Embahada",
+    "tabLeasing": "Pagpapaupa",
+    "available": "Available",
+    "reserved": "Naka-reserve",
+    "types": {
+      "RETAIL": "Retail",
+      "OFFICE": "Opisina",
+      "ATRIUM_BOOTH": "Atrium booth",
+      "WAREHOUSE": "Bodega"
+    },
+    "area": "Laki ng espasyo",
+    "rate": "Buwanang singil",
+    "ratePerSqm": "Kada sqm",
+    "sqm": "{value} sqm",
+    "perMonth": "{amount} / buwan",
+    "floorplan": "I-download ang floorplan (PDF)",
+    "enquire": "Magtanong tungkol sa espasyong ito",
+    "amenities": "Mga amenity",
+    "filterType": "Uri ng espasyo",
+    "filterBuilding": "Gusali",
+    "allTypes": "Lahat ng uri",
+    "allBuildings": "Lahat ng gusali",
+    "emptyTitle": "Walang nakalistang espasyo sa ngayon",
+    "emptyBody": "Regular kaming nagdaragdag ng mga bagong unit. Ipadala sa amin ang iyong mga pangangailangan at babalikan ka ng aming leasing team.",
+    "formTitle": "Pagtatanong tungkol sa pagpapaupa",
+    "formIntro": "Sabihin sa amin ang hinahanap mo at babalikan ka ng aming leasing team.",
+    "interestedIn": "Interesado sa",
+    "generalEnquiry": "Pangkalahatang pagtatanong (walang partikular na unit)",
+    "company": "Kumpanya",
+    "budget": "Buwanang budget (USD, opsyonal)"
+  }
+}

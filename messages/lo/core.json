@@ -1,0 +1,104 @@
+{
+  "Brand": {
+    "name": "Timor Plaza",
+    "tagline": "Dili Central",
+    "logoAlt": "Timor Plaza — Dili Central"
+  },
+  "Nav": {
+    "home": "ໜ້າຫຼັກ",
+    "about": "ກ່ຽວກັບ",
+    "promosEvents": "ໂປຣໂມຊັນ ແລະ ກິດຈະກຳ",
+    "storesDining": "ຮ້ານຄ້າ ແລະ ຮ້ານອາຫານ",
+    "corporateLeasing": "ສຳນັກງານ ແລະ ການເຊົ່າ",
+    "careers": "ອາຊີບ",
+    "contact": "ຕິດຕໍ່",
+    "menu": "ເມນູ",
+    "closeMenu": "ປິດເມນູ",
+    "primaryLabel": "ເມນູນຳທາງຫຼັກ"
+  },
+  "Language": {
+    "label": "ພາສາ",
+    "switchTo": "ປ່ຽນພາສາ"
+  },
+  "Common": {
+    "skipToContent": "ຂ້າມໄປຫາເນື້ອຫາ",
+    "backToTop": "ກັບຂຶ້ນເທິງ",
+    "openNow": "ເປີດຢູ່ດຽວນີ້",
+    "closed": "ປິດ",
+    "opensAt": "ເປີດ {time}",
+    "closesAt": "ປິດ {time}",
+    "hoursNotListed": "ບໍ່ໄດ້ລະບຸເວລາເປີດ-ປິດ",
+    "search": "ຄົ້ນຫາ",
+    "getDirections": "ເສັ້ນທາງ",
+    "learnMore": "ຮຽນຮູ້ເພີ່ມເຕີມ",
+    "viewAll": "ເບິ່ງທັງໝົດ",
+    "readMore": "ອ່ານເພີ່ມເຕີມ",
+    "previous": "ກ່ອນໜ້າ",
+    "next": "ຖັດໄປ",
+    "page": "ໜ້າ {page} ຈາກ {pages}",
+    "results": "{count} ຜົນການຄົ້ນຫາ",
+    "noResults": "ບໍ່ພົບຜົນການຄົ້ນຫາ",
+    "clearFilters": "ລ້າງຕົວກອງ",
+    "all": "ທັງໝົດ",
+    "call": "ໂທ",
+    "whatsapp": "WhatsApp",
+    "email": "ອີເມວ",
+    "website": "ເວັບໄຊ",
+    "phone": "ໂທລະສັບ",
+    "address": "ທີ່ຢູ່",
+    "featured": "ແນະນຳ",
+    "loading": "ກຳລັງໂຫຼດ…",
+    "close": "ປິດ",
+    "required": "ຈຳເປັນ"
+  },
+  "NotFound": {
+    "title": "ບໍ່ພົບໜ້ານີ້",
+    "body": "ໜ້າທີ່ທ່ານກຳລັງຊອກຫາບໍ່ມີຢູ່ ຫຼື ຖືກຍ້າຍໄປແລ້ວ.",
+    "backHome": "ກັບໄປ Timor Plaza"
+  },
+  "Search": {
+    "open": "ຄົ້ນຫາ",
+    "title": "ຄົ້ນຫາ Timor Plaza",
+    "placeholder": "ຄົ້ນຫາຮ້ານຄ້າ, ຮ້ານອາຫານ, ສຳນັກງານ, ກິດຈະກຳ ແລະ ວຽກ…",
+    "hint": "ພິມຢ່າງໜ້ອຍ 2 ຕົວອັກສອນເພື່ອຄົ້ນຫາ.",
+    "empty": "ບໍ່ພົບຜົນສຳລັບ “{query}”.",
+    "error": "ການຄົ້ນຫາບໍ່ສາມາດໃຊ້ໄດ້ໃນຂະນະນີ້. ກະລຸນາລອງໃໝ່ອີກຄັ້ງ.",
+    "searching": "ກຳລັງຄົ້ນຫາ…",
+    "close": "ປິດການຄົ້ນຫາ",
+    "navigateHint": "↑↓ ເພື່ອເລື່ອນ · Enter ເພື່ອເປີດ · Esc ເພື່ອປິດ",
+    "groups": {
+      "stores": "ຮ້ານຄ້າ",
+      "dining": "ຮ້ານອາຫານ",
+      "corporate": "ສຳນັກງານ ແລະ ສະຖານທູດ",
+      "events": "ກິດຈະກຳ ແລະ ໂປຣໂມຊັນ",
+      "jobs": "ອາຊີບ"
+    }
+  },
+  "Footer": {
+    "operatedBy": "ດຳເນີນງານໂດຍ {operator}, ສ່ວນໜຶ່ງຂອງ {group}.",
+    "rights": "ສະຫງວນລິຂະສິດທັງໝົດ.",
+    "explore": "ສຳຣວດ",
+    "visit": "ມາຢ້ຽມຢາມພວກເຮົາ",
+    "follow": "ຕິດຕາມພວກເຮົາ",
+    "newsletterTitle": "ຂ່າວ ແລະ ປະກາດຂອງ Plaza",
+    "newsletterBody": "ກິດຈະກຳ, ຂໍ້ສະເໜີ ແລະ ຂ່າວສານຈາກ Timor Plaza ສົ່ງຕົງເຖິງອີເມວຂອງທ່ານ.",
+    "contactUs": "ຕິດຕໍ່ພວກເຮົາ"
+  },
+  "Newsletter": {
+    "email": "ທີ່ຢູ່ອີເມວ",
+    "submit": "ສະໝັກຮັບຂ່າວ",
+    "sending": "ກຳລັງສະໝັກ…",
+    "success": "ຂອບໃຈ! ທ່ານສະໝັກຮັບຂ່າວສຳເລັດແລ້ວ.",
+    "error": "ພວກເຮົາບໍ່ສາມາດສະໝັກໃຫ້ທ່ານໄດ້. ກະລຸນາກວດສອບທີ່ຢູ່ອີເມວຂອງທ່ານ.",
+    "limited": "ພະຍາຍາມຫຼາຍເກີນໄປ. ກະລຸນາລອງໃໝ່ພາຍຫຼັງ.",
+    "privacy": "ພວກເຮົາໃຊ້ອີເມວຂອງທ່ານເພື່ອສົ່ງຂ່າວສານ Plaza ເທົ່ານັ້ນ. ຍົກເລີກການຮັບໄດ້ທຸກເວລາ."
+  },
+  "Whatsapp": {
+    "label": "ສົນທະນາກັບຜູ້ຊ່ວຍ WhatsApp ຂອງພວກເຮົາ"
+  },
+  "Social": {
+    "facebook": "Facebook",
+    "instagram": "Instagram",
+    "youtube": "YouTube"
+  }
+}

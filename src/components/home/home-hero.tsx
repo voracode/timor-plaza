@@ -24,6 +24,7 @@ import { useEffect, useState } from "react";
 import { buttonVariants } from "@/components/ui/button";
 import { Link } from "@/i18n/navigation";
 import { cn } from "@/lib/utils";
+import { AnimatedLogo } from "./animated-logo";
 import type { HeroIcon, HeroSlide } from "./hero-types";
 
 const ICONS: Record<HeroIcon, LucideIcon> = {
@@ -109,6 +110,13 @@ export function HomeHero({ slides, autoplayMs }: { slides: HeroSlide[]; autoplay
       <div className="absolute inset-x-0 bottom-0 -z-10 h-2/5 bg-gradient-to-t from-slate-deep/80 to-transparent" aria-hidden />
 
       <div className="relative mx-auto flex min-h-[40rem] w-full max-w-7xl flex-col px-4 pt-14 pb-8 sm:px-6 lg:min-h-[44rem] lg:px-8 lg:pt-20 lg:pb-10">
+        {/* brand emblem on the empty right side (desktop only; the photo and text carry mobile) */}
+        <div className="pointer-events-none absolute top-[45%] right-8 z-10 hidden -translate-y-1/2 lg:block xl:right-10">
+          <div className="pointer-events-auto">
+            <AnimatedLogo />
+          </div>
+        </div>
+
         <AnimatePresence mode="wait" initial={false}>
           <motion.div
             key={slide.id}

@@ -24,7 +24,7 @@ export async function SiteHeader() {
 
         <div className="ml-auto flex items-center gap-2">
           <SearchButton />
-          <LanguageSwitcher className="hidden xl:block" />
+          <LanguageSwitcher />
           <MobileMenu />
         </div>
       </Container>

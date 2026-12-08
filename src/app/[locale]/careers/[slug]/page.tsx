@@ -1,12 +1,11 @@
-import { ArrowLeft, Languages, MapPin } from "lucide-react";
+import { Languages, MapPin } from "lucide-react";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getTranslations } from "next-intl/server";
 import { ApplyForm } from "@/components/forms/apply-form";
 import { JsonLd } from "@/components/seo/json-ld";
 import { Badge } from "@/components/ui/badge";
-import { Container, Section } from "@/components/ui/layout";
-import { Link } from "@/i18n/navigation";
+import { Container, PageHero, Section } from "@/components/ui/layout";
 import { getPageLocale } from "@/i18n/page-locale";
 import { formatUsd } from "@/lib/format";
 import { stripHtml } from "@/lib/sanitize";
@@ -74,35 +73,33 @@ export default async function JobPage({ params }: Props) {
         }}
       />
 
-      <Container className="py-8">
-        <Link href="/careers#vacancies" className="inline-flex items-center gap-2 text-sm font-semibold text-muted hover:text-foreground">
-          <ArrowLeft className="size-4" aria-hidden />
-          {t("backToJobs")}
-        </Link>
-
-        <div className="mt-6 flex flex-wrap items-center gap-2">
-          <Badge tone="teal">{job.departmentName}</Badge>
-          <Badge>
+      <PageHero
+        photo="hotel"
+        back={{ href: "/careers#vacancies", label: t("backToJobs") }}
+        eyebrow={job.departmentName}
+        title={job.title}
+        description={
+          [job.postedAt ? t("posted", { date: formatDay(job.postedAt, locale) }) : null, job.deadlineAt ? t("deadline", { date: formatDay(job.deadlineAt, locale) }) : null, salary ? t("salary", { range: salary }) : null]
+            .filter(Boolean)
+            .join(" · ") || undefined
+        }
+      >
+        <div className="flex flex-wrap items-center gap-2">
+          <Badge className="bg-white/15 text-white">
             <MapPin className="size-3" aria-hidden />
             {t(`locations.${job.location}`)}
           </Badge>
-          <Badge>{t(`types.${job.employmentType}`)}</Badge>
+          <Badge className="bg-white/15 text-white">{t(`types.${job.employmentType}`)}</Badge>
           {job.mandarinRequired ? (
-            <Badge tone="amber">
+            <Badge className="bg-amber text-slate-deep">
               <Languages className="size-3" aria-hidden />
               {t("mandarin")}
             </Badge>
           ) : null}
         </div>
-        <h1 className="mt-4 max-w-3xl text-3xl font-bold tracking-tight text-balance sm:text-5xl">{job.title}</h1>
-        <p className="mt-3 text-muted">
-          {[job.postedAt ? t("posted", { date: formatDay(job.postedAt, locale) }) : null, job.deadlineAt ? t("deadline", { date: formatDay(job.deadlineAt, locale) }) : null, salary ? t("salary", { range: salary }) : null]
-            .filter(Boolean)
-            .join(" · ")}
-        </p>
-      </Container>
+      </PageHero>
 
-      <Section className="pt-4">
+      <Section className="pt-12">
         <Container>
           <div className="grid gap-10 lg:grid-cols-[1fr_26rem]">
             <div className="max-w-2xl space-y-10">

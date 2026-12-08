@@ -1,0 +1,104 @@
+{
+  "Brand": {
+    "name": "Timor Plaza",
+    "tagline": "Dili Central",
+    "logoAlt": "Timor Plaza — Dili Central"
+  },
+  "Nav": {
+    "home": "Trang chủ",
+    "about": "Giới thiệu",
+    "promosEvents": "Ưu đãi & Sự kiện",
+    "storesDining": "Cửa hàng & Ẩm thực",
+    "corporateLeasing": "Doanh nghiệp & Cho thuê",
+    "careers": "Tuyển dụng",
+    "contact": "Liên hệ",
+    "menu": "Menu",
+    "closeMenu": "Đóng menu",
+    "primaryLabel": "Điều hướng chính"
+  },
+  "Language": {
+    "label": "Ngôn ngữ",
+    "switchTo": "Đổi ngôn ngữ"
+  },
+  "Common": {
+    "skipToContent": "Chuyển đến nội dung",
+    "backToTop": "Lên đầu trang",
+    "openNow": "Đang mở cửa",
+    "closed": "Đóng cửa",
+    "opensAt": "Mở cửa lúc {time}",
+    "closesAt": "Đóng cửa lúc {time}",
+    "hoursNotListed": "Chưa có giờ mở cửa",
+    "search": "Tìm kiếm",
+    "getDirections": "Chỉ đường",
+    "learnMore": "Tìm hiểu thêm",
+    "viewAll": "Xem tất cả",
+    "readMore": "Xem thêm",
+    "previous": "Trước",
+    "next": "Sau",
+    "page": "Trang {page}/{pages}",
+    "results": "{count} kết quả",
+    "noResults": "Không có kết quả",
+    "clearFilters": "Xóa bộ lọc",
+    "all": "Tất cả",
+    "call": "Gọi",
+    "whatsapp": "WhatsApp",
+    "email": "Email",
+    "website": "Website",
+    "phone": "Điện thoại",
+    "address": "Địa chỉ",
+    "featured": "Nổi bật",
+    "loading": "Đang tải…",
+    "close": "Đóng",
+    "required": "Bắt buộc"
+  },
+  "NotFound": {
+    "title": "Không tìm thấy trang",
+    "body": "Trang quý khách đang tìm không tồn tại hoặc đã được chuyển đi.",
+    "backHome": "Về Timor Plaza"
+  },
+  "Search": {
+    "open": "Tìm kiếm",
+    "title": "Tìm kiếm trên Timor Plaza",
+    "placeholder": "Tìm cửa hàng, ẩm thực, văn phòng, sự kiện và việc làm…",
+    "hint": "Nhập ít nhất 2 ký tự để tìm kiếm.",
+    "empty": "Không tìm thấy kết quả cho “{query}”.",
+    "error": "Hiện không thể tìm kiếm. Vui lòng thử lại.",
+    "searching": "Đang tìm kiếm…",
+    "close": "Đóng tìm kiếm",
+    "navigateHint": "↑↓ để di chuyển · Enter để mở · Esc để đóng",
+    "groups": {
+      "stores": "Cửa hàng",
+      "dining": "Ẩm thực",
+      "corporate": "Doanh nghiệp & Đại sứ quán",
+      "events": "Sự kiện & Ưu đãi",
+      "jobs": "Tuyển dụng"
+    }
+  },
+  "Footer": {
+    "operatedBy": "Do {operator} vận hành, thuộc {group}.",
+    "rights": "Bảo lưu mọi quyền.",
+    "explore": "Khám phá",
+    "visit": "Ghé thăm chúng tôi",
+    "follow": "Theo dõi chúng tôi",
+    "newsletterTitle": "Tin tức & Thông báo Plaza",
+    "newsletterBody": "Sự kiện, ưu đãi và tin tức từ Timor Plaza, gửi thẳng đến hộp thư của quý khách.",
+    "contactUs": "Liên hệ chúng tôi"
+  },
+  "Newsletter": {
+    "email": "Địa chỉ email",
+    "submit": "Đăng ký",
+    "sending": "Đang đăng ký…",
+    "success": "Cảm ơn quý khách! Quý khách đã đăng ký thành công.",
+    "error": "Chúng tôi không thể đăng ký cho quý khách. Vui lòng kiểm tra lại địa chỉ email.",
+    "limited": "Quá nhiều lần thử. Vui lòng thử lại sau.",
+    "privacy": "Chúng tôi chỉ dùng email của quý khách để gửi tin tức Plaza. Quý khách có thể hủy đăng ký bất cứ lúc nào."
+  },
+  "Whatsapp": {
+    "label": "Trò chuyện với trợ lý WhatsApp của chúng tôi"
+  },
+  "Social": {
+    "facebook": "Facebook",
+    "instagram": "Instagram",
+    "youtube": "YouTube"
+  }
+}

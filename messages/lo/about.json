@@ -1,0 +1,90 @@
+{
+  "About": {
+    "title": "ກ່ຽວກັບ Timor Plaza",
+    "intro": "ບໍລິເວນຄ້າຂາຍຍ່ອຍ, ການບໍລິການຕ້ອນຮັບແຂກ ແລະ ທຸລະກິດອັນດັບໜຶ່ງຂອງ Dili — ກໍ່ສ້າງ ແລະ ດຳເນີນງານໂດຍ Dili Development Company Lda., ສ່ວນໜຶ່ງຂອງ The Jape Group of Companies.",
+    "groupTitle": "The Jape Group",
+    "groupBody": "ກໍ່ຕັ້ງໃນປີ 1976 ໂດຍ ທ່ານ Jape Kong Su ທີ່ Darwin, Northern Territory, The Jape Group ເຊິ່ງເປັນທຸລະກິດຄອບຄົວ ມີຕົ້ນກຳເນີດມາຈາກຕີມໍ-ເລສເຕ. ກຸ່ມບໍລິສັດໄດ້ຂະຫຍາຍເຂົ້າສູ່ອະສັງຫາລິມະຊັບທາງການຄ້າໃນໃຈກາງເມືອງ Darwin ໃນຊຸມປີ 1980 ແລະ ເປີດ Jape Homemaker Village ໃນປີ 1989.",
+    "timelineTitle": "ເລື່ອງລາວຂອງພວກເຮົາ",
+    "timelineIntro": "ຈາກທຸລະກິດຄອບຄົວໃນ Darwin ສູ່ຍ່ານທຸລະກິດກາງເມືອງຂອງ Dili.",
+    "timeline": {
+      "founded": {
+        "year": "1976",
+        "title": "ກໍ່ຕັ້ງ The Jape Group",
+        "body": "ທ່ານ Jape Kong Su ກໍ່ຕັ້ງກຸ່ມບໍລິສັດຄອບຄົວທີ່ Darwin, Northern Territory, ໂດຍມີຕົ້ນກຳເນີດມາຈາກຕີມໍ-ເລສເຕ."
+      },
+      "darwin": {
+        "year": "1980s",
+        "title": "ອະສັງຫາລິມະຊັບໃຈກາງເມືອງ Darwin",
+        "body": "ກຸ່ມບໍລິສັດຂະຫຍາຍເຂົ້າສູ່ອະສັງຫາລິມະຊັບທາງການຄ້າໃນໃຈກາງຂອງ Darwin."
+      },
+      "homemaker": {
+        "year": "1989",
+        "title": "Jape Homemaker Village",
+        "body": "Jape Homemaker Village ເປີດໃຫ້ບໍລິການທີ່ Darwin."
+      },
+      "opening": {
+        "year": "ຕຸລາ 2011",
+        "title": "Timor Plaza ເປີດໃຫ້ບໍລິການ",
+        "body": "ໄລຍະທີ 1 ເປີດໃຫ້ບໍລິການໃນຖານະຫ້າງສັບພະສິນຄ້າ ແລະ ໄລຟ໌ສະໄຕລ໌ອັນດັບໜຶ່ງຂອງ Dili."
+      },
+      "centre": {
+        "year": "ປັດຈຸບັນ",
+        "title": "Centre Court ແລະ ໂຮງແຮມ",
+        "body": "Timor Plaza Centre Court ເປັນເວທີທາງສັງຄົມ, ວັດທະນະທຳ ແລະ ການຄ້າ, ແລະ Timor Plaza Hotel & Restaurant ໃຫ້ບໍລິການທີ່ພັກ, ການຈັດງານປະຊຸມໃຫຍ່, ການຕ້ອນຮັບແຂກ VIP ແລະ ສິ່ງອຳນວຍຄວາມສະດວກສຳລັບການປະຊຸມ."
+      },
+      "cbd": {
+        "year": "ປັດຈຸບັນ",
+        "title": "ຍ່ານທຸລະກິດກາງເມືອງທີ່ກຳລັງເຕີບໂຕ",
+        "body": "CBD 10 ສຳເລັດແລ້ວ, ແລະ ຍ່ານທຸລະກິດກາງເມືອງທີ່ມີຫຼາຍອາຄານ — CBD 1, 2, 3, 4 ແລະ 10 — ຍັງສືບຕໍ່ເຕີບໂຕໃນໃຈກາງຂອງ Dili."
+      }
+    },
+    "cbdTitle": "ຍ່ານທຸລະກິດກາງເມືອງ",
+    "cbdBody": "ສຳນັກງານ, ທະນາຄານ, ສະຖານທູດ ແລະ ຮ້ານຄ້າ ໃນກຸ່ມອາຄານທີ່ກຳລັງເພີ່ມຂຶ້ນຢູ່ຖັດຈາກຫ້າງ.",
+    "anchorsTitle": "ຜູ້ເຊົ່າຫຼັກ",
+    "anchorsBody": "Timor GAP E.P., ບໍລິສັດນ້ຳມັນແຫ່ງຊາດຂອງຕີມໍ-ເລສເຕ, ທະນາຄານ ແລະ ບໍລິສັດໂທລະຄົມມະນາຄົມຊັ້ນນຳ, ສູນອາຫານ ແລະ ແຟຣນໄຊ Burger King ແຫ່ງທຳອິດຂອງຕີມໍ-ເລສເຕ ລ້ວນແຕ່ຕັ້ງຢູ່ທີ່ Timor Plaza.",
+    "videoTitle": "Jape Group International – About us",
+    "operatorTitle": "ດຳເນີນງານໂດຍ"
+  },
+  "Contact": {
+    "title": "ຕິດຕໍ່",
+    "intro": "ພວກເຮົາຍິນດີທີ່ຈະໄດ້ຮັບຟັງຈາກທ່ານ.",
+    "fasterResponse": "ເພື່ອຮັບການຕອບກັບທີ່ໄວຂຶ້ນ, ຕິດຕໍ່ພວກເຮົາໂດຍກົງ:",
+    "whatsappConcierge": "ຜູ້ຊ່ວຍ WhatsApp",
+    "phone": "ໂທລະສັບ",
+    "address": "ທີ່ຢູ່",
+    "hours": "ເວລາເປີດ-ປິດ",
+    "hoursUnknown": "ເວລາເປີດ-ປິດຈະປະກາດໃນໄວໆນີ້. ກະລຸນາໂທ ຫຼື ສົ່ງຂໍ້ຄວາມຫາພວກເຮົາ.",
+    "mapTitle": "ຊອກຫາພວກເຮົາ",
+    "loadMap": "ໂຫຼດແຜນທີ່ແບບໂຕ້ຕອບ",
+    "mapPrivacy": "ການໂຫຼດແຜນທີ່ຈະເຊື່ອມຕໍ່ກັບ Google Maps.",
+    "openMaps": "ເປີດໃນ Google Maps",
+    "hr": "ອາຊີບ ແລະ HR",
+    "formTitle": "ສົ່ງຂໍ້ຄວາມຫາພວກເຮົາ",
+    "socialTitle": "ຕິດຕາມ Timor Plaza",
+    "socialBody": "ຊອກຫາພວກເຮົາໃນ Facebook, Instagram ແລະ YouTube."
+  },
+  "ContactForm": {
+    "department": "ພະແນກ",
+    "departments": {
+      "GENERAL": "ສອບຖາມທົ່ວໄປ",
+      "LEASING": "ການເຊົ່າພື້ນທີ່",
+      "MARKETING_EVENTS": "ການຕະຫຼາດ ແລະ ກິດຈະກຳ",
+      "HOTEL": "ໂຮງແຮມ",
+      "CENTRE_MANAGEMENT": "ການບໍລິຫານສູນການຄ້າ",
+      "HR": "ອາຊີບ ແລະ HR"
+    },
+    "fullName": "ຊື່ ແລະ ນາມສະກຸນ",
+    "email": "ທີ່ຢູ່ອີເມວ",
+    "phone": "ໂທລະສັບ (ບໍ່ບັງຄັບ)",
+    "company": "ບໍລິສັດ (ບໍ່ບັງຄັບ)",
+    "message": "ຂໍ້ຄວາມຂອງທ່ານ",
+    "send": "ສົ່ງຂໍ້ຄວາມ",
+    "sending": "ກຳລັງສົ່ງ…",
+    "success": "ຂອບໃຈ! ພວກເຮົາໄດ້ຮັບຂໍ້ຄວາມຂອງທ່ານແລ້ວ.",
+    "errors": {
+      "generic": "ມີບາງຢ່າງຜິດພາດ. ກະລຸນາລອງໃໝ່ອີກຄັ້ງ.",
+      "fields": "ກະລຸນາກວດສອບຊ່ອງທີ່ໄຮໄລທ໌ໄວ້.",
+      "rateLimited": "ພະຍາຍາມຫຼາຍເກີນໄປ. ກະລຸນາລອງໃໝ່ພາຍຫຼັງ."
+    }
+  }
+}

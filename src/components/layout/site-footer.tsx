@@ -3,7 +3,7 @@ import { getTranslations } from "next-intl/server";
 import { LogoMark } from "@/components/brand/logo-mark";
 import { FacebookIcon, InstagramIcon, YoutubeIcon } from "@/components/brand/social-icons";
 import { NewsletterForm } from "@/components/forms/newsletter-form";
-import { Container, MarkPattern } from "@/components/ui/layout";
+import { Container } from "@/components/ui/layout";
 import { buildSocialLinks, mapsDirectionsUrl, whatsappLink } from "@/config/site";
 import { primaryNav } from "@/config/navigation";
 import { Link } from "@/i18n/navigation";
@@ -30,9 +30,7 @@ export async function SiteFooter() {
 
   return (
     <footer className="relative isolate mt-16 overflow-hidden bg-slate-deep text-white">
-      <div className="pointer-events-none absolute -right-10 -bottom-10 -z-10 hidden opacity-[0.12] lg:block" aria-hidden>
-        <MarkPattern className="size-96" />
-      </div>
+      <div className="brand-strip" aria-hidden />
       <Container className="py-14">
         <div className="mb-14 grid gap-6 rounded-card border border-white/15 bg-white/5 p-6 backdrop-blur sm:p-8 lg:grid-cols-2 lg:items-center">
           <div>

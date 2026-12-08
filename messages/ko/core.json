@@ -1,0 +1,104 @@
+{
+  "Brand": {
+    "name": "Timor Plaza",
+    "tagline": "Dili Central",
+    "logoAlt": "Timor Plaza — Dili Central"
+  },
+  "Nav": {
+    "home": "홈",
+    "about": "소개",
+    "promosEvents": "프로모션 & 이벤트",
+    "storesDining": "매장 & 다이닝",
+    "corporateLeasing": "기업 & 임대",
+    "careers": "채용",
+    "contact": "문의",
+    "menu": "메뉴",
+    "closeMenu": "메뉴 닫기",
+    "primaryLabel": "주요 내비게이션"
+  },
+  "Language": {
+    "label": "언어",
+    "switchTo": "언어 변경"
+  },
+  "Common": {
+    "skipToContent": "본문 바로가기",
+    "backToTop": "맨 위로",
+    "openNow": "영업 중",
+    "closed": "영업 종료",
+    "opensAt": "{time} 영업 시작",
+    "closesAt": "{time} 영업 종료",
+    "hoursNotListed": "영업시간 미등록",
+    "search": "검색",
+    "getDirections": "길 찾기",
+    "learnMore": "자세히 알아보기",
+    "viewAll": "전체 보기",
+    "readMore": "더 보기",
+    "previous": "이전",
+    "next": "다음",
+    "page": "{pages}페이지 중 {page}페이지",
+    "results": "{count}개 결과",
+    "noResults": "결과 없음",
+    "clearFilters": "필터 초기화",
+    "all": "전체",
+    "call": "전화",
+    "whatsapp": "WhatsApp",
+    "email": "이메일",
+    "website": "웹사이트",
+    "phone": "전화번호",
+    "address": "주소",
+    "featured": "추천",
+    "loading": "불러오는 중…",
+    "close": "닫기",
+    "required": "필수"
+  },
+  "NotFound": {
+    "title": "페이지를 찾을 수 없습니다",
+    "body": "찾으시는 페이지가 존재하지 않거나 이동되었습니다.",
+    "backHome": "Timor Plaza로 돌아가기"
+  },
+  "Search": {
+    "open": "검색",
+    "title": "Timor Plaza 검색",
+    "placeholder": "매장, 다이닝, 사무실, 이벤트, 채용 검색…",
+    "hint": "검색하려면 2자 이상 입력하십시오.",
+    "empty": "“{query}”에 대한 검색 결과가 없습니다.",
+    "error": "현재 검색을 이용할 수 없습니다. 다시 시도해 주십시오.",
+    "searching": "검색 중…",
+    "close": "검색 닫기",
+    "navigateHint": "↑↓ 이동 · Enter 열기 · Esc 닫기",
+    "groups": {
+      "stores": "매장",
+      "dining": "다이닝",
+      "corporate": "기업 & 대사관",
+      "events": "이벤트 & 프로모션",
+      "jobs": "채용"
+    }
+  },
+  "Footer": {
+    "operatedBy": "{group} 계열사 {operator}에서 운영합니다.",
+    "rights": "모든 권리 보유.",
+    "explore": "둘러보기",
+    "visit": "방문 안내",
+    "follow": "팔로우",
+    "newsletterTitle": "플라자 소식 & 공지",
+    "newsletterBody": "Timor Plaza의 이벤트, 혜택, 소식을 이메일로 보내 드립니다.",
+    "contactUs": "문의하기"
+  },
+  "Newsletter": {
+    "email": "이메일 주소",
+    "submit": "구독하기",
+    "sending": "구독 처리 중…",
+    "success": "감사합니다! 구독이 완료되었습니다.",
+    "error": "구독 처리에 실패했습니다. 이메일 주소를 확인해 주십시오.",
+    "limited": "시도 횟수가 너무 많습니다. 잠시 후 다시 시도해 주십시오.",
+    "privacy": "이메일 주소는 플라자 소식 발송에만 사용되며, 언제든지 구독을 취소하실 수 있습니다."
+  },
+  "Whatsapp": {
+    "label": "WhatsApp 컨시어지와 채팅하기"
+  },
+  "Social": {
+    "facebook": "Facebook",
+    "instagram": "Instagram",
+    "youtube": "YouTube"
+  }
+}

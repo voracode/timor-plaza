@@ -1,5 +1,5 @@
 import { getTranslations } from "next-intl/server";
-import { Container, MarkPattern } from "@/components/ui/layout";
+import { Container } from "@/components/ui/layout";
 import { CountUp } from "@/components/ui/count-up";
 import type { HomeData } from "@/server/public/types";
 
@@ -16,9 +16,6 @@ export async function StatsBand({ counts }: { counts: HomeData["counts"] }) {
 
   return (
     <section className="relative isolate overflow-hidden bg-slate-deep text-white">
-      <div className="pointer-events-none absolute -top-16 -left-16 -z-10 opacity-[0.07]" aria-hidden>
-        <MarkPattern className="size-[28rem]" />
-      </div>
       <div className="brand-strip" aria-hidden />
       <Container className="py-16 sm:py-24">
         <dl className="grid grid-cols-2 gap-x-6 gap-y-12 lg:grid-cols-4">

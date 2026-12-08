@@ -15,7 +15,7 @@ import { PrismaPg } from "@prisma/adapter-pg";
 import { PrismaClient } from "../src/generated/prisma/client";
 
 const BASE = (process.env.BASE_URL ?? "http://localhost:3062").replace(/\/+$/, "");
-const LOCALES = ["en", "tet", "pt", "id"] as const;
+const LOCALES = ["en", "tet", "pt", "id", "ms", "fil", "km", "my", "th", "lo", "vi", "ko", "ja"] as const;
 
 const prisma = new PrismaClient({ adapter: new PrismaPg({ connectionString: process.env.DATABASE_URL! }) });
 
@@ -332,7 +332,7 @@ async function main() {
   eq("sitemap → 200", sm.status, 200);
   check("is XML", (sm.headers.get("content-type") ?? "").includes("xml"));
   const urls = [...sm.html.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]!);
-  check(`covers every page × 4 languages (≥ ${(9 + tenants.length) * 4})`, urls.length >= (9 + tenants.length) * 4, urls.length);
+  check(`covers every page × ${LOCALES.length} languages (≥ ${(9 + tenants.length) * LOCALES.length})`, urls.length >= (9 + tenants.length) * LOCALES.length, urls.length);
   check("tenant pages are listed", urls.some((u) => u.endsWith("/en/stores/burger-king")) && urls.some((u) => u.endsWith("/pt/corporate/timor-gap-e-p")));
   check("hreflang alternates in the sitemap", /xhtml:link[^>]+hreflang="tet"/.test(sm.html));
   check("drafts and admin are not listed", !urls.some((u) => u.includes("shop-and-spend-10-redeem") || u.includes("/admin")));
