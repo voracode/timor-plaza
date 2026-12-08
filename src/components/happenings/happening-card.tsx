@@ -3,6 +3,7 @@ import Image from "next/image";
 import { getLocale, getTranslations } from "next-intl/server";
 import { MarkPattern } from "@/components/ui/layout";
 import { Badge } from "@/components/ui/badge";
+import { PHOTOS } from "@/config/photos";
 import { Link } from "@/i18n/navigation";
 import { formatUsd } from "@/lib/format";
 import { endsLabel, timingOf } from "@/lib/happening-timing";
@@ -17,7 +18,10 @@ export async function HappeningCard({ item, now = new Date(), compact = false }:
   const timing = timingOf(item, now);
   const ends = item.type === "PROMO" ? endsLabel(timing.daysLeft) : null;
   const Icon = TYPE_ICON[item.type];
-  const image = item.posterUrl ?? item.bannerUrl;
+  // No uploaded artwork yet: fall back to site photography, so cards still look like the brand.
+  const uploaded = item.posterUrl ?? item.bannerUrl;
+  const fallback = item.slug === "saturday-night-market" ? PHOTOS.market : PHOTOS.mall;
+  const image = uploaded ?? fallback.src;
 
   return (
     <Link
@@ -25,11 +29,18 @@ export async function HappeningCard({ item, now = new Date(), compact = false }:
       className="group flex h-full flex-col overflow-hidden rounded-card border border-line bg-surface shadow-sm transition duration-200 hover:-translate-y-0.5 hover:shadow-lg"
     >
       <div className="relative aspect-[16/9] overflow-hidden bg-line/50">
-        {image ? (
-          <Image src={image} alt="" fill unoptimized sizes="(min-width: 1024px) 33vw, 100vw" className="object-cover transition duration-300 group-hover:scale-[1.03]" />
-        ) : (
-          <div className="flex size-full items-center justify-center bg-gradient-to-br from-line/60 to-surface" aria-hidden>
-            <MarkPattern className="size-24 opacity-90" />
+        <Image
+          src={image}
+          alt=""
+          fill
+          unoptimized={Boolean(uploaded)}
+          sizes="(min-width: 1024px) 33vw, 100vw"
+          className="object-cover transition duration-300 group-hover:scale-[1.03]"
+          style={uploaded ? undefined : { objectPosition: fallback.position }}
+        />
+        {uploaded ? null : (
+          <div className="absolute inset-0 flex items-center justify-center bg-slate-deep/55" aria-hidden>
+            <MarkPattern className="size-16 opacity-95" />
           </div>
         )}
         <div className="absolute top-3 left-3 flex gap-1.5">

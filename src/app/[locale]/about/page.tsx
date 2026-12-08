@@ -57,7 +57,7 @@ export default async function AboutPage({ params }: Props) {
         }}
       />
 
-      <PageHero eyebrow={nav("about")} title={t("title")} description={t("intro")} />
+      <PageHero photo="market" eyebrow={nav("about")} title={t("title")} description={t("intro")} />
 
       <Section>
         <Container>

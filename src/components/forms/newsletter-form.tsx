@@ -4,10 +4,12 @@ import { useLocale, useTranslations } from "next-intl";
 import { useEffect, useId, useRef } from "react";
 import { Button } from "@/components/ui/button";
 import { FormMessage, Honeypot, Input } from "@/components/ui/field";
+import { cn } from "@/lib/utils";
 import { subscribeNewsletter } from "@/server/actions/public";
 import { fieldError, useServerForm } from "./use-server-form";
 
-export function NewsletterForm() {
+export function NewsletterForm({ tone = "default" }: { tone?: "default" | "dark" }) {
+  const dark = tone === "dark";
   const t = useTranslations("Newsletter");
   const locale = useLocale();
   const id = useId();
@@ -38,18 +40,32 @@ export function NewsletterForm() {
           placeholder={t("email")}
           aria-invalid={invalid}
           aria-describedby={`${id}-note`}
-          className="sm:flex-1"
+          className={cn("sm:flex-1", dark && "border-white/25 bg-white/10 text-white placeholder:text-slate-400 focus-visible:border-white")}
         />
-        <Button type="submit" disabled={pending} className="sm:shrink-0">
+        <Button type="submit" disabled={pending} variant={dark ? "hero" : "primary"} className="sm:shrink-0">
           {pending ? t("sending") : t("submit")}
         </Button>
       </div>
-      <p id={`${id}-note`} className="text-xs text-muted">
+      <p id={`${id}-note`} className={cn("text-xs", dark ? "text-slate-300" : "text-muted")}>
         {t("privacy")}
       </p>
-      {state.status === "success" ? <FormMessage kind="success">{t("success")}</FormMessage> : null}
+      {state.status === "success" ? (
+        dark ? (
+          <p role="status" className="rounded-xl border border-emerald/50 bg-emerald/15 px-4 py-3 text-sm font-medium text-emerald-200">
+            {t("success")}
+          </p>
+        ) : (
+          <FormMessage kind="success">{t("success")}</FormMessage>
+        )
+      ) : null}
       {state.status === "error" ? (
-        <FormMessage kind="error">{state.retryAfterSec ? t("limited") : t("error")}</FormMessage>
+        dark ? (
+          <p role="alert" className="rounded-xl border border-rose-300/50 bg-rose-500/15 px-4 py-3 text-sm font-medium text-rose-200">
+            {state.retryAfterSec ? t("limited") : t("error")}
+          </p>
+        ) : (
+          <FormMessage kind="error">{state.retryAfterSec ? t("limited") : t("error")}</FormMessage>
+        )
       ) : null}
     </form>
   );

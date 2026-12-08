@@ -3,12 +3,15 @@ import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 import type { ReactNode } from "react";
+import { BackToTop } from "@/components/layout/back-to-top";
 import { SiteFooter } from "@/components/layout/site-footer";
 import { SiteHeader } from "@/components/layout/site-header";
 import { WhatsappFab } from "@/components/layout/whatsapp-fab";
 import { SearchProvider } from "@/components/search/search-provider";
 import { siteConfig } from "@/config/site";
 import { routing } from "@/i18n/routing";
+import "@fontsource-variable/playfair-display";
+import "@fontsource-variable/plus-jakarta-sans";
 import "../globals.css";
 
 export function generateStaticParams() {
@@ -69,6 +72,7 @@ export default async function LocaleLayout({
               {children}
             </main>
             <SiteFooter />
+            <BackToTop />
             <WhatsappFab />
           </SearchProvider>
         </NextIntlClientProvider>

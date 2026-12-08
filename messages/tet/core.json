@@ -22,6 +22,7 @@
   },
   "Common": {
     "skipToContent": "Hakat ba konteúdu",
+    "backToTop": "Fila ba leten",
     "openNow": "Loke agora",
     "closed": "Taka",
     "opensAt": "Loke tuku {time}",

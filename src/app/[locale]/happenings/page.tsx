@@ -60,7 +60,7 @@ export default async function HappeningsPage({ params, searchParams }: Props) {
 
   return (
     <>
-      <PageHero eyebrow="Timor Plaza" title={t("title")} description={t("intro")}>
+      <PageHero photo="market" eyebrow="Timor Plaza" title={t("title")} description={t("intro")}>
         <TabsNav
           label={t("title")}
           tabs={[

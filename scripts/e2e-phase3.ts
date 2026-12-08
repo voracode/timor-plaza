@@ -118,10 +118,10 @@ async function main() {
 
   // ── 3. translations ────────────────────────────────────────────────────────
   group("Translations");
-  check("en hero", (await get("/en")).text.includes("Saturday Night Market — Where Dili Comes Together"));
-  check("tet hero", (await get("/tet")).text.includes("Merkadu Kalan Sábadu — Fatin ne'ebé Dili Hamutuk"));
-  check("pt hero", (await get("/pt")).text.includes("Mercado Noturno de Sábado — Onde Dili se Encontra"));
-  check("id hero", (await get("/id")).text.includes("Pasar Malam Sabtu — Tempat Dili Berkumpul"));
+  check("en hero", (await get("/en")).text.includes("Welcome to Timor Plaza"));
+  check("tet hero", (await get("/tet")).text.includes("Bem-vindu ba Timor Plaza"));
+  check("pt hero", (await get("/pt")).text.includes("Bem-vindo ao Timor Plaza"));
+  check("id hero", (await get("/id")).text.includes("Selamat Datang di Timor Plaza"));
   check("pt nav", (await get("/pt")).text.includes("Promoções e Eventos"));
   check("DB content follows the language (event title in pt)", (await get("/pt/happenings")).text.includes("Mercado Noturno de Sábado"));
   check("DB content follows the language (category in id)", (await get("/id/stores")).text.includes("Kuliner & Food Court"));
@@ -134,7 +134,9 @@ async function main() {
   check("live counter: companies & embassies", home.text.includes(`${corporate} companies & embassies`), corporate);
   check("six quick links", ["Special Offers", "Store Directory", "Opening Times", "Plaza News", "Eating Out", "Find a Contact"].every((s) => home.text.includes(s)));
   check("legacy label 'Plaza News & Announcements' replaces 'Village News'", home.text.includes("Plaza News & Announcements") && !/Village News/i.test(home.text));
-  check("hero search opens the palette (button present)", /Search stores, dining, offices, events/.test(home.text));
+  check("search palette button in the header", /<button[^>]*>(?:(?!<\/button>)[\s\S])*Search/.test(home.html));
+  check("hero: three brand slides with photo, CTAs and a facts bar", home.html.includes("/assets/photos/mall-facade.webp") || home.html.includes("mall-facade") ? home.text.includes("Explore Directory") && home.text.includes("Plan Your Visit") : false);
+  check("hero facts use real data (live store count, mall hours)", /\d+ stores/.test(home.text) && (!demo || home.text.includes("Open daily 09:00–21:00")), home.text.match(/Open daily[^•]{0,20}|\d+ stores/g));
   check("WhatsApp floating button", /href="https:\/\/wa\.me\/67077738074"/.test(home.html));
   check("newsletter form with honeypot", /name="email"/.test(home.html) && /name="hp"/.test(home.html));
   const ld = jsonLd(home.html) as { "@type": string }[][];

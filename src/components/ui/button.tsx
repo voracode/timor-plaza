@@ -17,6 +17,9 @@ export const buttonVariants = cva(
         outline: "border border-line bg-surface text-foreground hover:bg-line/60",
         ghost: "text-foreground hover:bg-line/60",
         whatsapp: "bg-emerald text-slate-deep hover:brightness-110",
+        // Over photography (hero / page banners). Gradient ends keep white text >= 4.5:1.
+        hero: "bg-gradient-to-r from-[#d9263b] to-[#d9480f] text-white shadow-lg shadow-[#d9263b]/30 hover:brightness-110",
+        glass: "border border-white/40 bg-white/10 text-white backdrop-blur hover:bg-white/20",
       },
       size: {
         sm: "h-9 px-4 text-sm",

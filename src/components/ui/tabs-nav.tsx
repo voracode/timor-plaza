@@ -13,15 +13,18 @@ export function TabsNav({
 }) {
   return (
     <nav aria-label={label} className={className}>
-      <ul className="inline-flex gap-1 rounded-full border border-line bg-surface p-1">
+      {/* Inside <PageHero> (a `group/hero`) the tabs are glass-on-photo; elsewhere they are plain. */}
+      <ul className="inline-flex max-w-full gap-1 overflow-x-auto rounded-full border border-line bg-surface p-1 group-data-[hero-dark]/hero:border-white/25 group-data-[hero-dark]/hero:bg-white/10 group-data-[hero-dark]/hero:backdrop-blur">
         {tabs.map((tab) => (
           <li key={tab.href}>
             <Link
               href={tab.href}
               aria-current={tab.active ? "page" : undefined}
               className={cn(
-                "block rounded-full px-5 py-2 text-sm font-semibold transition-colors",
-                tab.active ? "bg-foreground text-background" : "text-muted hover:text-foreground",
+                "block rounded-full px-5 py-2 text-sm font-semibold whitespace-nowrap transition-colors",
+                tab.active
+                  ? "bg-foreground text-background group-data-[hero-dark]/hero:bg-white group-data-[hero-dark]/hero:text-slate-deep"
+                  : "text-muted hover:text-foreground group-data-[hero-dark]/hero:text-slate-200 group-data-[hero-dark]/hero:hover:text-white",
               )}
             >
               {tab.label}

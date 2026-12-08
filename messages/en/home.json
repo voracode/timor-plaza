@@ -3,6 +3,46 @@
     "heroEyebrow": "Dili's urban lifestyle & business hub",
     "heroTitle": "Saturday Night Market — Where Dili Comes Together",
     "heroSubtitle": "Culinary Delights · Live Entertainment · Community Connection · Good Times",
+    "hero": {
+      "mall": {
+        "eyebrow": "Timor-Leste's premier destination",
+        "title": "Welcome to Timor Plaza",
+        "subtitle": "Shopping, Dining, Lifestyle & Business in the Heart of Dili",
+        "body": "Explore stores, international dining, hotel accommodation and contemporary entertainment. The commercial landmark of Timor-Leste.",
+        "primary": "Explore Directory",
+        "secondary": "Plan Your Visit"
+      },
+      "hotel": {
+        "eyebrow": "Luxury accommodation & apartments",
+        "title": "Timor Plaza Hotel & Apartments",
+        "subtitle": "Your Premium Stay in Dili",
+        "body": "Experience world-class hospitality, contemporary executive suites, and direct access to Dili's shopping, dining, and business complex. Ideal for corporate travellers and leisure guests alike.",
+        "primary": "Book Your Stay",
+        "secondary": "Explore the Building"
+      },
+      "market": {
+        "eyebrow": "Weekend lifestyle & community",
+        "title": "Saturday Night Market",
+        "subtitle": "Where Dili Comes Together",
+        "body": "Enjoy local and international street food, live music, artisanal stalls, and vibrant community evenings under the stars at Timor Plaza.",
+        "primary": "Explore Stalls & Menu",
+        "secondary": "Event Schedule"
+      },
+      "eventSchedule": "Event Schedule",
+      "facts": {
+        "openDaily": "Open daily {from}–{to}",
+        "stores": "{count} stores",
+        "dining": "{count} places to eat",
+        "location": "Dili, Timor-Leste",
+        "hotelApartments": "Hotel & apartments",
+        "mallAccess": "Direct access to the Mall",
+        "locationCentral": "Dili Central, Timor-Leste",
+        "weekly": "Every {day} {from}–{to}",
+        "liveMusic": "Live music & street food",
+        "family": "Family friendly",
+        "courtyard": "Timor Plaza Courtyard, Dili"
+      }
+    },
     "searchPlaceholder": "Search stores, dining, offices, events…",
     "liveNow": "Live now",
     "nextUp": "Next: {when}",
@@ -10,6 +50,11 @@
     "goToSlide": "Go to slide {n}",
     "pause": "Pause slideshow",
     "play": "Play slideshow",
+    "ticker": { "shop": "Shop", "dine": "Dine", "stay": "Stay", "work": "Work", "play": "Play", "gather": "Gather" },
+    "worldsEyebrow": "Everything in one place",
+    "worldsTitle": "One address for everything in Dili",
+    "statsLabels": { "stores": "Stores", "dining": "Places to eat", "corporate": "Companies & embassies", "happenings": "Happenings now" },
+    "weeklyChip": "Every {day}",
     "pillars": {
       "food": {
         "kicker": "Find food",
@@ -53,7 +98,15 @@
     "openingTimes": "Opening Times",
     "plazaNews": "Plaza News",
     "eatingOut": "Eating Out",
-    "findContact": "Find a Contact"
+    "findContact": "Find a Contact",
+    "hint": {
+      "specialOffers": "Promos & campaigns",
+      "openingTimes": "Mall & store hours",
+      "storeDirectory": "Shops & services",
+      "plazaNews": "Announcements & updates",
+      "eatingOut": "Restaurants & food court",
+      "findContact": "Offices & embassies"
+    }
   },
   "News": {
     "title": "Plaza News & Announcements",

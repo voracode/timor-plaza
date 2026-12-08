@@ -3,6 +3,46 @@
     "heroEyebrow": "Pusat gaya hidup dan bisnis urban di Dili",
     "heroTitle": "Pasar Malam Sabtu — Tempat Dili Berkumpul",
     "heroSubtitle": "Kelezatan Kuliner · Hiburan Langsung · Kebersamaan Komunitas · Waktu Menyenangkan",
+    "hero": {
+      "mall": {
+        "eyebrow": "Destinasi utama Timor-Leste",
+        "title": "Selamat Datang di Timor Plaza",
+        "subtitle": "Belanja, Kuliner, Gaya Hidup & Bisnis di Jantung Kota Dili",
+        "body": "Jelajahi toko, kuliner internasional, akomodasi hotel, dan hiburan masa kini. Ikon komersial Timor-Leste.",
+        "primary": "Jelajahi Direktori",
+        "secondary": "Rencanakan Kunjungan"
+      },
+      "hotel": {
+        "eyebrow": "Akomodasi mewah & apartemen",
+        "title": "Timor Plaza Hotel & Apartemen",
+        "subtitle": "Menginap Premium di Dili",
+        "body": "Rasakan keramahan kelas dunia, suite eksekutif modern, dan akses langsung ke kompleks belanja, kuliner, dan bisnis Dili. Cocok untuk pelancong bisnis maupun wisata.",
+        "primary": "Pesan Kamar Anda",
+        "secondary": "Jelajahi Gedung"
+      },
+      "market": {
+        "eyebrow": "Gaya hidup akhir pekan & komunitas",
+        "title": "Pasar Malam Sabtu",
+        "subtitle": "Tempat Dili Berkumpul",
+        "body": "Nikmati jajanan kaki lima lokal dan internasional, musik langsung, lapak kerajinan, dan malam komunitas yang meriah di bawah bintang di Timor Plaza.",
+        "primary": "Jelajahi Lapak & Menu",
+        "secondary": "Jadwal Acara"
+      },
+      "eventSchedule": "Jadwal Acara",
+      "facts": {
+        "openDaily": "Buka setiap hari {from}–{to}",
+        "stores": "{count} toko",
+        "dining": "{count} tempat makan",
+        "location": "Dili, Timor-Leste",
+        "hotelApartments": "Hotel & apartemen",
+        "mallAccess": "Akses langsung ke Mal",
+        "locationCentral": "Dili Central, Timor-Leste",
+        "weekly": "Setiap {day} {from}–{to}",
+        "liveMusic": "Musik langsung & jajanan",
+        "family": "Ramah keluarga",
+        "courtyard": "Pelataran Timor Plaza, Dili"
+      }
+    },
     "searchPlaceholder": "Cari toko, kuliner, kantor, acara…",
     "liveNow": "Sedang berlangsung",
     "nextUp": "Berikutnya: {when}",
@@ -10,6 +50,11 @@
     "goToSlide": "Ke slide {n}",
     "pause": "Jeda tayangan slide",
     "play": "Putar tayangan slide",
+    "ticker": { "shop": "Belanja", "dine": "Bersantap", "stay": "Menginap", "work": "Bekerja", "play": "Bermain", "gather": "Berkumpul" },
+    "worldsEyebrow": "Semua di satu tempat",
+    "worldsTitle": "Satu alamat untuk semua kebutuhan di Dili",
+    "statsLabels": { "stores": "Toko", "dining": "Tempat makan", "corporate": "Perusahaan & kedutaan", "happenings": "Acara sekarang" },
+    "weeklyChip": "Setiap {day}",
     "pillars": {
       "food": {
         "kicker": "Cari makanan",
@@ -53,7 +98,15 @@
     "openingTimes": "Jam Operasional",
     "plazaNews": "Berita Plaza",
     "eatingOut": "Makan di Luar",
-    "findContact": "Cari Kontak"
+    "findContact": "Cari Kontak",
+    "hint": {
+      "specialOffers": "Promo & kampanye",
+      "openingTimes": "Jam buka mal & toko",
+      "storeDirectory": "Toko & layanan",
+      "plazaNews": "Pengumuman & kabar terbaru",
+      "eatingOut": "Restoran & food court",
+      "findContact": "Kantor & kedutaan"
+    }
   },
   "News": {
     "title": "Berita & Pengumuman Plaza",

@@ -22,6 +22,7 @@
   },
   "Common": {
     "skipToContent": "Saltar para o conteúdo",
+    "backToTop": "Voltar ao topo",
     "openNow": "Aberto agora",
     "closed": "Fechado",
     "opensAt": "Abre às {time}",

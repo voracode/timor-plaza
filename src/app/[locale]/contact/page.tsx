@@ -63,7 +63,7 @@ export default async function ContactPage({ params }: Props) {
         }}
       />
 
-      <PageHero eyebrow="Timor Plaza" title={t("title")} description={t("intro")} />
+      <PageHero photo="hotel" eyebrow="Timor Plaza" title={t("title")} description={t("intro")} />
 
       <Section>
         <Container>

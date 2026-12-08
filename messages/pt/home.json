@@ -3,6 +3,46 @@
     "heroEyebrow": "O centro urbano de lifestyle e negócios de Dili",
     "heroTitle": "Mercado Noturno de Sábado — Onde Dili se Encontra",
     "heroSubtitle": "Delícias Culinárias · Entretenimento ao Vivo · Ligação à Comunidade · Bons Momentos",
+    "hero": {
+      "mall": {
+        "eyebrow": "O principal destino de Timor-Leste",
+        "title": "Bem-vindo ao Timor Plaza",
+        "subtitle": "Compras, Restauração, Estilo de Vida e Negócios no Coração de Dili",
+        "body": "Descubra lojas, restaurantes internacionais, alojamento hoteleiro e entretenimento contemporâneo. O marco comercial de Timor-Leste.",
+        "primary": "Explorar o Diretório",
+        "secondary": "Planeie a Sua Visita"
+      },
+      "hotel": {
+        "eyebrow": "Alojamento de luxo e apartamentos",
+        "title": "Timor Plaza Hotel & Apartamentos",
+        "subtitle": "A Sua Estadia Premium em Dili",
+        "body": "Desfrute de hospitalidade de classe mundial, suítes executivas contemporâneas e acesso direto ao complexo de compras, restauração e negócios de Dili. Ideal para viajantes de negócios e de lazer.",
+        "primary": "Reserve a Sua Estadia",
+        "secondary": "Explorar o Edifício"
+      },
+      "market": {
+        "eyebrow": "Lazer de fim de semana e comunidade",
+        "title": "Mercado Noturno de Sábado",
+        "subtitle": "Onde Dili se Encontra",
+        "body": "Desfrute de comida de rua local e internacional, música ao vivo, bancas artesanais e animadas noites comunitárias sob as estrelas no Timor Plaza.",
+        "primary": "Explorar Bancas e Menu",
+        "secondary": "Agenda de Eventos"
+      },
+      "eventSchedule": "Agenda de Eventos",
+      "facts": {
+        "openDaily": "Aberto todos os dias {from}–{to}",
+        "stores": "{count} lojas",
+        "dining": "{count} locais para comer",
+        "location": "Dili, Timor-Leste",
+        "hotelApartments": "Hotel e apartamentos",
+        "mallAccess": "Acesso direto ao Centro Comercial",
+        "locationCentral": "Dili Central, Timor-Leste",
+        "weekly": "Todos os {day} {from}–{to}",
+        "liveMusic": "Música ao vivo e comida de rua",
+        "family": "Ambiente familiar",
+        "courtyard": "Pátio do Timor Plaza, Dili"
+      }
+    },
     "searchPlaceholder": "Pesquisar lojas, restauração, escritórios, eventos…",
     "liveNow": "A decorrer",
     "nextUp": "Próximo: {when}",
@@ -10,6 +50,11 @@
     "goToSlide": "Ir para o destaque {n}",
     "pause": "Pausar apresentação",
     "play": "Retomar apresentação",
+    "ticker": { "shop": "Compre", "dine": "Coma", "stay": "Fique", "work": "Trabalhe", "play": "Divirta-se", "gather": "Reúna-se" },
+    "worldsEyebrow": "Tudo num só lugar",
+    "worldsTitle": "Um endereço para tudo em Dili",
+    "statsLabels": { "stores": "Lojas", "dining": "Locais para comer", "corporate": "Empresas e embaixadas", "happenings": "Programas agora" },
+    "weeklyChip": "Todos os {day}",
     "pillars": {
       "food": {
         "kicker": "Encontre comida",
@@ -53,7 +98,15 @@
     "openingTimes": "Horário de Funcionamento",
     "plazaNews": "Notícias da Plaza",
     "eatingOut": "Comer Fora",
-    "findContact": "Encontrar um Contacto"
+    "findContact": "Encontrar um Contacto",
+    "hint": {
+      "specialOffers": "Promoções e campanhas",
+      "openingTimes": "Horários do centro e das lojas",
+      "storeDirectory": "Lojas e serviços",
+      "plazaNews": "Avisos e novidades",
+      "eatingOut": "Restaurantes e praça de alimentação",
+      "findContact": "Escritórios e embaixadas"
+    }
   },
   "News": {
     "title": "Notícias e Avisos da Plaza",

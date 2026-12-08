@@ -40,7 +40,7 @@ export default async function CareersPage({ params, searchParams }: Props) {
 
   return (
     <>
-      <PageHero eyebrow="Timor Plaza" title={t("title")} description={t("intro")} />
+      <PageHero photo="hotel" eyebrow="Timor Plaza" title={t("title")} description={t("intro")} />
 
       <Section>
         <Container>

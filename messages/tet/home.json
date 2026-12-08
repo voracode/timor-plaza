@@ -3,6 +3,46 @@
     "heroEyebrow": "Sentru moris urbanu no negósiu iha Dili",
     "heroTitle": "Merkadu Kalan Sábadu — Fatin ne'ebé Dili Hamutuk",
     "heroSubtitle": "Han-hemu Gostu · Entretenimentu Ao Vivu · Ligasaun Komunidade · Tempu Diak",
+    "hero": {
+      "mall": {
+        "eyebrow": "Fatin vizita prinsipál iha Timor-Leste",
+        "title": "Bem-vindu ba Timor Plaza",
+        "subtitle": "Sosa, Han-hemu, Moris Moderna no Negósiu iha Dili Klaran",
+        "body": "Esplora loja, fatin han internasionál, hotél no entretenimentu moderna. Sentru komersiál iha Timor-Leste.",
+        "primary": "Esplora Diretóriu",
+        "secondary": "Planeia Ita-nia Vizita"
+      },
+      "hotel": {
+        "eyebrow": "Hotél luxu no apartamentu",
+        "title": "Timor Plaza Hotél & Apartamentu",
+        "subtitle": "Ita-nia Hela Premium iha Dili",
+        "body": "Hetan hospitalidade nivel mundiál, suíte ezekutivu moderna, no asesu direta ba kompleksu sosa, han-hemu no negósiu iha Dili. Di'ak ba vizitante negósiu no lazer.",
+        "primary": "Rezerva Ita-nia Hela",
+        "secondary": "Esplora Edifísiu"
+      },
+      "market": {
+        "eyebrow": "Moris fim-de-semana no komunidade",
+        "title": "Merkadu Kalan Sábadu",
+        "subtitle": "Fatin ne'ebé Dili Hamutuk",
+        "body": "Gosta han-ruas lokál no internasionál, múzika ao vivu, banka artezanál no kalan komunidade moris iha Timor Plaza.",
+        "primary": "Esplora Banka no Menu",
+        "secondary": "Agenda Eventu"
+      },
+      "eventSchedule": "Agenda Eventu",
+      "facts": {
+        "openDaily": "Loke loron-loron {from}–{to}",
+        "stores": "Loja {count}",
+        "dining": "Fatin han {count}",
+        "location": "Dili, Timor-Leste",
+        "hotelApartments": "Hotél no apartamentu",
+        "mallAccess": "Asesu direta ba Mall",
+        "locationCentral": "Dili Central, Timor-Leste",
+        "weekly": "{day} hotu-hotu {from}–{to}",
+        "liveMusic": "Múzika ao vivu no han-ruas",
+        "family": "Di'ak ba família",
+        "courtyard": "Pátiu Timor Plaza, Dili"
+      }
+    },
     "searchPlaceholder": "Buka loja, fatin han, eskritóriu, eventu…",
     "liveNow": "Agora daudaun",
     "nextUp": "Tuir mai: {when}",
@@ -10,6 +50,11 @@
     "goToSlide": "Ba slide {n}",
     "pause": "Para slideshow",
     "play": "Hahú slideshow",
+    "ticker": { "shop": "Sosa", "dine": "Han", "stay": "Hela", "work": "Serbisu", "play": "Halimar", "gather": "Hamutuk" },
+    "worldsEyebrow": "Buat hotu iha fatin ida",
+    "worldsTitle": "Enderesu ida ba buat hotu iha Dili",
+    "statsLabels": { "stores": "Loja", "dining": "Fatin han", "corporate": "Kompañia no embaixada", "happenings": "Programa agora" },
+    "weeklyChip": "{day} hotu-hotu",
     "pillars": {
       "food": {
         "kicker": "Buka han",
@@ -53,7 +98,15 @@
     "openingTimes": "Oras Loke",
     "plazaNews": "Notísia Plaza",
     "eatingOut": "Han iha Li'ur",
-    "findContact": "Buka Kontaktu"
+    "findContact": "Buka Kontaktu",
+    "hint": {
+      "specialOffers": "Promosaun no kampaña",
+      "openingTimes": "Oras loke mall no loja",
+      "storeDirectory": "Loja no servisu",
+      "plazaNews": "Anúnsiu no notísia",
+      "eatingOut": "Restaurante no fatin han",
+      "findContact": "Eskritóriu no embaixada"
+    }
   },
   "News": {
     "title": "Notísia no Anúnsiu Plaza",

@@ -1,23 +1,29 @@
-import { ArrowRight, Briefcase, Building2, Sparkles, Utensils } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Building, Building2, LayoutPanelTop, Sparkles, Store, Warehouse } from "lucide-react";
 import type { Metadata } from "next";
+import Image from "next/image";
 import { getTranslations } from "next-intl/server";
 import { JsonLd } from "@/components/seo/json-ld";
-import { FacebookIcon, InstagramIcon, YoutubeIcon } from "@/components/brand/social-icons";
 import { TenantCard } from "@/components/directory/tenant-card";
 import { TenantLogo } from "@/components/directory/tenant-logo";
-import { HappeningCard } from "@/components/happenings/happening-card";
-import { HomeHero, type HeroSlide } from "@/components/home/home-hero";
+import { EventRail } from "@/components/home/event-rail";
+import { buildHeroSlides } from "@/components/home/hero-slides";
+import { HomeHero } from "@/components/home/home-hero";
 import { QuickLinks } from "@/components/home/quick-links";
+import { StatsBand } from "@/components/home/stats-band";
+import { Ticker } from "@/components/home/ticker";
+import { Worlds } from "@/components/home/worlds";
 import { buttonVariants } from "@/components/ui/button";
-import { Container, EmptyState, MarkPattern, Section, SectionHeading } from "@/components/ui/layout";
+import { Container, EmptyState, Section, SectionHeading } from "@/components/ui/layout";
+import { CountUp } from "@/components/ui/count-up";
+import { Marquee } from "@/components/ui/marquee";
+import { PHOTOS } from "@/config/photos";
 import { buildSocialLinks } from "@/config/site";
 import { Link } from "@/i18n/navigation";
 import { getPageLocale } from "@/i18n/page-locale";
-import { timingOf } from "@/lib/happening-timing";
+import { formatDiliDate } from "@/lib/format";
 import { absoluteUrl, pageMetadata } from "@/lib/seo";
 import { scopeOfTenant } from "@/lib/tenant-scope";
 import { cn } from "@/lib/utils";
-import { formatDay, formatWhen } from "@/lib/when";
 import { ANCHOR_SLUGS } from "@/server/public/anchors";
 import { getHomeData } from "@/server/public/home";
 import { getPublicSettings } from "@/server/public/settings";
@@ -26,7 +32,13 @@ import { listTenantsBySlugs } from "@/server/public/tenants";
 // Rendered per request (so `next build` needs no database); the data underneath is cached and tagged.
 export const dynamic = "force-dynamic";
 
-const SOCIAL_ICON = { facebook: FacebookIcon, instagram: InstagramIcon, youtube: YoutubeIcon } as const;
+/** The four space types the leasing team offers; each tile uses one colour of the logo mark. */
+const SPACE_TYPES = [
+  { type: "OFFICE", icon: Building, tile: "bg-mark-blue text-white" },
+  { type: "RETAIL", icon: Store, tile: "bg-mark-orange text-white" },
+  { type: "ATRIUM_BOOTH", icon: LayoutPanelTop, tile: "bg-mark-green text-white" },
+  { type: "WAREHOUSE", icon: Warehouse, tile: "bg-mark-yellow text-slate-deep" },
+] as const;
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const locale = await getPageLocale(params);
@@ -42,11 +54,11 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 
 export default async function HomePage({ params }: { params: Promise<{ locale: string }> }) {
   const locale = await getPageLocale(params);
-  const [t, news, common, social, settings] = await Promise.all([
+  const [t, news, leasing, common, settings] = await Promise.all([
     getTranslations("Home"),
     getTranslations("News"),
+    getTranslations("Leasing"),
     getTranslations("Common"),
-    getTranslations("Social"),
     getPublicSettings(),
   ]);
 
@@ -55,30 +67,9 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
 
   const now = new Date();
 
-  // Hero: the picked events, as live as they are *right now*; otherwise the brand message.
-  const slides: HeroSlide[] = data.heroEvents.length
-    ? data.heroEvents.map((e) => {
-        const timing = timingOf(e, now);
-        return {
-          id: e.id,
-          title: e.title,
-          subtitle: e.summary,
-          when: timing.start && !timing.live ? formatWhen(timing.start, locale) : null,
-          live: timing.live,
-          imageUrl: e.bannerUrl ?? e.posterUrl,
-          href: `/happenings/${e.slug}`,
-        };
-      })
-    : [{ id: "brand", title: t("heroTitle"), subtitle: t("heroSubtitle"), when: null, live: false, imageUrl: null, href: null }];
-
+  // Hero: mall, hotel and the Saturday Night Market, then any other picked events.
+  const slides = await buildHeroSlides({ locale, data, settings, now });
   const upcoming = data.upcoming.filter((e) => !e.expiresAt || new Date(e.expiresAt) > now);
-
-  const pillars = [
-    { key: "food", icon: Utensils, accent: "border-t-crimson", href: "/stores?group=dining", count: data.counts.dining },
-    { key: "fun", icon: Sparkles, accent: "border-t-amber", href: "/happenings", count: data.counts.happenings + data.counts.nowShowing },
-    { key: "business", icon: Briefcase, accent: "border-t-ocean", href: "/corporate", count: data.counts.corporate },
-  ] as const;
-
   const socialLinks = buildSocialLinks(settings.social);
 
   return (
@@ -103,79 +94,59 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
           },
         ]}
       />
-      <HomeHero slides={slides} autoplayMs={settings.hero.autoplayMs} eyebrow={t("heroEyebrow")} />
+      <HomeHero slides={slides} autoplayMs={settings.hero.autoplayMs} />
+      <div className="brand-strip" aria-hidden />
+      <Ticker />
       <QuickLinks mallHours={settings.openingHours.mall} />
 
-      {/* three pillars with live counters */}
-      <Section>
-        <Container>
-          <div className="grid gap-5 md:grid-cols-3">
-            {pillars.map(({ key, icon: Icon, accent, href, count }) => (
-              <Link
-                key={key}
-                href={href}
-                className={cn(
-                  "group flex flex-col rounded-card border border-line border-t-4 bg-surface p-6 shadow-sm transition duration-200 hover:-translate-y-0.5 hover:shadow-lg",
-                  accent,
-                )}
-              >
-                <div className="flex items-center justify-between">
-                  <p className="text-xs font-semibold tracking-[0.14em] text-muted uppercase">{t(`pillars.${key}.kicker`)}</p>
-                  <Icon className="size-6 text-muted" aria-hidden />
-                </div>
-                <h2 className="mt-3 text-2xl leading-snug font-bold tracking-tight text-balance">{t(`pillars.${key}.title`)}</h2>
-                <p className="mt-2 flex-1 text-muted">{t(`pillars.${key}.body`)}</p>
-                <p className="mt-5 text-sm font-semibold">{t(`pillars.${key}.stat`, { count })}</p>
-                <p className="mt-3 inline-flex items-center gap-1.5 text-sm font-semibold text-ocean-ink">
-                  {t(`pillars.${key}.cta`)}
-                  <ArrowRight className="size-4 transition-transform group-hover:translate-x-1" aria-hidden />
-                </p>
-              </Link>
-            ))}
-          </div>
-        </Container>
-      </Section>
+      {/* one address for everything: asymmetric bento */}
+      <Worlds counts={data.counts} />
 
-      {/* coming up */}
-      <Section tone="alt">
+      {/* live numbers */}
+      <StatsBand counts={data.counts} />
+
+      {/* coming up: poster rail */}
+      <Section className="py-16 sm:py-24">
         <Container>
           <SectionHeading
             eyebrow={t("upcomingIntro")}
             title={t("upcomingTitle")}
+            size="xl"
+            className="reveal"
             action={
-              <Link href="/happenings" className={buttonVariants({ variant: "outline", size: "sm" })}>
+              <Link href="/happenings" className={buttonVariants({ variant: "outline", size: "md" })}>
                 {common("viewAll")}
+                <ArrowRight className="size-4" aria-hidden />
               </Link>
             }
           />
           {upcoming.length ? (
-            <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-              {upcoming.map((item) => (
-                <li key={item.id}>
-                  <HappeningCard item={item} now={now} compact />
-                </li>
-              ))}
-            </ul>
+            <div className="reveal">
+              <EventRail items={upcoming} now={now} />
+            </div>
           ) : (
             <EmptyState icon={<Sparkles className="size-6" aria-hidden />} title={t("emptyEvents")} />
           )}
         </Container>
       </Section>
 
-      {/* featured tenants */}
+      {/* featured tenants on a tinted band */}
       {data.featuredTenants.length ? (
-        <Section>
+        <Section tone="alt" className="py-16 sm:py-24">
           <Container>
             <SectionHeading
               eyebrow={t("featuredIntro")}
               title={t("featuredTitle")}
+              size="xl"
+              className="reveal"
               action={
-                <Link href="/stores" className={buttonVariants({ variant: "outline", size: "sm" })}>
+                <Link href="/stores" className={buttonVariants({ variant: "outline", size: "md" })}>
                   {common("viewAll")}
+                  <ArrowRight className="size-4" aria-hidden />
                 </Link>
               }
             />
-            <ul className="grid grid-cols-2 gap-4 md:grid-cols-4">
+            <ul className="reveal grid grid-cols-2 gap-4 md:grid-cols-4">
               {data.featuredTenants.map((tenant, i) => (
                 <li key={tenant.id}>
                   <TenantCard tenant={tenant} scope={scopeOfTenant(tenant.tenantType)} priority={i < 4} />
@@ -186,103 +157,120 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
         </Section>
       ) : null}
 
-      {/* key anchors */}
+      {/* key anchors: endless logo strip */}
       {anchors.length ? (
-        <Section tone="alt">
+        <section className="overflow-hidden py-14 sm:py-20" aria-labelledby="anchors-title">
           <Container>
-            <SectionHeading title={t("anchorsTitle")} description={t("anchorsIntro")} />
-            <ul className="grid grid-cols-3 gap-3 sm:grid-cols-4 lg:grid-cols-6">
-              {anchors.map((a) => (
-                <li key={a.id}>
-                  <Link
-                    href={scopeOfTenant(a.tenantType) === "corporate" ? `/corporate/${a.slug}` : `/stores/${a.slug}`}
-                    className="group block rounded-xl text-center"
-                    title={a.name}
-                  >
-                    <TenantLogo name={a.name} logoUrl={a.logoUrl} className="transition group-hover:shadow-md" />
-                    <span className="mt-2 block truncate text-xs font-medium text-muted group-hover:text-foreground">{a.name}</span>
-                  </Link>
-                </li>
-              ))}
-            </ul>
+            <div className="reveal mb-8 max-w-2xl">
+              <h2 id="anchors-title" className="font-display text-2xl font-bold tracking-tight sm:text-3xl">
+                {t("anchorsTitle")}
+              </h2>
+              <p className="mt-2 text-muted">{t("anchorsIntro")}</p>
+            </div>
           </Container>
-        </Section>
+          <Marquee duration={50}>
+            {anchors.map((a) => (
+              <Link
+                key={a.id}
+                href={scopeOfTenant(a.tenantType) === "corporate" ? `/corporate/${a.slug}` : `/stores/${a.slug}`}
+                className="group mx-3 block w-44 shrink-0 sm:w-52"
+                title={a.name}
+              >
+                <TenantLogo name={a.name} logoUrl={a.logoUrl} className="transition duration-300 group-hover:-translate-y-1 group-hover:shadow-lg" />
+                <span className="mt-2 block truncate text-center text-xs font-semibold text-muted group-hover:text-foreground">{a.name}</span>
+              </Link>
+            ))}
+          </Marquee>
+        </section>
       ) : null}
 
-      {/* Plaza News & Announcements */}
-      <Section>
+      {/* Plaza News & Announcements: editorial list */}
+      <Section tone="alt" className="py-16 sm:py-24">
         <Container>
-          <SectionHeading
-            title={news("title")}
-            action={
-              <Link href="/happenings?type=NEWS" className={buttonVariants({ variant: "outline", size: "sm" })}>
+          <div className="grid gap-10 lg:grid-cols-[1fr_2fr] lg:gap-16">
+            <div className="reveal lg:sticky lg:top-28 lg:self-start">
+              <SectionHeading title={news("title")} size="xl" className="mb-6" />
+              <Link href="/happenings?type=NEWS" className={buttonVariants({ variant: "primary", size: "lg" })}>
                 {common("viewAll")}
+                <ArrowRight className="size-4" aria-hidden />
               </Link>
-            }
-          />
-          {data.news.length ? (
-            <ul className="grid gap-5 md:grid-cols-3">
-              {data.news.map((n) => (
-                <li key={n.id}>
-                  <Link
-                    href={`/happenings/${n.slug}`}
-                    className="group flex h-full flex-col rounded-card border border-line bg-surface p-5 shadow-sm transition hover:shadow-lg"
-                  >
-                    {n.publishedAt ? <p className="text-xs font-semibold text-muted">{formatDay(n.publishedAt, locale)}</p> : null}
-                    <h3 className="mt-2 text-lg font-semibold group-hover:underline">{n.title}</h3>
-                    {n.summary ? <p className="mt-2 line-clamp-3 text-sm text-muted">{n.summary}</p> : null}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          ) : (
-            <p className="rounded-card border border-dashed border-line bg-surface px-6 py-8 text-center text-muted">{news("empty")}</p>
-          )}
-        </Container>
-      </Section>
-
-      {/* lease CTA */}
-      <Section className="pt-0">
-        <Container>
-          <div className="relative isolate overflow-hidden rounded-card bg-slate-deep p-8 text-white sm:p-12">
-            <div className="pointer-events-none absolute top-1/2 -right-8 -z-10 hidden -translate-y-1/2 opacity-90 sm:block" aria-hidden>
-              <MarkPattern className="size-64" />
             </div>
-            <h2 className="max-w-xl text-2xl font-bold tracking-tight text-balance sm:text-3xl">{t("leaseTitle")}</h2>
-            <p className="mt-3 max-w-xl text-slate-300">{t("leaseBody")}</p>
-            <Link href="/corporate/leasing" className="mt-6 inline-flex h-12 items-center gap-2 rounded-full bg-white px-8 font-semibold text-slate-deep hover:bg-slate-200">
-              <Building2 className="size-5" aria-hidden />
-              {t("leaseCta")}
-            </Link>
+            {data.news.length ? (
+              <ul className="divide-y divide-line border-y border-line">
+                {data.news.map((n) => {
+                  const published = n.publishedAt;
+                  return (
+                    <li key={n.id} className="reveal">
+                      <Link href={`/happenings/${n.slug}`} className="group grid grid-cols-[4.5rem_1fr_auto] items-center gap-5 py-7 sm:grid-cols-[6rem_1fr_auto] sm:gap-8">
+                        <div className="text-center">
+                          {published ? (
+                            <>
+                              <p className="font-display text-5xl leading-none font-bold sm:text-6xl">{formatDiliDate(published, locale, { day: "numeric" })}</p>
+                              <p className="mt-1 text-xs font-bold tracking-[0.16em] text-crimson-ink uppercase">{formatDiliDate(published, locale, { month: "short", year: "numeric" })}</p>
+                            </>
+                          ) : null}
+                        </div>
+                        <div>
+                          <h3 className="font-display text-xl leading-snug font-bold text-balance transition-colors group-hover:text-crimson-ink sm:text-2xl">{n.title}</h3>
+                          {n.summary ? <p className="mt-2 line-clamp-2 text-muted">{n.summary}</p> : null}
+                        </div>
+                        <span className="flex size-11 shrink-0 items-center justify-center rounded-full border border-line transition duration-300 group-hover:rotate-45 group-hover:border-foreground group-hover:bg-foreground group-hover:text-background">
+                          <ArrowUpRight className="size-5" aria-hidden />
+                        </span>
+                      </Link>
+                    </li>
+                  );
+                })}
+              </ul>
+            ) : (
+              <p className="self-start rounded-card border border-dashed border-line bg-surface px-6 py-10 text-center text-muted">{news("empty")}</p>
+            )}
           </div>
         </Container>
       </Section>
 
-      {/* social spotlight */}
-      <Section tone="alt">
-        <Container>
-          <SectionHeading title={t("socialTitle")} description={t("socialBody")} />
-          <ul className="flex flex-wrap gap-3">
-            {socialLinks.map((link) => {
-              const Icon = SOCIAL_ICON[link.network];
-              return (
-                <li key={`${link.network}-${link.label}`}>
-                  <a
-                    href={link.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2.5 rounded-full border border-line bg-background px-5 py-3 text-sm font-semibold transition-colors hover:bg-line/60"
-                  >
-                    <Icon className="size-5" />
-                    <span className="sr-only">{social(link.network)}: </span>
-                    {link.label}
-                  </a>
+      {/* lease CTA: full-bleed photograph (the building's own "now leasing" signs are in shot) */}
+      <section className="relative isolate -mb-16 overflow-hidden bg-slate-deep text-white">
+        <Image src={PHOTOS.mall.src} alt="" fill sizes="100vw" quality={75} className="-z-20 object-cover" style={{ objectPosition: "50% 30%" }} />
+        <div className="absolute inset-0 -z-10 bg-gradient-to-r from-slate-deep via-slate-deep/85 to-slate-deep/25 max-lg:to-slate-deep/60" aria-hidden />
+        <Container className="grid min-h-[30rem] items-center gap-12 py-20 sm:min-h-[36rem] lg:grid-cols-[1.3fr_1fr] lg:gap-16">
+          <div className="reveal max-w-3xl">
+            <h2 className="font-display text-5xl leading-[1.02] font-bold tracking-tight text-balance sm:text-6xl lg:text-7xl">{t("leaseTitle")}</h2>
+            <p className="mt-6 max-w-xl text-lg text-slate-200">{t("leaseBody")}</p>
+            <Link href="/corporate/leasing" className={cn(buttonVariants({ variant: "hero", size: "lg" }), "mt-9 h-14 px-9 text-base")}>
+              <Building2 className="size-5" aria-hidden />
+              {t("leaseCta")}
+            </Link>
+          </div>
+
+          {/* glass panel: the kinds of space on offer (real categories) and how many are free right now */}
+          <aside aria-label={leasing("title")} className="reveal w-full max-w-md justify-self-start rounded-3xl border border-white/20 bg-slate-deep/60 p-6 shadow-2xl backdrop-blur-xl sm:p-8 lg:justify-self-end">
+            {data.counts.availableSpaces > 0 ? (
+              <div className="mb-6 flex items-end gap-4 border-b border-white/15 pb-6">
+                <p className="font-display text-7xl leading-none font-bold tabular-nums text-mark-yellow">
+                  <CountUp value={data.counts.availableSpaces} />
+                </p>
+                <p className="pb-1.5 text-sm font-semibold tracking-[0.14em] text-slate-300 uppercase">{leasing("available")}</p>
+              </div>
+            ) : null}
+            <ul className="space-y-1.5">
+              {SPACE_TYPES.map(({ type, icon: Icon, tile }) => (
+                <li key={type}>
+                  <Link href={`/corporate/leasing?type=${type}`} className="group flex items-center gap-4 rounded-2xl px-3 py-3 transition-colors hover:bg-white/10">
+                    <span className={cn("flex size-11 shrink-0 items-center justify-center rounded-xl shadow-sm", tile)}>
+                      <Icon className="size-5" aria-hidden />
+                    </span>
+                    <span className="flex-1 text-base font-semibold">{leasing(`types.${type}`)}</span>
+                    <ArrowUpRight className="size-5 text-slate-300 transition duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-white" aria-hidden />
+                  </Link>
                 </li>
-              );
-            })}
-          </ul>
+              ))}
+            </ul>
+          </aside>
         </Container>
-      </Section>
+      </section>
+
+      {/* Social links live in the footer only (a second "Follow us" block right above it was redundant). */}
     </>
   );
 }

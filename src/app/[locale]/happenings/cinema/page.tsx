@@ -36,7 +36,7 @@ export default async function CinemaPage({ params }: Props) {
 
   return (
     <>
-      <PageHero eyebrow="Timor Plaza" title={t("title")} description={t("intro")}>
+      <PageHero photo="market" eyebrow="Timor Plaza" title={t("title")} description={t("intro")}>
         <TabsNav
           label={h("title")}
           tabs={[

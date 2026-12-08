@@ -1,4 +1,6 @@
+import Image from "next/image";
 import type { HTMLAttributes, ReactNode } from "react";
+import { PHOTOS, type PhotoKey } from "@/config/photos";
 import { cn } from "@/lib/utils";
 
 export function Container({ className, ...props }: HTMLAttributes<HTMLDivElement>) {
@@ -25,6 +27,7 @@ export function SectionHeading({
   description,
   action,
   as: Tag = "h2",
+  size = "md",
   className,
 }: {
   eyebrow?: ReactNode;
@@ -32,46 +35,71 @@ export function SectionHeading({
   description?: ReactNode;
   action?: ReactNode;
   as?: "h1" | "h2" | "h3";
+  /** `xl` is for the big editorial section openers on the home page. */
+  size?: "md" | "xl";
   className?: string;
 }) {
   return (
     <div className={cn("mb-8 flex flex-wrap items-end justify-between gap-4", className)}>
-      <div className="max-w-2xl">
+      <div className={size === "xl" ? "max-w-3xl" : "max-w-2xl"}>
         {eyebrow ? (
-          <p className="mb-2 text-xs font-semibold tracking-[0.14em] text-teal-ink uppercase">{eyebrow}</p>
+          <p className="mb-3 flex items-center gap-2.5 text-xs font-bold tracking-[0.18em] text-teal-ink uppercase">
+            <span className="flex gap-0.5" aria-hidden>
+              <span className="size-2 bg-mark-red" />
+              <span className="size-2 bg-mark-orange" />
+              <span className="size-2 bg-mark-yellow" />
+            </span>
+            {eyebrow}
+          </p>
         ) : null}
-        <Tag className="text-2xl font-bold tracking-tight text-balance sm:text-3xl">{title}</Tag>
-        {description ? <p className="mt-2 text-base text-muted text-pretty">{description}</p> : null}
+        <Tag
+          className={cn(
+            "font-display font-bold tracking-tight text-balance",
+            size === "xl" ? "text-4xl leading-[1.05] sm:text-5xl lg:text-6xl" : "text-3xl sm:text-4xl",
+          )}
+        >
+          {title}
+        </Tag>
+        {description ? <p className="mt-3 text-base text-muted text-pretty sm:text-lg">{description}</p> : null}
       </div>
       {action}
     </div>
   );
 }
 
-/** Page header band used at the top of every inner page. */
+/**
+ * Page header band used at the top of every inner page. Same language as the home hero:
+ * a photograph under a navy fade, glass eyebrow pill, serif headline. Always dark, so white
+ * text is legible in both colour schemes.
+ */
 export function PageHero({
   eyebrow,
   title,
   description,
+  photo = "mall",
   children,
 }: {
   eyebrow?: ReactNode;
   title: ReactNode;
   description?: ReactNode;
+  photo?: PhotoKey;
   children?: ReactNode;
 }) {
+  const { src, position } = PHOTOS[photo];
   return (
-    <div className="relative overflow-hidden border-b border-line bg-surface">
-      <div className="pointer-events-none absolute -top-10 -right-10 hidden opacity-[0.07] sm:block" aria-hidden>
-        <MarkPattern className="size-72" />
+    <div data-hero-dark className="group/hero relative isolate overflow-hidden bg-slate-deep text-white">
+      <Image src={src} alt="" fill priority sizes="100vw" quality={70} className="-z-20 object-cover" style={{ objectPosition: position }} />
+      <div className="absolute inset-0 -z-10 bg-gradient-to-r from-slate-deep via-slate-deep/90 to-slate-deep/45 max-lg:to-slate-deep/70" aria-hidden />
+      <div className="pointer-events-none absolute -right-6 -bottom-8 -z-10 hidden opacity-90 lg:block" aria-hidden>
+        <MarkPattern className="size-44" />
       </div>
-      <Container className="relative py-12 sm:py-16">
+      <Container className="relative py-14 sm:py-20">
         {eyebrow ? (
-          <p className="mb-3 text-xs font-semibold tracking-[0.14em] text-teal-ink uppercase">{eyebrow}</p>
+          <p className="mb-5 inline-flex items-center rounded-full border border-white/20 bg-white/10 px-4 py-1.5 text-xs font-semibold tracking-[0.14em] uppercase backdrop-blur">{eyebrow}</p>
         ) : null}
-        <h1 className="max-w-3xl text-3xl font-bold tracking-tight text-balance sm:text-5xl">{title}</h1>
-        {description ? <p className="mt-4 max-w-2xl text-lg text-muted text-pretty">{description}</p> : null}
-        {children ? <div className="mt-6">{children}</div> : null}
+        <h1 className="max-w-3xl font-display text-4xl leading-[1.08] font-bold tracking-tight text-balance sm:text-5xl lg:text-6xl">{title}</h1>
+        {description ? <p className="mt-5 max-w-2xl text-lg text-slate-200 text-pretty">{description}</p> : null}
+        {children ? <div className="mt-8">{children}</div> : null}
       </Container>
     </div>
   );
