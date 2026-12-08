@@ -153,7 +153,10 @@ async function ensureUser(role: Role) {
   } else {
     // Re-arm a reused account (a previous run may have changed it).
     await prisma.user.update({ where: { id: user.id }, data: { role, isActive: true, twoFactorEnabled: false } });
-    await prisma.account.updateMany({ where: { userId: user.id, providerId: "credential" }, data: { password: passwordHash } });
+    const updated = await prisma.account.updateMany({ where: { userId: user.id, providerId: "credential" }, data: { password: passwordHash } });
+    if (updated.count === 0) {
+      await prisma.account.create({ data: { id: randomBytes(16).toString("hex"), accountId: user.id, providerId: "credential", userId: user.id, password: passwordHash } });
+    }
   }
   return user.id;
 }
@@ -207,7 +210,7 @@ async function main() {
   check("…to /admin/login", (adminPage.headers.get("location") ?? "").includes("/admin/login"), adminPage.headers.get("location"));
   eq("proxy: HR_RECRUITER on /admin/tenants → 403", (await clients.HR_RECRUITER.get("/admin/tenants")).status, 403);
   const superPage = await clients.SUPER_ADMIN.get("/admin/tenants");
-  check("proxy: SUPER_ADMIN passes the gate (404 only because the page is Phase 4)", superPage.status === 404, superPage.status);
+  check("proxy: SUPER_ADMIN passes the gate and the page renders (Phase 4)", superPage.status === 200, superPage.status);
   check("proxy: admin responses are no-store + noindex", /no-store/.test(superPage.headers.get("cache-control") ?? "") && /noindex/.test(superPage.headers.get("x-robots-tag") ?? ""));
 
   // ── 2. CSRF / origin ────────────────────────────────────────────────────────
@@ -641,4 +644,10 @@ main()
     console.error("E2E crashed:", error);
     process.exitCode = 1;
   })
-  .finally(() => prisma.$disconnect());
+  .finally(async () => {
+    // Leave no usable staff accounts behind: the test users (even a Super Admin) have a known
+    // password, so suspend them and drop their credentials. The next run re-arms them.
+    await prisma.user.updateMany({ where: { email: { endsWith: `@${DOMAIN}` } }, data: { isActive: false } });
+    await prisma.account.deleteMany({ where: { user: { email: { endsWith: `@${DOMAIN}` } }, providerId: "credential" } });
+    await prisma.$disconnect();
+  });

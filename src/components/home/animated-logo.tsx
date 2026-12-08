@@ -25,6 +25,11 @@ const SIZE = 100;
  */
 export function AnimatedLogo({ compact = false }: { compact?: boolean }) {
   const t = useTranslations("Brand");
+  return <AnimatedLogoView compact={compact} name={t("name")} tagline={t("tagline")} />;
+}
+
+/** Same emblem with plain strings, for places without the i18n provider (the English-only admin). */
+export function AnimatedLogoView({ compact = false, name, tagline }: { compact?: boolean; name: string; tagline: string }) {
   const reduceMotion = useReducedMotion();
   const [spread, setSpread] = useState(false);
 
@@ -87,8 +92,8 @@ export function AnimatedLogo({ compact = false }: { compact?: boolean }) {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 1.3 }}
           >
-            <p className={cn("font-extrabold tracking-[0.2em] uppercase", compact ? "text-sm" : "text-lg xl:text-xl")}>{t("name")}</p>
-            <p className={cn("mt-1 font-medium tracking-[0.3em] text-slate-300 uppercase", compact ? "text-[9px]" : "text-[11px]")}>{t("tagline")}</p>
+            <p className={cn("font-extrabold tracking-[0.2em] uppercase", compact ? "text-sm" : "text-lg xl:text-xl")}>{name}</p>
+            <p className={cn("mt-1 font-medium tracking-[0.3em] text-slate-300 uppercase", compact ? "text-[9px]" : "text-[11px]")}>{tagline}</p>
           </motion.div>
         </div>
       </motion.div>

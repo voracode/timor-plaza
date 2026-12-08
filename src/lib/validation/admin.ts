@@ -1,15 +1,13 @@
 import { z } from "zod";
 import { locales } from "@/i18n/routing";
 import { DAY_KEYS, parseDiliLocalInput, parseHm, type OpeningHours } from "@/lib/format";
-import { sanitizeRichText } from "@/lib/sanitize";
+import { cleanLine, cleanMultiline, sanitizeRichText } from "@/lib/sanitize";
 import {
   emptyToUndefined,
   emailSchema,
   idSchema,
   lineText,
-  optionalLine,
-  optionalMultiline,
-  optionalPhone,
+  phoneSchema,
   slugSchema,
   usdAmountSchema,
 } from "./common";
@@ -19,6 +17,17 @@ import {
 /** Nullable variant used by PATCH bodies ("" or null clears the field). */
 const clearable = <T extends z.ZodType>(schema: T) =>
   z.preprocess((v) => (v === "" ? null : v), schema.nullable().optional());
+
+/*
+ * Optional text/phone/e-mail fields. An empty string (what a cleared form input sends) means
+ * "clear it": it is stored as NULL, so staff can empty a field after it was filled. (The shared
+ * `optionalLine` family in ./common maps "" to "not provided", which is right for public forms
+ * but made admin PATCHes silently ignore a cleared field.)
+ */
+const optionalLine = (max: number) => clearable(z.string().transform(cleanLine).pipe(z.string().max(max)));
+const optionalMultiline = (max: number) => clearable(z.string().transform(cleanMultiline).pipe(z.string().max(max)));
+const optionalPhone = clearable(phoneSchema);
+const optionalEmail = clearable(emailSchema);
 
 /**
  * A date-time entered in Asia/Dili. Accepts an ISO instant ("2026-12-31T08:00:00Z",
@@ -117,7 +126,7 @@ const tenantShape = {
   openingHoursJson: z.union([openingHoursSchema, z.null()]).optional(),
   phone: optionalPhone,
   whatsapp: optionalPhone,
-  email: z.preprocess(emptyToUndefined, emailSchema.optional()),
+  email: optionalEmail,
   website: optionalHttpsUrl,
   instagram: optionalHandle,
   facebook: optionalHandle,

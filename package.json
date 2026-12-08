@@ -25,6 +25,7 @@
     "admin:create": "tsx scripts/create-admin.ts",
     "test:e2e": "tsx scripts/e2e-phase2.ts",
     "test:e2e:web": "tsx scripts/e2e-phase3.ts",
+    "test:e2e:admin": "tsx scripts/e2e-phase4.ts",
     "postinstall": "prisma generate"
   },
   "dependencies": {
@@ -47,8 +48,10 @@
     "next-intl": "^4.16.4",
     "nodemailer": "^10.6.4",
     "pg": "^8.23.1",
+    "qrcode.react": "^4.2.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
+    "recharts": "^3.11.3",
     "sanitize-html": "^2.18.2",
     "server-only": "^0.0.1",
     "tailwind-merge": "^3.7.3",
