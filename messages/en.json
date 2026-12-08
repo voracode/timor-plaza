@@ -67,6 +67,11 @@
     "phone": "Phone",
     "address": "Address"
   },
+  "NotFound": {
+    "title": "Page not found",
+    "body": "The page you're looking for doesn't exist or has moved.",
+    "backHome": "Back to Timor Plaza"
+  },
   "Footer": {
     "operatedBy": "Operated by {operator}, part of {group}.",
     "rights": "All rights reserved."

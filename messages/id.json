@@ -67,6 +67,11 @@
     "phone": "Telepon",
     "address": "Alamat"
   },
+  "NotFound": {
+    "title": "Halaman tidak ditemukan",
+    "body": "Halaman yang Anda cari tidak ada atau telah dipindahkan.",
+    "backHome": "Kembali ke Timor Plaza"
+  },
   "Footer": {
     "operatedBy": "Dioperasikan oleh {operator}, bagian dari {group}.",
     "rights": "Semua hak dilindungi."

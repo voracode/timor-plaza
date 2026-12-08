@@ -67,6 +67,11 @@
     "phone": "Telefone",
     "address": "Morada"
   },
+  "NotFound": {
+    "title": "Página não encontrada",
+    "body": "A página que procura não existe ou foi movida.",
+    "backHome": "Voltar ao Timor Plaza"
+  },
   "Footer": {
     "operatedBy": "Operado pela {operator}, parte do {group}.",
     "rights": "Todos os direitos reservados."

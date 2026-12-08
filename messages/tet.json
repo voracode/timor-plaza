@@ -67,6 +67,11 @@
     "phone": "Telefone",
     "address": "Enderesu"
   },
+  "NotFound": {
+    "title": "Pájina la hetan",
+    "body": "Pájina ne'ebé ita buka la existe ka muda ona.",
+    "backHome": "Fila ba Timor Plaza"
+  },
   "Footer": {
     "operatedBy": "Jere husi {operator}, parte husi {group}.",
     "rights": "Direitu hotu rezerva."
